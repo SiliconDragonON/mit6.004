@@ -1,0 +1,14 @@
+
+{
+  "content": "<ul>\n<li><a href=\"../../pages/c1/c1s3/index.html\">BackWorksheet</a></li>\n<li><a href=\"../../pages/c2/c2s1/index.html\">ContinueAnnotated Slides</a></li>\n</ul>\n<p><strong>2.1 Annotated Slides</strong></p>\n<ul>\n<li><a href=\"../../pages/c2/c2s1/index.html\">2.1.1 Annotated slides</a></li>\n</ul>\n<p><strong>2.2 Topic Videos</strong></p>\n<ul>\n<li><a href=\"../../pages/c2/c2s2/index.html\">2.2.1 Concrete Encoding of Information</a></li>\n<li><a href=\"../../pages/c2/c2s2/c2s2v2/index.html\">2.2.2 Analog Signaling</a></li>\n<li><a href=\"../../pages/c2/c2s2/c2s2v3/index.html\">2.2.3 Using Voltages Digitally</a></li>\n<li><a href=\"../../pages/c2/c2s2/c2s2v4/index.html\">2.2.4 Combinational Devices</a></li>\n<li><a href=\"../../pages/c2/c2s2/c2s2v5/index.html\">2.2.5 Dealing with Noise</a></li>\n<li><a href=\"../../pages/c2/c2s2/c2s2v6/index.html\">2.2.6 Voltage Transfer Characteristic</a></li>\n<li><a href=\"../../pages/c2/c2s2/c2s2v7/index.html\">2.2.7 VTC Example</a></li>\n<li><a href=\"../../pages/c2/c2s2/c2s2v8/index.html\">2.2.8 Worked Examples</a></li>\n</ul>\n<p><strong>2.3 Worksheet</strong></p>\n<ul>\n<li>\n<p><a href=\"../../pages/c2/c2s3/index.html\">2.3.1 The Digital Abstraction Worksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c1/c1s3/index.html\">BackWorksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c2/c2s1/index.html\">ContinueAnnotated Slides</a></p>\n</li>\n</ul>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "2 The Digital Abstraction",
+  "uid": "350323ac-aa01-682d-7e3d-980d579da90c"
+}
+

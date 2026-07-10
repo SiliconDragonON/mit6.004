@@ -1,0 +1,43 @@
+{
+  "audience": [],
+  "content": "",
+  "content_type": "resource",
+  "description": "",
+  "draft": false,
+  "end_time": "",
+  "file": null,
+  "file_size": "",
+  "file_type": "",
+  "image_metadata": {
+    "caption": "",
+    "credit": "",
+    "image-alt": ""
+  },
+  "iscjklanguage": false,
+  "learning_resource_types": [
+    "Lecture Videos"
+  ],
+  "level": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "",
+  "optional_tab_title": "",
+  "optional_text": "",
+  "parent_title": "13.2 Topic Videos",
+  "parent_type": "CourseSection",
+  "related_resources_text": "",
+  "resource_index_text": "",
+  "resourcetype": "Video",
+  "start_time": "",
+  "title": "Worked Example: Beta Control Signals",
+  "uid": "9032d820-7e61-be9a-a3c2-256c68ea3856",
+  "video_files": {
+    "archive_url": null,
+    "video_captions_file": "/courses/6-004-computation-structures-spring-2017/54a51b7719f25939b8e5b25b5e989129_b-jgbeTojrk.vtt",
+    "video_thumbnail_file": "https://img.youtube.com/vi/b-jgbeTojrk/default.jpg",
+    "video_transcript_file": "/courses/6-004-computation-structures-spring-2017/e661ae7add9421d0867cb720c56dae98_b-jgbeTojrk.pdf"
+  },
+  "video_metadata": {
+    "video_tags": "6-004-computation-structures-spring-2017, beta control signals, jmp, ldx, mvzc, pcsel, str",
+    "youtube_id": "b-jgbeTojrk"
+  }
+}

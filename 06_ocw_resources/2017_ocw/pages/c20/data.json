@@ -1,0 +1,14 @@
+
+{
+  "content": "<ul>\n<li><a href=\"../../pages/c19/c19s3/index.html\">BackWorksheet</a></li>\n<li><a href=\"../../pages/c20/c20s1/index.html\">ContinueAnnotated Slides</a></li>\n</ul>\n<p><strong>20.1 Annotated Slides</strong></p>\n<ul>\n<li><a href=\"../../pages/c20/c20s1/index.html\">20.1.1 Annotated slides</a></li>\n</ul>\n<p><strong>20.2 Topic Videos</strong></p>\n<ul>\n<li>\n<p><a href=\"../../pages/c20/c20s2/index.html\">20.2.1 System-level Interfaces (7:42)</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c20/c20s2/c20s2v2/index.html\">20.2.2 Wires (9:43)</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c20/c20s2/c20s2v3/index.html\">20.2.3 Buses (4:54)</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c20/c20s2/c20s2v4/index.html\">20.2.4 Point-to-point Communication (6:46)</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c20/c20s2/c20s2v5/index.html\">20.2.5 System-level Interconnect (3:57)</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c20/c20s2/c20s2v6/index.html\">20.2.6 Communication Topologies (6:28)</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c19/c19s3/index.html\">BackWorksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c20/c20s1/index.html\">ContinueAnnotated Slides</a></p>\n</li>\n</ul>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "20 System-level Communication",
+  "uid": "a78212de-6f2a-fd10-a0ba-99eedfa16bef"
+}
+

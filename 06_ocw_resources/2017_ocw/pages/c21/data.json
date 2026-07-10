@@ -1,0 +1,14 @@
+
+{
+  "content": "<ul>\n<li><a href=\"../../pages/c20/c20s2/c20s2v6/index.html\">BackCommunication Topologies (6:28)</a></li>\n<li><a href=\"../../pages/c21/c21s1/index.html\">ContinueAnnotated Slides</a></li>\n</ul>\n<p><strong>21.1 Annotated Slides</strong></p>\n<ul>\n<li><a href=\"../../pages/c21/c21s1/index.html\">21.1.1 Annotated slides</a></li>\n</ul>\n<p><strong>21.2 Topic Videos</strong></p>\n<ul>\n<li>\n<p><a href=\"../../pages/c21/c21s2/index.html\">21.2.1 Instruction-level Parallelism (13:57)</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c21/c21s2/c21s2v2/index.html\">21.2.2 Data-level Parallelism (6:44)</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c21/c21s2/c21s2v3/index.html\">21.2.3 Thread-level Parallelism (5:17)</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c21/c21s2/c21s2v4/index.html\">21.2.4 Shared Memory &amp; Caches (5:50)</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c21/c21s2/c21s2v5/index.html\">21.2.5 Cache Coherence (9:30)</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c21/c21s2/c21s2v6/index.html\">21.2.6 6.004 Wrap-up (5:43)</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c20/c20s2/c20s2v6/index.html\">BackCommunication Topologies (6:28)</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c21/c21s1/index.html\">ContinueAnnotated Slides</a></p>\n</li>\n</ul>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "21 Parallel Processing",
+  "uid": "137e1b2f-66e7-989b-562c-f577e910834c"
+}
+

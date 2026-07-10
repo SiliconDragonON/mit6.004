@@ -1,0 +1,47 @@
+{
+  "content": "<p>Resource:</p>\n",
+  "content_type": "resource",
+  "description": "Resource:",
+  "draft": false,
+  "file": "/courses/6-004-computation-structures-spring-2017/210fd9514f01b2791eba384f2e2ca366_digital_worksheet.pdf",
+  "file_size": 870814,
+  "file_type": "application/pdf",
+  "image_metadata": {
+    "caption": "",
+    "credit": "",
+    "image-alt": ""
+  },
+  "iscjklanguage": false,
+  "learning_resource_types": [
+    "Problem Sets"
+  ],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "OCWFile",
+  "parent_title": "2.3 Worksheet",
+  "parent_type": "CourseSection",
+  "parent_uid": "cd27e83b-4e39-1850-db5f-aab1b06be4a0",
+  "resourcetype": "Document",
+  "title": "digital_worksheet.pdf",
+  "uid": "210fd951-4f01-b279-1eba-384f2e2ca366",
+  "video_files": {
+    "archive_url": "",
+    "video_captions_file": "",
+    "video_captions_resource": {
+      "content": "",
+      "website": "6-004-computation-structures-spring-2017"
+    },
+    "video_thumbnail_file": "",
+    "video_transcript_file": "",
+    "video_transcript_resource": {
+      "content": "",
+      "website": "6-004-computation-structures-spring-2017"
+    }
+  },
+  "video_metadata": {
+    "source": "",
+    "video_speakers": "",
+    "video_tags": "",
+    "youtube_description": "",
+    "youtube_id": ""
+  }
+}

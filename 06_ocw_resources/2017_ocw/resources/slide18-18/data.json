@@ -1,0 +1,24 @@
+{
+  "content": "<p>Image:</p>\n",
+  "content_type": "resource",
+  "description": "Image: ",
+  "draft": false,
+  "file": "/courses/6-004-computation-structures-spring-2017/c173dceca094760016349a4ce797ccda_Slide18.png",
+  "file_size": 257312,
+  "file_type": "image/png",
+  "image_metadata": {
+    "caption": "",
+    "credit": "",
+    "image-alt": ""
+  },
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "OCWImage",
+  "parent_title": "19.1 Annotated Slides",
+  "parent_type": "CourseSection",
+  "parent_uid": "afb5e6a8-476a-7f76-4e0a-4be0d22685e4",
+  "resourcetype": "Image",
+  "title": "Slide18.png",
+  "uid": "c173dcec-a094-7600-1634-9a4ce797ccda"
+}

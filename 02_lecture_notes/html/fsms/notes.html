@@ -1,0 +1,2562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+<title>Finite State Machines</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+<meta name="viewport" content="width=870">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WB1KGP4SW3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-WB1KGP4SW3');
+</script>
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({ tex2jax: {inlineMath: [['$','$'],
+  ['\\(','\\)']], processEscapes: true}, TeX: {equationNumbers: { autoNumber: "AMS" }}
+  });
+</script>
+<script type="text/javascript" async src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML'></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital@0;1&family=IBM+Plex+Sans+Condensed:ital@0;1&family=IBM+Plex+Sans:ital,wght@0,100;0,400;0,700;1,100;1,400;1,700&family=IBM+Plex+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+<script src="../../tools/jquery-3.2.1.min.js"></script>
+<link rel="stylesheet" href="../../tools/font-awesome.css">
+<link href="../../tools/workbook.css" rel="stylesheet" type="text/css">
+<script src="../../tools/workbook.js"></script>
+<script src="../../tools/answers.js"></script>
+
+</head>
+
+<body>
+  <div class="navigation">
+    <center><img src="../../title.gif" width="200" onclick="window.location='../../index.html';"></center>
+    <table width="100%">
+  <tr>
+    <td align="center">
+      <a href="../../lectures/index.html"><span class="navtab">lectures</span></a>
+    </td>
+    <td align="center">
+      <a href="../../videos/index.html"><span class="navtab">videos</span></a>
+    </td>
+    <td align="center">
+      <a href="../../worksheets/index.html"><span class="navtab">worksheets</span></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a class="selected" href="../../notes/index.html"><span class="navtab">notes</span></a>
+    </td>
+    <td align="center">
+      <a href="../../exercises/index.html"><span class="navtab">labs</span></a>
+    </td>
+  </tr>
+</table>
+
+<p><b><a href="../../playpen/contents.html">Contents</a></b><br/></p>
+
+
+
+
+<b>Preliminaries</b><br/>
+  <ul>
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   1. About this course</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   2. Engineering Abstraction</a><br/>
+
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+   </ul>
+
+<b>Digital Circuits</b><br/>
+  <ul>
+    
+      
+        
+    
+      
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/information/notes.html">
+ 	   3. Information</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/circuits/notes.html">
+ 	   4. Circuits</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/digitalabstraction/notes.html">
+ 	   5. The Digital Abstraction</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/cmos/notes.html">
+ 	   6. CMOS</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/combinational_logic/notes.html">
+ 	   7. Combinational Logic</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/sequential_logic/notes.html">
+ 	   8. Sequential Logic</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/fsms/notes.html">
+ 	   9. Finite State Machines</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/arbitration/notes.html">
+ 	   10. Synchronization and Arbitration</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/performance/notes.html">
+ 	   11. Performance Measures</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/tradeoffs/notes.html">
+ 	   12. Design Tradeoffs</a><br/>
+
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+   </ul>
+
+<b>Programmable Architectures</b><br/>
+  <ul>
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/models/notes.html">
+ 	   13. Models of Computation</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/isas/notes.html">
+ 	   14. Instruction Set Architectures</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/assembly/notes.html">
+ 	   15. Assembly Language</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/stacks/notes.html">
+ 	   16. Stacks and Procedures</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   17. Compiled Languages</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   18. Processor Implementation</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   19. Memory Systems</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   20. Pipelined Processors</a><br/>
+
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+   </ul>
+
+<b>Computer Systems</b><br/>
+  <ul>
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   21. Virtual Memory</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   22. Virtualizing the Processor</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   23. Devices &amp; Interrupts</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   24. System-level Communication</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   25. Concurrency &amp; Synchronization</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   26. Parallel Processing</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   27. Future of Computing</a><br/>
+
+        
+    
+   </ul>
+
+
+<p><center><i>Authored by Steve Ward</i></center></p>
+  
+
+
+
+
+  </div>
+  <div class="content">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/fsms/notes.html#TARGET_9"
+     SECTION="9">Finite State Machines</div>
+<a name='TARGET_9'></a>
+
+<h1>9.  Finite State Machines</h1>
+
+
+The memory devices introduced in <a href='../../notes/sequential_logic/notes.html#TARGET_8'>Chapter 8</a> allow us
+to build digital systems, and components of digital systems, whose
+output reflects values of stored <em>state variables</em> as well as current
+inputs.
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/lumped-state-circuit.png" width=300px align="right">
+
+
+  <br/>
+  <b>Finite State Machine</b>
+
+</div>
+
+A common implementation for such systems, suggested in that chapter,
+is sketched to the right.  Its two major subsystems are a storage device
+containing a digital representation of the system state, combined with
+combinational logic that computes new values for state variables as well
+as system outputs from the combined system inputs and current state
+variable values.
+This implementation approach is termed a <em>Finite State Machine</em>
+(<em>FSM</em>),
+a widely studied and commonly used abstraction for an important class
+of sequential logic systems.
+In this chapter, we explore the FSM both as an engineering abstraction
+and as an important tool in our repertoire of digital engineering tools.
+<p/>
+
+FSMs are a convenient model for certain classes of sequential systems,
+typically those involving a modest number of discrete system <em>states</em>
+each of which is identified with some meaningful problem-related
+circumstance.
+We introduce the FSM abstraction by means of a simple example.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/fsms/notes.html#TARGET_9.1"
+     SECTION="9.1">Example 1&#58; Digital Combination Lock</div>
+<a name='TARGET_9.1'></a>
+<h2>9.1.  Example 1&#58; Digital Combination Lock</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/lock-fsm.png" width=200px align="right">
+
+
+  <br/>
+  <b>Digital Combination Lock</b>
+
+</div>
+
+Consider a simple clocked circuit that serves as a primitive digital combination
+lock.  In addition to a clock, it takes a single input bit during each clock cycle,
+and its output is an "unlock" signal whose value is to be 1 if and only if the
+bits entered during the last four clock cycles corresponds to the secret four-bit
+combination $0110$.
+
+<p/>
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:left; text-align: center; margin: 20px">
+<img src="../../notes/images/lock-fsm-sr.png" width=200px align="right">
+
+
+  <br/>
+  <b>Simple lock implementation</b>
+
+</div>
+
+There are many approaches to designing such a circuit, one of which is sketched
+to the left.  This circuit simply stores the most recent four bits in four
+flipflops, and generates its output via an AND gate with two inverted inputs
+to recognize when the stored 4-bit value is $0110$.
+While this is a reasonable implementation strategy for our lock, we might ask whether
+a simpler implementation is plausible; in particular, whether $N$ flip flops are
+needed for a lock having an $N$-bit combination.
+
+<p/>
+To explore such issues, it is useful to describe the desired behavior of
+the device in terms that are more detailed than its English description but
+more abstract than a circuit diagram.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/fsms/notes.html#TARGET_9.2"
+     SECTION="9.2">FSMs&#58; The Abstraction</div>
+<a name='TARGET_9.2'></a>
+<h2>9.2.  FSMs&#58; The Abstraction</h2>
+
+
+
+
+A finite state machine is a device which has
+<ul>
+
+  <li> A finite number $k$ of discrete <em>states</em>, $\{S_1, ..., S_k\}$,
+  one of which is designated as the <em>initial</em> state $S_i$;</li>
+
+  <li> A finite number $m$ of digital inputs $\{I_1, ..., I_m\}$;</li>
+
+  <li> A finite number $n$ of digital outputs $\{O_1, ..., O_n\}$;</li>
+
+  <li> A set of <em>transition rules</em> specifying a <em>next
+    state</em> $s'(s, I_1, ..., I_m)$ for each state $s$ and set of inputs $I_1, ..., I_m$;</li>
+
+  <li> A set of <em>output rules</em> specifying output values $O_1(s, I_1,...,I_m), ..., O_n(s, I_1,...,I_m)$
+    for each state $s$ and set of inputs $I_1, ..., I_m$</li>
+
+</ul>
+
+An FSM begins operation (e.g., on power-up) in its initial state.
+At each active clock edge, it makes a <em>state transition</em>
+to a new state $s'(s, I_1, ..., I_m)$ dictated by the current
+state $s$ and the current inputs $I_1, ..., I_m$.
+The output values are dictated by the current state $s$, and
+(optionally) the current inputs.
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/fsms/notes.html#TARGET_9.2.1"
+     SECTION="9.2.1">State Transition Diagrams</div>
+<a name='TARGET_9.2.1'></a>
+<h3>9.2.1.  State Transition Diagrams</h3>
+
+
+
+
+
+
+
+
+
+
+
+It is common to represent the behavior of an FSM as a graph whose
+nodes represent states and whose edges represent transitions between
+states.
+Such a graph is called a <em>state transition diagram</em>.
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/std-states.png" width=250px align="right">
+
+
+  <br/>
+  <b>FSM States</b>
+
+</div>
+
+One notational convention is illustrated in the diagram to the right,
+which shows a transition between a pair of states.  The leftmost state
+is distinguished as the initial state by a heavy circle.  Each of the
+two states are labeled with a name (an unimaginative $XXX$ and $XYZ$,
+respectively), and (optionally) a value for the output when the FSM is
+in that state.
+The transition is shown by a directed edge from state $XXX$ to state
+$XYZ$, labeled by the set of inputs causing this transition to be made.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/fsms/notes.html#TARGET_9.2.2"
+     SECTION="9.2.2">Moore vs Mealy Machines</div>
+<a name='TARGET_9.2.2'></a>
+<h3>9.2.2.  Moore vs Mealy Machines</h3>
+
+
+
+
+
+
+
+
+
+
+There are two distinct variations of the FSM abstraction which
+impact the state transition diagram notation.
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/moore-std.png" width=140px align="right">
+
+
+</div>
+
+Although the FSM definition in <a href='../../notes/fsms/notes.html#TARGET_9.2'>Section 9.2</a>
+allows an FSM output to depend on both the current state $s$ and current input
+values $I_1, ..., I_m$, output values are often constrained to reflect only
+the current state and not the input values.
+An FSM conforming to this restriction is called a <em>Moore</em> machine.
+The state transition diagram for a Moore machine typically labels
+nodes (states) with output values, and transitions with input combinations
+as shown to the right.
+
+<p/>
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:left; text-align: center; margin: 20px">
+<img src="../../notes/images/mealy-std2.png" width=140px align="right">
+
+
+</div>
+
+An FSM whose output reflects both current state and current inputs is termed
+a <em>Mealy</em> machine, and requires slightly different set of conventions
+for its state transition diagram.
+As Mealy machine outputs are not functions only of states, the edges of
+a Mealy machine diagram are often annotated with output values as well
+as input criteria, as shown on the left.
+Note that, unlike most of our clocked devices, a Mealy machine may have
+combinational paths between input and output terminals.
+Such paths complicate the use of Mealy machines as components, since
+combinational logic connecting an input to an output may introduce
+a forbidden combinational cycle.
+
+<p/>
+Although Moore and Mealy machines are both commonly used in practice, we
+focus our attention here on the simpler Moore machine formulation for our
+examples.
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/fsms/notes.html#TARGET_9.2.3"
+     SECTION="9.2.3">FSM Specification</div>
+<a name='TARGET_9.2.3'></a>
+<h3>9.2.3.  FSM Specification</h3>
+
+
+
+
+
+
+
+
+
+
+
+At the FSM abstraction level, the behavior of a machine can be specified
+by a state transition diagram which is <em>complete</em> in the sense
+that it specifies unambiguous transitions and outputs for every current state/input
+combination.
+To satisfy this requirement, transitions leaving each state must be both
+<em>mutually exclusive</em> and <em>collectively exhaustive</em>, implying
+that exactly one transition is specified for each state/input combination.
+
+<p/>
+Returning to the example of a primitive 4-bit digital combination lock,
+we can consider an FSM implemplementation in which each state implicitly
+reflects the portion of the $0110$ combination entered thus far,
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/lock-std.png" width=350 align="right">
+
+
+  <br/>
+  <b>Digital Lock FSM</b>
+
+</div>
+
+resulting in the 5-state FSM diagrammed to the right.
+The initial state of this machine, $SX$, corresponds to the "power on" state:
+no bits of the combination have as yet been entered.
+If a $1$ is entered in the $SX$ state, we remain in that state (since
+the first bit of the combination is $0$, no bits have as yet been entered).
+If a $0$ is entered while in the $SX$ state, we transition to the $S0$
+state to reflect that the first bit -- $0$ -- of the combination has
+been entered correctly.
+As successive bits of the $0110$ combination are entered, we progress
+through states $S01$ and $S011$ to the state $S0110$ which specifies
+a $U=1$ (unlock) output.
+At any point along this path, an incorrect input bit causes the FSM
+to transition to the state that properly reflects the number of correct
+input bits entered thus far.
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/fsms/notes.html#TARGET_9.2.4"
+     SECTION="9.2.4">FSM implementation</div>
+<a name='TARGET_9.2.4'></a>
+<h3>9.2.4.  FSM implementation</h3>
+
+
+
+
+
+
+
+
+
+
+
+A given state transition diagram can be easily converted to a
+hardware design that implements the FSM whose behavior it describes.
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/generic-fsm-circuit.png" width=200px align="right">
+
+
+  <br/>
+  <b>ROM-based FSM</b>
+
+</div>
+
+Our strategy is to encode each of the $k$ states as distinct values
+of a set of $s$ <em>state bits</em>, stored in an $s$-bit register
+as shown in the diagram to the right.
+Additional combinational logic -- e.g. a ROM as shown in this diagram --
+is used to compute next state and output values as specified by the
+FSM's transition diagram.
+Given the five states shown in the state transition diagram for our
+4-bit combination lock, it is clear that the minimum number $s$ of state
+bits needed for this FSM is 3 (the smallest $s$ such that $2^s \ge 5$).
+
+<p/>
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:left; text-align: center; margin: 20px">
+<img src="../../notes/images/lock-state-table.png" width=240px align="right">
+
+
+  <br/>
+  <b>State Assignments</b>
+
+</div>
+
+In translating a state transition diagram to a logic implementation,
+it is convenient to rewrite the information it contains as a table
+such as that shown on the left, first using symbolic names for the
+states and then adding the assignment of unique values for the $s$
+state variables.
+Once assigned state variable values are supplied, the table becomes
+a truth table for the combinational logic (e.g., ROM) of the FSM.
+
+<p/>
+The state assignment -- mapping of discrete states to unique $s$-bit
+strings -- may be completely arbitrary, as it is in this example.
+However, it is often the case that a clever encoding of state
+variables can simplify the FSM logic; for example, some of the
+state variables may be used as outputs as well as recording internal
+state.
+
+<p/>
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/lock-rom-tt.png" width=140px align="right">
+
+
+  <br/>
+  <b>Lock ROM TT</b>
+
+</div>
+
+Given the state assignments, it is straightforward to rewrite
+the tabulated input and output combinations to produce a truth
+table for a ROM or other combinational logic to complete the FSM;
+a truth table for our primitive 4-bit lock is shown to the right.
+Note that the truth table is incomplete, in that it contains
+<em>don't care</em> values shown as $x$ in the output columns of
+the table.
+These values represent unused portions of the ROM: assuming we
+arrange to start the FSM in the initial state $S_2S_1S_0=000$,
+the $x$ values appear only for $S_2S_1S_0$ combinations that
+represent <em>unreachable</em> states in our implementation.
+This wasted ROM space reflects the fact that we need to use
+3 state bits, which could represent as many as 8 states,
+for a 5-state machine.
+
+<p/>
+As our lock FSM is a Moore machine, the output <em>Unlock</em>
+bit reflects only the current state: it is $1$ if and only if
+$S_2S_1S_0=100$.
+In a Mealy machine, this constraint would not apply.
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/fsms/notes.html#TARGET_9.2.5"
+     SECTION="9.2.5">States versus Bits</div>
+<a name='TARGET_9.2.5'></a>
+<h3>9.2.5.  States versus Bits</h3>
+
+
+
+
+
+
+
+
+
+
+
+It is interesting to note that the implementation of our 5-state
+FSM requires only 3 flip flops, in contrast to the 4-bit shift
+register implementation shown in
+<a href='../../notes/fsms/notes.html#TARGET_9.1'>Section 9.1</a>.
+If we generalize both implementation strategies to locks having $N$-bit
+combinations, we notice that the earlier strategy requires $N$ bits
+of storage, while the latter requires $N+1$ states and hence about
+$log_2(N)+1$ bits.
+For our 4-bit lock this difference is not dramatic, but it is
+important to recognize the exponential cost difference between
+these approaches as $N$ becomes large.
+
+<p/>
+More generally, we can think about systems with storage in terms
+of <em>bits</em> stored or <em>states</em>, and these alternative
+views are exponentially related (since $k$ bits of storage exhibit
+$2^k$ distinct states).
+Each view is useful in certain circumstances.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/fsms/notes.html#TARGET_9.2.6"
+     SECTION="9.2.6">Asynchronous Inputs</div>
+<a name='TARGET_9.2.6'></a>
+<h3>9.2.6.  Asynchronous Inputs</h3>
+
+
+
+
+
+
+
+
+
+
+
+Our primitive lock is a clocked sequential device, whose reliable
+operation requires that its inputs obey the dynamic discipline:
+they must obey setup and hold times dictated by our implementation.
+This constraint is manageable so long as the inputs are generated
+by another sequential device sharing the same clock as our FSM,
+the common case when we are constructing large sequential systems
+from clocked components.
+
+<p/>
+In the case of a combination lock, however, we might reasonably
+require that the input bits are coming from a human pressing buttons
+rather than a clocked machine.
+We can't assume that the human is aware of the details of our FSM's
+clock timing, or the setup and hold times required by our device.
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/lock-two-button.png" width=240px align="right">
+
+
+  <br/>
+  <b>Two-button lock FSM</b>
+
+</div>
+
+We might construct a more practical version of our lock
+using two input buttons $B_0$ and $B_1$ as shown on the
+right, allowing the user to press $B_0$ to enter a $0$
+or $B_1$ to enter a $1$ as the next bit of the combination.
+Each of the inputs has the value $1$ only when the corresponding
+button is pressed; we assume that the clock is fast compared to the frequency
+of button presses, so that many clock cycles will go by for each
+consecutive bit entered by a button press.
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:left; text-align: center; margin: 20px">
+<img src="../../notes/images/button-press-fsm.png" width=280px align="right">
+
+
+  <br/>
+  <b>Added wait states</b>
+
+</div>
+
+We can accommodate these extra clock cycles in our FSM by adding some additional
+FSM <em>wait states</em> to our FSM, as sketched to the left.
+Each of the added states is entered when a button is pressed, and is left only
+when that button is subsequently released (many clock cycles later).
+
+<p/>
+The observant reader will note that while this approach deals with the
+disparity between the rate at which a human enters input bits and the frequency
+of our clock, the input changes on $B_0$ and $B_1$ remain asynchronous
+with respect to the clock.
+Thus we cannot guarantee that any setup and hold time restrictions we
+place on the timing of these inputs will be met by our unsynchronized
+(human) source of input values.
+This important remaining problem is the subject of
+<a href='../../notes/arbitration/notes.html#TARGET_10'>Chapter 10</a>.
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/fsms/notes.html#TARGET_9.3"
+     SECTION="9.3">FSM Properties</div>
+<a name='TARGET_9.3'></a>
+<h2>9.3.  FSM Properties</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:left; text-align: center; margin: 20px">
+<img src="../../notes/images/generic-fsm-circuit.png" width=200px align="right">
+
+
+</div>
+
+The characterization of FSMs by their number of states, rather
+than their total amount of storage in bits, leads to a geometric
+increase in their size (in terms of states) as small FSMs are
+combined to make bigger ones.
+We have seen that an FSM implemented using $k$ bits of storage
+as shown to the left has at most $2^k$ states; hence adding a single bit
+of storage potentially doubles the number of states.
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/n-m-state-fsm.png" width=200px align="right">
+
+
+  <br/>
+  <b>m*n-state FSM</b>
+
+</div>
+
+Moreover, an FSM constucted using an $m$- and $n$-state FSMs as components
+may have as many as $m \cdot n$ states, as each state of the combined FSM
+corresponds to a pair of states from the component FSMs.
+This corresponds to our intuition regarding their implementation, as
+the total storage required for the combined machine is about $log_2(m)+log_2(n) = log_2(m \cdot n)$.
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/fsms/notes.html#TARGET_9.3.1"
+     SECTION="9.3.1">FSM Party Games</div>
+<a name='TARGET_9.3.1'></a>
+<h3>9.3.1.  FSM Party Games</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:left; text-align: center; margin: 20px">
+<img src="../../notes/images/fsm-party-game.png" width=100px align="right">
+
+
+  <br/>
+  <b>Mystery FSM</b>
+
+</div>
+
+Consider a geek party game in which you are handed an unknown FSM like the one shown to the left
+and asked to discover its behavior (i.e., to figure out its state transition diagram).
+The mystery FSM has two buttons labeled $0$ and $1$, and makes a transition on each button press.
+Its single output is a light which is on in some states and off in others.
+It also has an on/off switch which can be used to return the FSM to its initial state.
+Can you discover the behavior of this FSM without disassembling it?
+<p/>
+
+In general, you cannot reverse-engineer the black-box FSM in finitely
+many experiments, unless you are given some upper bound on the number
+of its states.
+Suppose, for example, you spend a few minutes trying input sequences,
+and notice that the light goes ON each time you press the $1$ button
+and OFF each time you press $0$.
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/2-state-party-fsm.png" width=100px align="right">
+
+
+</div>
+
+You might reasonably conclude that the FSM is the simple 2-state machine diagramed to the right,
+based on your experiments: its a straightforward ON/OFF switch.
+
+<p/>
+Such a conclusion is premature, however;
+there are some input sequences not represented in your experiments.
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:left; text-align: center; margin: 20px">
+<img src="../../notes/images/5-state-party-fsm.png" width=200px align="right">
+
+
+</div>
+
+Your host might demonstrate, for example, that the FSM behaves as shown to the left
+by entering four consecutive $1$ inputs, an input sequence you hadn't tried.
+Since the behavior of the FSM is demonstrably different from that of your proposed
+2-state transition diagram, you are forced to conclude that its a different FSM.
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/fsms/notes.html#TARGET_9.3.2"
+     SECTION="9.3.2">FSM Equivalence</div>
+<a name='TARGET_9.3.2'></a>
+<h3>9.3.2.  FSM Equivalence</h3>
+
+
+
+
+
+
+
+
+
+
+
+Some pairs of FSMs are more difficult to distinguish, however.
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/equivalent-fsms.png" width=200px align="right">
+
+
+  <br/>
+  <b>Equivalent FSMs</b>
+
+</div>
+
+Consider the pair of FSMs diagrammed to the right: the 2-state ON/OFF switch
+of the previous section, and a 5-state machine whose observable behavior is
+identical to that of the two-state machine.
+While consecutive presses of the $1$ button on the 5-state machine may cause
+internal state changes among the four states for which the light is ON,
+these four states are in fact externally indistinguishible.  The only way
+we could distinguish among these states is by opening the FSM and observing
+internal state variables.
+
+<p class="defn">
+<b>Definition <em>(FSM equivalence)</em>:</b> Two finite state machines are <em>equivalent</em>
+if, for every finite input sequence, they produce identical output
+sequences.
+</p>
+
+The notion of equivalent FSMs raises a practical optimization problem:
+given an FSM $M$ that effectively serves some purpose, what is the simplest,
+cheapest machine that is <em>equivalent</em> to $M$?
+There seems little point in paying for implementation complexity that
+does not result in observable differences in behavior.
+
+<p/>
+In fact, it is possible to recognise FSM equivalence and to systematically
+reduce the complexity of an FSM to less complex equivalent machines.
+Looking at the 5-state machine of this section, for example, one might
+recognize that all of the four ON states are externally indistinguishible:
+given the machine in one of these states, there is no sequence of inputs
+we could enter to determine which of the ON states it was in.
+Thus we suspect that three of the four ON states are redundant: we could
+reduce the 5-state machine to the simpler 2-state equivalent machine
+by merging the four ON states into one.
+
+<p/>
+These notions lead to another, related, equivalence distinction:
+
+<p class="defn">
+<b>Definition <em>(state equivalence)</em>:</b>
+Two states $S_i$ and $S_j$ of a Moore FSM are equivalent if
+(1) $S_i$ and $S_j$ produce identical outputs; and
+(2) for every combination of inputs, $S_i$ and $S_j$ transition to equivalent states.
+</p>
+
+One approach to optimizing an FSM design is to repeatedly search for
+and merge pairs of equivalent states, resulting in successively smaller
+behaviorially equivalent machines.
+One slightly bothersome detail in this <em>relaxation algorithm</em>
+is the <em>recursive</em>
+nature of our definition of state equivalence: if $S_i$ and $S_k$ transition
+to different states $S_a$ and $S_b$ on some input $I$, we cannot conclude
+that $S_i$ and $S_j$ are equivalent unless $S_a$ and $S_b$ are as well.
+Indeed, if we begin with the conservatively pessimistic assumption that
+states of our machine are distinct unless we can show their equivalence,
+we may encounter situations where showning the equivalence of $S_i$ and $S_j$
+reduces -- perhaps indirectly -- to showing the equivalence of $S_i$ and $S_j$.
+<p/>
+Fortunately, this problem can be circumvented by starting our relaxation
+(iteration) with the <em>optimistic</em> assumption that every pair of
+states is equivalent until shown otherwise by application of our state
+(non)-equivalence definition.
+In the 5-state example above, we quickly determine that the ON state cannot
+be equivalent to any of the OFF states, but our deductions of non-equivalences
+ends there, leaving us with the optimized 2-state equivalent FSM.
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/fsms/notes.html#TARGET_9.4"
+     SECTION="9.4">Example 2&#58; Robotic Ant Controller</div>
+<a name='TARGET_9.4'></a>
+<h2>9.4.  Example 2&#58; Robotic Ant Controller</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:left; text-align: center; margin: 20px">
+<img src="../../notes/images/ant.png" width=60px align="right">
+
+
+  <br/>
+  <b>RoboAnt</b>
+
+</div>
+
+As a somewhat more entertaining example, we sketch in this section the
+design of an FSM controller for the simple robotic ant shown to the left.
+The sensory inputs to our ant controller are a single bit from each of two
+antennae, which convey a $1$ only when the corresponding sensor is touching
+a wall.
+Our controller produces three outputs: $F$, which causes the ant to move
+forward a small step during the next clock cycle, TL, causing slight turn to the left,
+and TR causing a turn to the right.
+Depending on these controller outputs, our ant will move or turn a small increment
+during each clock cycle.
+
+<p/>
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/ant-maze.png" width=200px align="right">
+
+
+  <br/>
+  <b>RoboAnt Maze</b>
+
+</div>
+
+Our goal is to make our ant smart enough to find its way out of a simple maze like that shown
+on the right.
+Our strategy is simple: we find a wall, and follow it using a "right antenna to the wall"
+path which will eventually lead us to the outside.  We assume that the turn and forward step
+increments are small compared to the dimensions and 90-degree corners of the maze.
+
+<p/>
+The ant will begin its quest by being placed at some arbitrary point
+in the maze, neither antenna touching a wall, and with the controller
+reset to its initial state.
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:left; text-align: center; margin: 20px">
+<img src="../../notes/images/ant-state-lost.png" width=100px align="right">
+
+
+  <br/>
+  <b>Lost</b>
+
+</div>
+
+In this initial state, the ant is simply lost; its immediate goal is to
+find a wall to follow to the exit.
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/ant-std-lost.png" width=100px align="right">
+
+
+  <br/>
+  <b>Initial state</b>
+
+</div>
+
+To this end, we begin the design of our FSM with the initial state shown to the
+right, in which the ant repeatedly steps forward until either its L (left) or R (right)
+sensor reports a wall via a $1$ bit.
+
+<p/>
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:left; text-align: center; margin: 20px">
+<img src="../../notes/images/ant-state-rccw.png" width=200px align="right">
+
+
+  <br/>
+  <b>Wall encounter</b>
+
+</div>
+
+When either or both antennae have touched a wall, we know that one of the three
+situations shown on the left applies.
+The ant responds to each of these situations by rotating counter-clockwise,
+in an attempt to get into a configuration where the right antenna is not quite
+touching a wall.
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/ant-std-rccw.png" width=150px align="right">
+
+
+  <br/>
+  <b>Rotate CCW</b>
+
+</div>
+
+The $RCCW$ state does this by asserting the $TL$ output until neither
+sensor reports a wall, at which point the ant is positioned to follow the wall to
+its right.
+
+<p/>
+Given the single-bit input from our primitive ant's right sensor,
+our strategy for following the wall to our right involves its intermittent
+rather than continuous contact with the wall.
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:left; text-align: center; margin: 20px">
+<img src="../../notes/images/ant-state-wall1.png" width=80px align="right">
+
+
+</div>
+
+When the right sensor reports no wall as shown to the left,
+we turn right and move forward in the hopes of re-establishing wall contact.
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/ant-state-wall2.png" width=80px align="right">
+
+
+</div>
+
+After turning sufficiently far that our sensor touches the wall,
+we continue stepping forward but now turning left in an attempt to
+move just beyond reach of the wall once again.
+
+<p/>
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:left; text-align: center; margin: 20px">
+<img src="../../notes/images/ant-std-wall2.png" width=200px align="right">
+
+
+  <br/>
+  <b>Wall-following states</b>
+
+</div>
+
+This little ant dance is choreographed by two additionsl states named
+$wall1$ and $wall2$.
+Our controller alternates between these states, moving forward continuously
+but oscillating between incremental right and left turns.
+The $wall1$-$wall2$ pattern will continue so long as a straight
+wall remains to the ant's right.
+If this reverie ends by a frontal collision with a wall, both
+sensors will report contact and the $RCCW$ state will be entered to
+re-establish a path along the newly discovered wall.
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/ant-state-corner.png" width=180px align="right">
+
+
+</div>
+
+An alternative disruption comes when the wall makes a sharp turn to
+the right; in this case, we'd like our ant to follow the contour of the wall,
+turning right until it re-established contact with the new wall surface.
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/ant-std-corner.png" width=250px align="right">
+
+
+  <br/>
+  <b>5-State Controller</b>
+
+</div>
+
+We arrange this by adding a $corner$ state,
+which steps forward and turns right until a wall is felt by the right antenna.
+
+<p/>
+The resulting 5-state FSM is a workable first cut at our RoboAnt controller
+design, and actually works well enough to allow our RoboAnt to find its way
+out of an interesting variety of mazes.
+
+<p/>
+<!--
+    [TODO: RoboAnt Simulation here!]
+-->
+<p/>
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/fsms/notes.html#TARGET_9.4.1"
+     SECTION="9.4.1">Evolutionary step&#58; equivalent state reduction</div>
+<a name='TARGET_9.4.1'></a>
+<h3>9.4.1.  Evolutionary step&#58; equivalent state reduction</h3>
+
+
+
+
+
+
+
+
+
+
+
+Given our working 5-state RoboAnt controller, we might ask whether
+there exists a simpler FSM with fewer states.
+Given the notion of <em>state equivalence</em> of
+<a href='../../notes/fsms/notes.html#TARGET_9.3.2'>Section 9.3.2</a>,
+we might examine each pair of states in our 5-state machine to detect
+equivalent -- hence redundant -- states in our design.
+In this search, we can immediately rule out equivalence of any pair
+of states that produce differing outputs.
+Examining the 5 states of our controller design, this leaves only
+one pair of states as candidates for equivalence: $Wall1$ and $Corner$,
+both of which produce $TR,F$ as outputs.
+<p/>
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:left; text-align: center; margin: 20px">
+<img src="../../notes/images/ant-4state.png" width=250px align="right">
+
+
+  <br/>
+  <b>Equivalent 4-state FSM</b>
+
+</div>
+
+Careful examination verifies that these two states transition to
+identical (hence equivalent) states for each possible input,
+leading us to conclude that the states are equivalent.
+The equivalent states can be merged into a single state, leading to the
+simplified 4-state FSM diagrammed to the left.
+It is important to recognize that this 4-state version is equivalent
+to the 5-state controller -- the behavior of the two machines is
+externally indistinguishible.
+However, the 4-state machine can be implemented using <em>two</em>
+bits of state variables rather than the three required for the
+five-state version; moreover, a ROM-based implementation would
+require a ROM of half the size.
+This represents a substantial potential cost saving.
+
+
+
+
+<!-- CHAPTER SUMMARY ---------------------------------------------->
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/fsms/notes.html#TARGET_9.5"
+     SECTION="9.5">Chapter Summary</div>
+<a name='TARGET_9.5'></a>
+<h2>9.5.  Chapter Summary</h2>
+
+
+
+
+Finite state machines are an important conceptual model as well as
+a practical engineering tool, and belong in the repertoire of every
+digital systems engineer.
+They encourage a view of memory as a set of <em>states</em> rather
+than <em>bits</em>; the exponentially larger space of discrete states
+parses stored information at higher resolution, often a useful
+viewpoint.
+
+<p/>
+Important facts about FSMs include:
+
+<ul>
+
+  <li> Moore machines are FSMs whose outputs depend only on current
+    state; outputs of Mealy machines reflect current inputs as well
+    as state.
+    </li>
+
+  <li> Implementation of an $N$-state FSM involves designing a digital
+    encoding for the $N$ states, typically using about $\log_2(N)$ flip flops.
+    Choice of state encoding can affect implentation cost and complexity.
+    </li>
+
+  <li> <em>Equivalent</em> FSMs produce identical output sequences
+    given identical input sequences; they are externally indistinguishible.
+    </li>
+    
+  <li> Given a need for FSM $F$, it is generally useful to find the
+    simplest/cheapest FSM $F*$ to implement.  A tool for this is
+    <em>equivalent state reduction</em>, by which redundant FSM states
+    can be identified and removed.
+    </li>
+
+</ul>
+
+
+    <div class="footer" style="font-size: small;">
+    <p/><hr/><p/>
+    <!--Last revised 2015-06-26 13:06:46 cjt-->
+
+    <br>
+    Copyright &copy; 2015-2017 M.I.T. Department of Electrical Engineering and Computer Science
+
+    <br>
+    Your use of this site and materials is subject to our
+    <a href="../../terms.html">terms of use</a>.
+</div>
+
+  </div>
+</body>
+</html>

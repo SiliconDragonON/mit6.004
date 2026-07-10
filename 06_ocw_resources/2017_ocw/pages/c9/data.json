@@ -1,0 +1,14 @@
+
+{
+  "content": "<ul>\n<li><a href=\"../../pages/c8/c8s2/c8s2v6/index.html\">BackPart 1 Wrap-up</a></li>\n<li><a href=\"../../pages/c9/c9s1/index.html\">ContinueAnnotated Slides</a></li>\n</ul>\n<p><strong>9.1 Annotated Slides</strong></p>\n<ul>\n<li><a href=\"../../pages/c9/c9s1/index.html\">9.1.1 Annotated slides</a></li>\n</ul>\n<p><strong>9.2 Topic Videos</strong></p>\n<ul>\n<li><a href=\"../../pages/c9/c9s2/index.html\">9.2.1 Datapaths and FSMs</a></li>\n<li><a href=\"../../pages/c9/c9s2/c9s2v2/index.html\">9.2.2 Programmable Datapaths</a></li>\n<li><a href=\"../../pages/c9/c9s2/c9s2v3/index.html\">9.2.3 The von Neumann Model</a></li>\n<li><a href=\"../../pages/c9/c9s2/c9s2v4/index.html\">9.2.4 Storage</a></li>\n<li><a href=\"../../pages/c9/c9s2/c9s2v5/index.html\">9.2.5 ALU Instructions</a></li>\n<li><a href=\"../../pages/c9/c9s2/c9s2v6/index.html\">9.2.6 Constant Operands</a></li>\n<li><a href=\"../../pages/c9/c9s2/c9s2v7/index.html\">9.2.7 Memory Access</a></li>\n<li><a href=\"../../pages/c9/c9s2/c9s2v8/index.html\">9.2.8 Branches</a></li>\n<li><a href=\"../../pages/c9/c9s2/c9s2v9/index.html\">9.2.9 Jumps</a></li>\n<li><a href=\"../../pages/c9/c9s2/c9s2v10/index.html\">9.2.10 Worked Examples</a></li>\n</ul>\n<p><strong>9.3 Worksheet</strong></p>\n<ul>\n<li>\n<p><a href=\"../../pages/c9/c9s3/index.html\">9.3.1 Instruction Set Architecture Worksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c8/c8s2/c8s2v6/index.html\">BackPart 1 Wrap-up</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c9/c9s1/index.html\">ContinueAnnotated Slides</a></p>\n</li>\n</ul>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "9 Designing an Instruction Set",
+  "uid": "8a240b21-8a75-95ac-4780-61831b8316d6"
+}
+

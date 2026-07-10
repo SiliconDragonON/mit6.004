@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+<title>Devices and Interrupts</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+<meta name="viewport" content="width=870">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WB1KGP4SW3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-WB1KGP4SW3');
+</script>
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({ tex2jax: {inlineMath: [['$','$'],
+  ['\\(','\\)']], processEscapes: true}, TeX: {equationNumbers: { autoNumber: "AMS" }}
+  });
+</script>
+<script type="text/javascript" async src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML'></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital@0;1&family=IBM+Plex+Sans+Condensed:ital@0;1&family=IBM+Plex+Sans:ital,wght@0,100;0,400;0,700;1,100;1,400;1,700&family=IBM+Plex+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+<script src="../../tools/jquery-3.2.1.min.js"></script>
+<link rel="stylesheet" href="../../tools/font-awesome.css">
+<link href="../../tools/workbook.css" rel="stylesheet" type="text/css">
+<script src="../../tools/workbook.js"></script>
+<script src="../../tools/answers.js"></script>
+
+</head>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script src="../../tools/lecture_video.js"></script>
+<body>
+  <div class="navigation">
+    <center><img src="../../title.gif" width="200" onclick="window.location='../../index.html';"></center>
+    <table width="100%">
+  <tr>
+    <td align="center">
+      <a href="../../lectures/index.html"><span class="navtab">lectures</span></a>
+    </td>
+    <td align="center">
+      <a class="selected" href="../../videos/index.html"><span class="navtab">videos</span></a>
+    </td>
+    <td align="center">
+      <a href="../../worksheets/index.html"><span class="navtab">worksheets</span></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="../../notes/index.html"><span class="navtab">notes</span></a>
+    </td>
+    <td align="center">
+      <a href="../../exercises/index.html"><span class="navtab">labs</span></a>
+    </td>
+  </tr>
+</table>
+
+<p/><b>Digital Circuits</b><br/>
+  <a class="" href="../../videos/info/lecture.html">
+    L01. Basics of Information
+  </a><br/>
+  <a class="" href="../../videos/digital/lecture.html">
+    L02. The Digital Abstraction
+  </a><br/>
+  <a class="" href="../../videos/cmos/lecture.html">
+    L03. CMOS Technology
+  </a><br/>
+  <a class="" href="../../videos/combinational/lecture.html">
+    L04. Combinational Logic
+  </a><br/>
+  <a class="" href="../../videos/sequential/lecture.html">
+    L05. Sequential Logic
+  </a><br/>
+  <a class="" href="../../videos/fsm/lecture.html">
+    L06. Finite State Machines
+  </a><br/>
+  <a class="" href="../../videos/performance/lecture.html">
+    L07. Performance Measures
+  </a><br/>
+  <a class="" href="../../videos/tradeoffs/lecture.html">
+    L08. Design Tradeoffs
+  </a><br/>
+
+<p/><b>Programmable Architectures</b><br/>
+  <a class="" href="../../videos/isa/lecture.html">
+    L09. Instruction Set Architectures
+  </a><br/>
+  <a class="" href="../../videos/assembly/lecture.html">
+    L10a. Assembly Language
+  </a><br/>
+  <a class="" href="../../videos/models/lecture.html">
+    L10b. Models of Computation
+  </a><br/>
+  <a class="" href="../../videos/compilers/lecture.html">
+    L11. Compilers
+  </a><br/>
+  <a class="" href="../../videos/stacks/lecture.html">
+    L12. Procedures &amp; Stacks
+  </a><br/>
+  <a class="" href="../../videos/beta/lecture.html">
+    L13. Building the Beta
+  </a><br/>
+  <a class="" href="../../videos/caches/lecture.html">
+    L14. The Memory Hierarchy
+  </a><br/>
+  <a class="" href="../../videos/pipelined_beta/lecture.html">
+    L15. Pipelining the Beta
+  </a><br/>
+
+<p/><b>Computer Organization</b><br/>
+  <a class="" href="../../videos/virtual_memory/lecture.html">
+    L16. Virtual Memory
+  </a><br/>
+  <a class="" href="../../videos/os/lecture.html">
+    L17. Virtualizing the Processor
+  </a><br/>
+  <a class="selected" href="../../videos/interrupts/lecture.html">
+    L18. Devices &amp; Interrupts
+  </a><br/>
+  <a class="" href="../../videos/synchronization/lecture.html">
+    L19. Concurrency &amp; Synchronization
+  </a><br/>
+  <a class="" href="../../videos/communications/lecture.html">
+    L20. System-level Communication
+  </a><br/>
+  <a class="" href="../../videos/parallel/lecture.html">
+    L21. Parallel Processing
+  </a><br/>
+
+<p><center><i>Presented by Chris Terman</i></center></p>
+  
+
+  </div>
+  <div class="content">
+    <div class="slides">
+
+  <h2>L18. Devices and Interrupts</h2>
+
+  <p/><A href="lecture.pdf">Download slides [PDF]</A><br/>
+
+  <p/><div id="toc"></div>
+
+  <div class="slide" video_id="ppnxsvap0sc" transcript="c18s1v1_ver1" title="OS Device Handlers"></div>
+
+  <div class="slide" video_id="Wzm2hjs15UM" transcript="c18s1v2_ver1" title="SVCs for Input/Output"></div>
+  
+  <div class="slide" video_id="4qRvMtXOYec" transcript="c18s1v3_ver1" title="Example: Match Handler with OS"></div>
+
+  <div class="slide" video_id="NFU85LJqaGM" transcript="c18s1v4_ver1" title="Real Time"></div>
+
+  <div class="slide" video_id="rehGqXPUmtw" transcript="c18s1v5_ver1" title="Weak Priorities"></div>
+
+  <div class="slide" video_id="8zI1Kx7JX8Y" transcript="c18s1v6_ver1" title="Strong Priorities"></div>
+
+  <div class="slide" video_id="K6cfvZlfckg" transcript="c18s1v7_ver1" title="Example: Priorities in Action!"></div>
+
+</div>
+
+    <div class="footer" style="font-size: small;">
+    <p/><hr/><p/>
+    <!--Last revised 2016-05-30 09:08:19 cjt-->
+
+    <br>
+    Copyright &copy; 2015-2017 M.I.T. Department of Electrical Engineering and Computer Science
+
+    <br>
+    Your use of this site and materials is subject to our
+    <a href="../../terms.html">terms of use</a>.
+</div>
+
+  </div>
+</body>
+</html>

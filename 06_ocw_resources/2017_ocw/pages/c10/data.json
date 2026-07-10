@@ -1,0 +1,14 @@
+
+{
+  "content": "<ul>\n<li><a href=\"../../pages/c9/c9s3/index.html\">BackWorksheet</a></li>\n<li><a href=\"../../pages/c10/c10s1/index.html\">ContinueAnnotated Slides</a></li>\n</ul>\n<p><strong>10.1 Annotated Slides</strong></p>\n<ul>\n<li><a href=\"../../pages/c10/c10s1/index.html\">10.1.1 Annotated slides</a></li>\n</ul>\n<p><strong>10.2 Topic Videos</strong></p>\n<ul>\n<li>\n<p><a href=\"../../pages/c10/c10s2/index.html\">10.2.1 Intro to Assembly Language</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c10/c10s2/c10s2v2/index.html\">10.2.2 Symbols and Labels</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c10/c10s2/c10s2v3/index.html\">10.2.3 Instruction Macros</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c10/c10s2/c10s2v4/index.html\">10.2.4 Assembly Wrap-up</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c10/c10s2/c10s2v5/index.html\">10.2.5 Models of Computation</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c10/c10s2/c10s2v6/index.html\">10.2.6 Computability, Universality</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c10/c10s2/c10s2v7/index.html\">10.2.7 Uncomputable Functions</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c10/c10s2/c10s2v8/index.html\">10.2.8 Worked Examples</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c9/c9s3/index.html\">BackWorksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c10/c10s1/index.html\">ContinueAnnotated Slides</a></p>\n</li>\n</ul>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "10 Assembly Language, Models of Computation",
+  "uid": "15e8c35a-1d49-ac3c-be84-3d679465973c"
+}
+

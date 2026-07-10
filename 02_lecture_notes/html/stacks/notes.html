@@ -1,0 +1,2964 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+<title>Stacks and Procedures</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+<meta name="viewport" content="width=870">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WB1KGP4SW3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-WB1KGP4SW3');
+</script>
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({ tex2jax: {inlineMath: [['$','$'],
+  ['\\(','\\)']], processEscapes: true}, TeX: {equationNumbers: { autoNumber: "AMS" }}
+  });
+</script>
+<script type="text/javascript" async src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML'></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital@0;1&family=IBM+Plex+Sans+Condensed:ital@0;1&family=IBM+Plex+Sans:ital,wght@0,100;0,400;0,700;1,100;1,400;1,700&family=IBM+Plex+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+<script src="../../tools/jquery-3.2.1.min.js"></script>
+<link rel="stylesheet" href="../../tools/font-awesome.css">
+<link href="../../tools/workbook.css" rel="stylesheet" type="text/css">
+<script src="../../tools/workbook.js"></script>
+<script src="../../tools/answers.js"></script>
+
+</head>
+
+<body>
+  <div class="navigation">
+    <center><img src="../../title.gif" width="200" onclick="window.location='../../index.html';"></center>
+    <table width="100%">
+  <tr>
+    <td align="center">
+      <a href="../../lectures/index.html"><span class="navtab">lectures</span></a>
+    </td>
+    <td align="center">
+      <a href="../../videos/index.html"><span class="navtab">videos</span></a>
+    </td>
+    <td align="center">
+      <a href="../../worksheets/index.html"><span class="navtab">worksheets</span></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a class="selected" href="../../notes/index.html"><span class="navtab">notes</span></a>
+    </td>
+    <td align="center">
+      <a href="../../exercises/index.html"><span class="navtab">labs</span></a>
+    </td>
+  </tr>
+</table>
+
+<p><b><a href="../../playpen/contents.html">Contents</a></b><br/></p>
+
+
+
+
+<b>Preliminaries</b><br/>
+  <ul>
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   1. About this course</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   2. Engineering Abstraction</a><br/>
+
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+   </ul>
+
+<b>Digital Circuits</b><br/>
+  <ul>
+    
+      
+        
+    
+      
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/information/notes.html">
+ 	   3. Information</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/circuits/notes.html">
+ 	   4. Circuits</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/digitalabstraction/notes.html">
+ 	   5. The Digital Abstraction</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/cmos/notes.html">
+ 	   6. CMOS</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/combinational_logic/notes.html">
+ 	   7. Combinational Logic</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/sequential_logic/notes.html">
+ 	   8. Sequential Logic</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/fsms/notes.html">
+ 	   9. Finite State Machines</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/arbitration/notes.html">
+ 	   10. Synchronization and Arbitration</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/performance/notes.html">
+ 	   11. Performance Measures</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/tradeoffs/notes.html">
+ 	   12. Design Tradeoffs</a><br/>
+
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+   </ul>
+
+<b>Programmable Architectures</b><br/>
+  <ul>
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/models/notes.html">
+ 	   13. Models of Computation</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/isas/notes.html">
+ 	   14. Instruction Set Architectures</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/assembly/notes.html">
+ 	   15. Assembly Language</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/stacks/notes.html">
+ 	   16. Stacks and Procedures</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   17. Compiled Languages</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   18. Processor Implementation</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   19. Memory Systems</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   20. Pipelined Processors</a><br/>
+
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+   </ul>
+
+<b>Computer Systems</b><br/>
+  <ul>
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   21. Virtual Memory</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   22. Virtualizing the Processor</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   23. Devices &amp; Interrupts</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   24. System-level Communication</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   25. Concurrency &amp; Synchronization</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   26. Parallel Processing</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   27. Future of Computing</a><br/>
+
+        
+    
+   </ul>
+
+
+<p><center><i>Authored by Steve Ward</i></center></p>
+  
+
+
+
+
+  </div>
+  <div class="content">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16"
+     SECTION="16">Stacks and Procedures</div>
+<a name='TARGET_16'></a>
+
+<h1>16.  Stacks and Procedures</h1>
+
+
+Although the prior two chapters have detailed the hardware/software
+interface provided by the Beta ISA and its low-level programming
+tools, these specifications fall far short of a complete description
+of the programming model presented by the Beta.
+Much of the latter is provided by a set of <em>programming conventions</em>
+for organizing software and data on the machine.
+While prior examples have provided glimpses of several basic conventions
+(e.g. for representation of arrays and structures), there are many
+others.  Certain conventions are associated with a particular language or sofware
+discipline, such as <em>object-oriented programming</em> or
+<em>transaction processing</em>; others, like the procedure linkage
+conventions of this chapter, are shared by most languages and disciplines.
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.1"
+     SECTION="16.1">Procedures as an Abstraction</div>
+<a name='TARGET_16.1'></a>
+<h2>16.1.  Procedures as an Abstraction</h2>
+
+
+
+
+Procedures -- parameterized code modules that can be defined once and
+instantiated many times with different parameter values -- are a common
+mechanism for structuring code.
+The ability to define a procedure is a powerful abstraction technique:
+a well-designed procedure reduces the space of possible computations
+to a tiny, parameterized subset devoted to some related set of problems
+identifyable by a few parameters.
+Lika other engineering abstractions, a procedure offers to perform
+an understandable service without requiring its user to understand
+the details involved: it isolates specification from implementation.
+
+<p></p>
+Our simple <em>factorial</em> example from <a href='../../notes/assembly/notes.html#TARGET_15.3.3.3'>Section 15.3.3.3</a>, for example,
+is a natural candidate for encapsulation as a procedure.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.2"
+     SECTION="16.2">Procedure Linkage Approaches</div>
+<a name='TARGET_16.2'></a>
+<h2>16.2.  Procedure Linkage Approaches</h2>
+
+
+
+
+
+A plausible implementation strategy is to store the code that computes
+$N!$ at some location, tagged <code>fact:</code> in memory.
+Code elsewhere that needs to compute $n!$ for some $n$ might load
+$n$ into <code>R1</code> and transfer to <code>fact:</code>, leaving
+a return address in some agreed-upon register.  Arbitrarily selecting
+<code>R28</code> for the return address, the proposed convention involves:
+<ul>
+  <li>Associating the name of a procedure (e.g. <code>fact</code>) with an
+    <em>entry point</em> address for that procedure;
+    </li>
+  
+  <li><em>Calling</em> the procedure by a <code>BR(</code><em>entry</em><code>,R28)</code>
+    where <em>entry</em> is entry point of the procedure, and <code>R28</code> is a
+    register reserved (by convention) to hold the return address from procedure
+    calls;
+    </li>
+
+  <li>Passing the argument parameter to the procedure in <code>R1</code>;
+  </li>; and
+  
+  <li>Returning the result in <code>R0</code>.
+
+  </li>
+</ul>
+
+<inset float="left"
+       width="300px"
+       pngfile="fact2.bsim"
+       caption="Primitive Procedure Linkage"
+       click="../../tools/bsim_workbook.html?fact=../notes/code/fact2.bsim&*beta.uasm=../notes/code/beta.uasm"
+       ></inset>
+
+To the left is an example of our prior factorial code converted to
+a procedure using this convention.  Again, click it
+to run it.
+
+<p></p>
+Unfortunately, this primitive convention is flawed in several
+respects.  First, it needs to be generalized: suppose, for
+example, there are multiple arguments? What if there are more
+arguments than available registers?
+
+<p></p>
+But the approach suffers from a more serious defect: it allocates
+a <em>single</em> storage location, <code>R28</code>, to hold
+the return address from the procedure.  Suppose the called
+procedure itself contains a procedure call?
+
+<p></p>
+
+
+<inset float="right"
+       width="250px"
+       caption="Recursive Factorial">
+  <codeblock>
+int fact(n) {
+  if (n > 0)
+    return n * fact(n-1);
+  else return 1;
+}</codeblock></inset>
+
+We might have defined our factorial procedure <em>recursively</em>,
+for example, as shown to the right.
+A recursive definition involves, directly or indirectly, the object
+being defined; operationally, this means that executing a call to
+a recursively defined procedure may involve additional invocations
+of that procedure.
+
+<p></p>
+
+<inset float="left"
+       width="300px"
+       pngfile="fact3.bsim"
+       caption="Failed Nested Calls"
+       click="../../tools/bsim_workbook.html?fact=../notes/code/fact3.bsim&*beta.uasm=../notes/code/beta.uasm"
+       ></inset>
+
+The BSim example to the left shows a failed attempt to use the
+flawed convention with a translation of the recursive <code>fact</code>
+procedure.
+
+<p></p>
+If you run this code, you will find that it gets into a strangely
+endless loop: the <code>JMP</code> at the line tagged <code>rtn:</code>
+transfers control to the <code>MUL</code> on line 20, after which
+control is passed back to <code>rtn:</code>.
+
+<p></p>
+The problem arises on the call to <code>fact(5)</code>, which
+calls <code>fact(4)</code> in the course of its computation.
+As the <code>fact(5)</code> call is depending on <code>R28</code>
+to maintain its return address, the resetting of <code>R28</code>
+to a different address by the recursive call at line 19 causes
+loss of critical information: the return address of the original
+call <code>fact(5)</code> is overwritten by the return address
+for the recursive call.  The net result: the procedure can never
+return to its original caller.
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.2.1"
+     SECTION="16.2.1">Nesting Depth and Storage Requirements</div>
+<a name='TARGET_16.2.1'></a>
+<h3>16.2.1.  Nesting Depth and Storage Requirements</h3>
+
+
+
+
+
+
+
+
+
+
+
+Our primitive convention fails because it reserves exactly one
+location to hold return addresses from procedure calls.
+This is inadequate if procedure calls are <em>nested</em> --
+for example, procedure <code>proc1</code> contains a call to
+<code>proc2</code>.
+Nesting depth of procedure calls may be greater than one,
+from which we conclude that we may need multiple locations to
+store return addresses of nested calls.  Early runtime
+conventions supported this model via schemes which provided
+a constant number of return locations, a number that can be
+computed from the lexical analysis of simple programs.
+Such schemes were short-lived, however, when recursive definitions
+of functions became popular programming constructs.
+
+<p></p>
+Simple nesting of procedure calls requires a <em>bounded</em>
+amount of storage to hold return addresses -- bounded by the
+<em>nesting depth</em> of the code.  We can compute the nesting
+depth of a block of code as follows:
+
+<ul>
+  <li> If there are no calls within the code, its nesting depth
+    is zero.</li>
+
+  <li> If the code contains calls, its nesting depth is $n+1$
+    where $n$ is the <em>maximum</em> nesting depth of a
+    procedure called within the code block.
+</ul>
+
+Note that this definition puts a finite bound on nesting depth
+<em>except</em> where its value is undefined due to a (direct or
+indirect) recursive procedure call.
+In such cases, the nesting depth is unbounded; the actual depth
+of the recursion may be data dependent, and indeed may be infinite.
+In the general case, the latter two cases may be distinguished only
+by running the code.
+
+<p></p>
+Generalizing a bit, the amount of storage required for dynamic procedure
+linkage in a program is $O(d)$, where $d$ is the nesting depth of the
+program.  Absent recursion, $d$ is finite and may be computed by
+static analysis of the program.  Given recursion, however, $d$
+may be data dependent; in the case of our recursive <code>fact</code>
+procedure, $O(n)$ storage is required to compute $fact(n)$.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.2.2"
+     SECTION="16.2.2">Activation Records</div>
+<a name='TARGET_16.2.2'></a>
+<h3>16.2.2.  Activation Records</h3>
+
+
+
+
+
+
+
+
+
+
+
+Generally there is a certain amount of storage required for each
+<em>activation</em>
+of a procedure: data that must persist for the time interval between
+the call and the corresponding return.  This storage includes the
+<em>return address</em>, <em>argument values</em>, and perhaps other
+activation-related information.  This collection of data is often
+gathered as a data structure called an <em>activation record</em>.
+
+<p></p>
+The failed convention of the previous section allocated a single
+activation record to be shared among all procedure activations --
+an approach that fails in the case of nested procedures.  A slightly
+less foolish approach, used before recursion became popular <em>ca.</em>
+1960, involved static allocation of storage for a single activation
+record for each procedure.
+Such a scheme supports nested calls but not recursive procedures;
+it was used in some early FORTRAN implementations that did not
+support recursion.  This approach has the advantage that the total
+amount of storage needed for activation records is bounded by the
+nesting depth of procedure definitions in the program, a bound that can
+easily be determined as the program is translated.  Thus the storage
+can be allocated <em>statically</em>, prior to execution.
+
+<p></p>
+The recognition that the execution of a sequential program may involve
+multiple simultaneous activations of a single procedure leads to
+the conclusion that a workable discipline for procedure calls --
+one that supports recursive procedures -- must be capable of allocating
+an <em>unbounded</em> number of activation records; the number
+may be data dependent, and in the general case may only be determined
+by running the program.
+This implies the need for a <em>dynamic</em> system for allocating
+activation records: they must be allocated whenever a procedure <em>call</em>
+is executed, and deallocated (returned to a storage pool) when the
+procedure returns, ending that activation.
+
+<p></p>
+Consider the execution of the recursive <code>fact</code> procedure
+defined above, given (say) an initial argument of 3.  A recursive
+call to <code>fact(2)</code> occurs <em>during</em> the activation
+of <code>fact(3)</code>, at which point <em>two</em> activation records
+are needed for the two simultaneous activations of <code>fact</code>.
+But the activation of <code>fact(2)</code> invokes <code>fact(1)</code>,
+in turn invoking <code>fact(0)</code>; at this point, there are four
+simultaneous activations, each with their own activation record (including
+argument value, return address, etc.).
+The <code>fact(0)</code> returns, releasing its activation record;
+then each of the other activation records are deallocated as their
+corresponding activations return to their caller.  These deallocations
+are in the <em>reverse</em> order from that of their allocation.
+
+
+<p></p>
+
+<inset float="right"
+       width="300px"
+       pngfile="activation-records"
+       caption="Activation records during <code>fact(3)</code>"
+       ></inset>
+
+A diagram of the allocation/deallocation of activation records over the time
+during this execution is sketched to the right.  At each time (indicated by
+horizontal position) a "stack" of
+$N$ activation records must simultaneously exist, where $N$ is the number
+active calls to <code>fact</code> at that instant.  At any time, however,
+only <em>one</em> of the $N$ activation records is a candidate for
+deallocation: the record that was most recently allocated.
+
+<p></p>
+It is important to note this <em>last-in-first-out</em> constraint
+on the allocation and deallocation of activation records.  It stems
+from the proper nesting of procedure calls and returns, and is
+related to the proper nesting (for example) of parentheses strings,
+or the order of stacking/unstacking books in a single pile.
+Allocation/deallocation schemes consistent with this constraint
+are said to follow <em>stack discipline</em>.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.2.3"
+     SECTION="16.2.3">Stacks</div>
+<a name='TARGET_16.2.3'></a>
+<h3>16.2.3.  Stacks</h3>
+
+
+
+
+
+
+
+
+
+
+
+The fact that storage requirements for nested procedure calls
+and many other useful programming patterns conforms to the
+constraints of stack discipline stimulated a revolution in
+programming languages and runtime disciplines in the early 1960s.
+This revolution was fueled by the observation that stack discipline
+enables a simple, fast, effective strategy for implementing a
+pool of dynamic storage.  The discovery that single pool of this sort, called
+a <em>stack</em>, could support all procedures in a complex program
+(as well as other structures like interrupts) caused stacks
+to be institutionalized in both ISAs and programming disciplines,
+as they remain today.
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.2.3.1"
+     SECTION="16.2.3.1">Stack Implementation</div>
+<a name='TARGET_16.2.3.1'></a>
+<h4>16.2.3.1.  Stack Implementation</h4>
+
+
+
+
+
+
+
+The stack discipline constraint on allocation/deallocation
+order admits a very simple implementation strategy:
+<ol>
+  <li>Allocate a contiguous region of memory as the total
+    available stack space;
+  </li>
+
+  <li>Pack stacked data -- the <em>allocated</em> portion
+    of the reserved stack space -- at one end of the region,
+    leaving the rest available to be allocated;
+  </li>
+  
+  <li>Use a single register (called the <em>stack pointer</em>
+    or <em>SP</em> within the CPU to identify the boundary between
+    allocated and available stack space;
+  </li>
+
+  <li>Allocate and deallocate space simply by incrementing and
+    decrementing the stack pointer.
+  </li>
+</ol>
+
+The critical insight into the efficacy of this implementation strategy
+is that any stack discipline assures that the next data to be allocated
+or deallocated will be located adjacent to the address in the stack pointer,
+allowing the operation of step 4 to suffice for either purpose.
+
+<p></p>
+
+<inset float="right"
+       width="200px"
+       pngfile="stack-memory"
+       caption="Stack Implementation"
+       ></inset>
+
+Consider the snapshot at the right, depicting a region
+of memory allocated to a stack.  In this implementation, stacked
+data is packed into lower addresses, and higher-addressed locations
+are available to be allocated to new data.  The SP register contains
+the address of the lowest <em>unallocated</em> location, <em>i.e.</em>
+of the next location to be allocated to stacked data.
+
+<p></p>
+In its simplest form, a stack supports two abstract operations:
+
+<div class="defn"><code>push(datum)</code>:
+  add the value <code>datum</code> to the stack; and
+</div>
+
+<div class="defn"><code>datum = pop()</code>:
+  remove the most recently added datum from the stack, and
+  return its value.
+</div>
+
+The <em>push/pop</em> interface assumes a stack of some fixed
+datum size, typically a 32-bit word.
+
+The most recently stacked datum is refered to as the <em>top</em>
+value on the stack; it is the value that will be returned from a
+<code>pop()</code> operation.
+Immediately following the operation <code>push(x)</code>, <code>x</code>
+becomes the top value on the stack.  Thus the sequence
+<code>push(x); pop()</code> adds then removes <code>x</code>, leaving the stacked
+data unchanged.
+
+<p></p>
+In addition to the abstract interface provided by the <em>push/pop</em>
+operations, it is common to directly access data near the top of the stack.
+Such data is typically at an address that is a constant offset from the
+value in the SP.
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.2.3.2"
+     SECTION="16.2.3.2">Processor Stack</div>
+<a name='TARGET_16.2.3.2'></a>
+<h4>16.2.3.2.  Processor Stack</h4>
+
+
+
+
+
+
+
+As an abstract data structure, stacks have many applications.
+Often applications will create stacks for dedicated purposes --
+examples include the undo/redo stack of an editor, and the
+history stack of a browswer.
+
+<p></p>
+However, the rules of stack discipline make a single stack
+eminently sharable among various different uses that conform
+to the same proper nesting constraint.  As proper nesting is
+a property of most common program control flow patterns --
+including entering/exiting blocks, procedure call/return,
+and interrupts -- modern processors and run-time software
+conventions commonly assume a single stack that is shared
+among these purposes.
+We refer to this distinguished stack as the <em>processor
+  stack</em>, or simply <em>the stack</em>.
+
+<p></p>
+The evolution of the processor stack assumption is complex and interesting;
+indeed, the design of modern block-structured
+languages and consequent programming disciplines reflect
+the availability of a stack to at least the extent that support
+for a stack is demanded by these languages and disciplines.
+It has become popular for those committed to alternative
+programming structures -- involving, say, parallel processing and
+other control flow less amenable to stack discipline -- to
+complain about the extent to which stacks and consequent nesting
+are institutionalized by contemporary processor design.
+But the efficiency with which a stack handles a wide range of
+contemporary programming needs assures its continued support
+in future ISA generations.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.2.4"
+     SECTION="16.2.4">The Beta Stack</div>
+<a name='TARGET_16.2.4'></a>
+<h3>16.2.4.  The Beta Stack</h3>
+
+
+
+
+
+
+
+
+
+
+
+The use of a stack is sufficiently prevalent that it is supported
+directly by the instruction set of most contemporary computers.
+Such machines typically dedicate a special CPU register as the
+stack pointer, and offer specific instructions (e.g., a <code>call</code>
+instruction for procedure calls) that manipulate this register
+to effect push and pop operations.
+
+<p></p>
+In the minimalist Beta ISA, however, we choose to implement stacks,
+and our procedure call mechanism, strictly by software convention.
+We implement stacks and stack operations as follows:
+
+<ul>
+  <li> As described in the previous section, we statically allocate a
+    contiguous region of the Beta's main memory for stack storage.
+    We associate a particular tag (say, <code>stack:</code> with
+    the <em>base</em> (lowest address) of this memory block.
+    </li>
+
+  <li> We dedicate a particular general register, <code>R29</code>,
+    for use as the stack pointer <code>SP</code>.
+
+    <inset float="right"
+       width="200px"
+       caption="Stack Initialization">
+  <codeblock>
+start:  CMOVE(stack, SP)
+        ...
+stack:  . = .+STACKSIZE
+</codeblock></inset>
+
+    By convention,
+    <code>SP</code> points to the lowest <em>unused</em> word
+    address in the stack region.  On startup, we initialialize
+    <code>SP</code> to hold the base address <code>stack</code>,
+    indicating an initally empty stack.
+  </li>
+
+  <p></p>
+    <inset float="right"
+      pngfile="sp-4"
+       width="100px">
+      </inset>
+  <li> The <em>top</em> word of the stack is always at an offset of -4
+    from the <code>SP</code>; thus it can be read by <code>LD(SP, -4, Rx)</code>
+    or written by <code>ST(Rx, -4, SP)</code>.  Larger constant offsets
+    from <code>SP</code> may be used to access data deeper in the stack.
+
+    <p></p>
+<inset float="right"
+       width="200px"
+       caption="Beta <code>PUSH(Rx)</code>">
+  <codeblock>
+    ADDC(SP, 4, SP)
+    ST(Rx, -4, SP)
+</codeblock></inset>
+
+  <li> To <em>push</em> the word in register <code>Rx</code>
+    onto the stack,
+    we <em>increment</em> <code>SP</code> by four, making it point
+    to the second unused word address, and then write the contents
+    of <code>Rx</code> into the location that is now the top of the
+    stack.
+  </li>
+  
+  <p></p>
+<inset float="right"
+       width="200px"
+       caption="Beta <code>POP(Rx)</code>">
+  <codeblock>
+    LD(SP, -4, Rx)
+    ADDC(SP, -4, SP)
+</codeblock></inset>
+
+   <li>
+    To <em>pop</em> the top word from the stack, leaving its value
+    in register <code>Rx</code>,
+    we read the top of the stack into
+    <code>Rx</code> and then decrement <code>SP</code> by four.
+  </li>
+
+  <p></p>
+<inset float="right"
+       width="200px"
+       caption="Beta <code>ALLOCATE(K)</code>">
+  <codeblock>
+    ADDC(SP, K*4, SP)
+</codeblock></inset>
+
+  <li> To simply allocate <code>K</code> 32-bit words of uninitialized
+    space from the stack,
+    we simply increment <code>SP</code> by <code>4*K</code>.
+  </li>
+
+  <p></p>
+<inset float="right"
+       width="200px"
+       caption="Beta <code>DEALLOCATE(K)</code>">
+  <codeblock>
+    SUBC(SP, K*4, SP)
+</codeblock></inset>
+
+  <li> To <em>deallocate</em> <code>K</code> 32-bit words of
+    space from the stack, discarding their values,
+    we decrement <code>SP</code> by <code>4*K</code>.
+  </li>
+</ul>
+
+Each of the last four operations -- <code>PUSH, POP, ALLOCATE,</code> and <code>DEALLOCATE</code>
+is defined as a macro in <a href="#beta.uasm">beta.uasm</a>.
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.2.4.1"
+     SECTION="16.2.4.1"><code>SP</code> Allocation Semantics</div>
+<a name='TARGET_16.2.4.1'></a>
+<h4>16.2.4.1.  <code>SP</code> Allocation Semantics</h4>
+
+
+
+
+
+
+
+The careful reader may be surprised by the order of the 
+<code>ADDC</code> and <code>ST</code> instructions in our
+definition of the <code>PUSH</code> operation: it would
+seem more straightforward to store the new datum in the
+address in <code>SP</code> and then increment <code>SP</code>,
+rather than doing the increment first and requiring address
+arithmetic in the <code>ST</code>.
+
+<p></p>
+There is a subtle reason for this peculiar order of operations.
+In later chapters of this course, we will find that the exception
+processing mechanism of <a href='../../notes/isas/notes.html#TARGET_14.9'>Section 14.9</a> opens the
+possibility of interrupting program execution between <em>any</em>
+pair of consecutive instructions.
+When this happens, code in an interrupt <em>handler</em> will
+run, eventually returning control to the interrupted program.
+This whole sequence of events is designed to be <em>transparent</em>
+to the interrupted program, allowing it to run as no interrupt
+had taken place.
+
+<p></p>
+It is convenient, however, to allow the interrupt handling
+process to "borrow" use of the stack temporarily: so long
+as it maintains stack discipline, popping exactly whatever
+data it pushes, it can in theory do so transparently.  To
+make this work reliably, we must guarantee that <em>no</em>
+stacked data (data that the interrupted program cares about)
+is disturbed by the "borrower" of the stack.  We do so by
+a precise distinction between stacked data, which must be
+preserved, and unallocated stack space.  The precise rule
+is this:
+
+<ul>
+  <em>All data</em> stored at addresses below the value in
+  <code>SP</code> is stacked, and must be preserved;
+  <em>all locations at the address <code>SP</code> and above</em>
+  are unallocated and may be written during interrupt
+  processing.
+</ul>
+
+Strict adherance to this rule means that <code>SP</code>
+must be incremented prior to the store operation in a <code>PUSH</code>;
+otherwise, the datum (stored above the <code>SP</code> address) will
+be unprotected in case of an interrupt between the two instructions.
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.3"
+     SECTION="16.3">Stack Usage Patterns</div>
+<a name='TARGET_16.3'></a>
+<h2>16.3.  Stack Usage Patterns</h2>
+
+
+
+
+Although our introduction of the stack as a storage allocation 
+mechanism was motivated by our need to store activation records,
+its availability to be "borrowed" transparently lends itself to 
+a number of other common uses. 
+We explore several common patterns of stack usage before returning
+to their support for procedures.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.3.1"
+     SECTION="16.3.1">Register Spills</div>
+<a name='TARGET_16.3.1'></a>
+<h3>16.3.1.  Register Spills</h3>
+
+
+
+
+
+
+
+
+
+
+
+One commom use of the stack mitigates the problem of <em>register allocation</em>:
+all computing is done in registers, but there are too few registers
+to hold all variables of a complex program.
+
+<p></p>
+<inset float="left"
+       pngfile="spill"
+       click="../../tools/bsim_workbook.html?spill=../notes/code/spill.uasm&*beta.uasm=../notes/code/beta.uasm"
+       width="300px"></inset>
+
+Consider, for example, the program shown to the left.  After
+initializing the stack, it executes some arbitrary code -- perhaps
+allocating all general registers to hold critical program data.
+At some particular point in the program, the need arises to insert
+a loop to copy the contents of one 100-word array to another array;
+however, there are no unallocated registers available for the
+copy.
+
+<p></p>
+A simple solution, shown in this example, is to push the contents
+of several registers onto the stack, use them temporarily, and
+then restore their initial values before proceding.  Note that
+the order in which the registers are <em>popped</em> must be the
+reverse of that in which they are <em>pushed</em>, owing to the
+last-in-first-out structure of stack discipline.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.3.2"
+     SECTION="16.3.2">Local Variables</div>
+<a name='TARGET_16.3.2'></a>
+<h3>16.3.2.  Local Variables</h3>
+
+
+
+
+
+
+
+
+
+
+
+As noted in <a href='../../notes/isas/notes.html#TARGET_14.6'>Section 14.6</a>, our programming
+convention generally allocates locations in main memory to hold values
+of program variables, and their values are loaded temporarily into
+registers to perform computations.
+This plan sidesteps the limited number of registers available:
+we are unwilling to limit the number of program variables to fit
+into registers.
+
+<p></p>
+
+<inset float="right"
+       width="250px"
+       caption="Static Variable">
+  <codeblock>
+// Static variables:
+x:  WORD(3)    // int x=3;
+    ... 
+    LD(x, R0)  // read x
+    ... 
+    ST(R0, x)  // store x
+    ... 
+}</codeblock></inset>
+
+Thus far, our examples have allocated space for variables
+<em>statically</em>: the address of each is a constant built
+into the program.
+Typically we associate a symbolic name with the address of each
+variable, and access variables directly via <code>LD</code>
+and <code>ST</code> operations as shown in the example to the
+right.
+Such variables are allocated and initialized at the startup of
+a program and their <em>extent</em> -- the lifetime of their
+allocation -- is the entire running time of the program.
+
+<inset float="left"
+       width="150px"
+       caption="Local Variables: C">
+  <codeblock>
+  { int a=3., b=5;
+    ...  
+    a = a*b;
+    ...  
+  }</codeblock></inset>
+ 
+In modern block structured languages, variables whose extent is
+more limited can be declared.
+The fragment of C code to the left, for example, declares two
+variables, <code>a</code> and <code>b</code>, that are local
+to an inner block of code (delimited by the curly brackets).
+The <em>scope</em> of these variables -- the range of code over
+which they are accessable -- is limited to that block: they cannot
+be accessed outside of the curly brackets.  Likewise, their
+<em>extent</em> is limited to the period of execution of that
+block of code: new instances of <code>a</code> and <code>b</code>
+are allocated and initialized whenever the block is entered, and
+deallocated at exit from the block.
+
+<p></p>
+<inset float="right"
+       pngfile="stackvars"
+       caption="Local Variables: Assembly"
+       click="../../tools/bsim_workbook.html?stackvars=../notes/code/stackvars.uasm&*beta.uasm=../notes/code/beta.uasm"
+       width="300px"></inset>
+
+We may translate this pattern to assembly code as shown to the right.
+As the block is entered, we may use the <code>ALLOCATE</code> macro
+to advance <code>SP</code>, effectively allocating two words of
+uninitialized space near the top of the stack.  These two variables,
+now allocated from the stack, may be accessed using negative offsets
+from <code>SP</code>: <code>-8</code>
+for <code>a</code>, <code>-4</code> for <code>b</code>.
+Within the block, the variables can be copied to and from registers
+using <code>LD</code> and <code>ST</code> instructions specifying
+these offsets and <code>SP</code>; otherwise, they are used similarly
+to statically allocated variables.
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.4"
+     SECTION="16.4">Procedure Linkage Issues</div>
+<a name='TARGET_16.4'></a>
+<h2>16.4.  Procedure Linkage Issues</h2>
+
+
+
+
+We now return to the problem of <em>procedure linkage</em>:
+the protocol and coding conventions that link code that
+invokes a procedure -- the <em>caller</em> -- with the code
+that implements the procedure (the <em>callee</em>).
+As with all engineering abstractions, the key issue is a
+clear specification of the respective responsibilities of the
+caller and the callee.
+
+<p></p>
+Our strategy is to define a general format for activation records,
+and arrange that an appropriate activation record be allocated
+from the stack when a procedure is called, and deallocated at
+the corresponding return.
+Activation records allocated from the stack are commonly called
+<em>stack frames</em>, a term we will use for the remainder of
+this discussion.
+
+<p></p>
+Candidates for inclusion in the stack frame
+are details particular to the call:
+
+<ul>
+
+  <li> Argument values for that call;
+  </li>
+  
+  <li> Return address for that call;
+  </li>
+  
+  <li> Temporary storage needed by the procedure (e.g., 
+    saved values from registers at the time of the call
+    that must be preserved for the caller);
+  </li> and
+
+  <li> Local variables declared within that procedure.
+  </li>
+</ul>
+
+Given that some of these values (e.g., the arguments) must be supplied by the
+caller and some by the callee (e.g. local variables), building a stack
+frame involves caller/callee collaboration.
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.5"
+     SECTION="16.5">Basic Call/Return Protocol</div>
+<a name='TARGET_16.5'></a>
+<h2>16.5.  Basic Call/Return Protocol</h2>
+
+
+
+
+Our convention will use several registers, which (like
+<code>SP</code> and the <code>XP</code> reserved for interrupts
+as mentioned in ) are reserved for
+this purpose by our software run-time conventions.
+Our growing list of reserved regisers is now:
+
+<div class="defn"><code>XP</code>=<code>R30</code>:
+  e<b>X</b>ception <b>P</b>ointer, used to hold return addresses 
+  for during exception (interrupt) processing;
+  </div>
+
+<div class="defn"><code>SP</code>=<code>R29</code>:
+  <b>S</b>tack <b>P</b>ointer, used to indicate the first unused 
+  address of the processor stack;
+  </div>
+
+<div class="defn"><code>LP</code>=<code>R28</code>:
+  <b>L</b>inkage <b>P</b>ointer, used to pass the return address 
+  during a procedure call; and 
+  </div>
+
+<div class="defn"><code>BP</code>=<code>R27</code>:
+  <b>B</b>ase <b>P</b>ointer, used to hold a base address for
+  the current activation record.
+  </div>
+
+<div class="defn"><code>R0</code>:
+  Used, by convention, to pass a return value back to the caller.
+  </div>
+
+This is the final list: general registers <code>R26</code> and
+below may be used for application-specific purposes (with the
+understanding that the contents of <code>R0</code> will be
+discarded on a procedure call).
+
+<p></p> 
+Our protocol for a procedure call begins with the caller,
+which pushes values of arguments on the stack.  The caller then
+transfers control to the callee by an instruction like
+<code>BR(callee, LP)</code> where <code>callee</code> designates
+the <em>entry point</em> of the procedure -- the address of the
+first instruction to be executed on a call.
+Note the specification of <code>LP</code> as the <em>destination</em>
+register in the <code>BR</code> instruction.  Recall that this causes
+the address of the instruction <em>following</em> the <code>BR</code>
+-- the appropriate return address -- to be written
+into <code>LP</code> by the call.
+
+<p></p>
+
+<inset float="right"
+       width="150px"
+       pngfile="call-seq-1"
+       ></inset>
+
+When the callee is entered it expects the top $N$ words on the stack
+to be the $N$ argument values of a new procedure call, and an
+appropriate return address to be in <code>LP</code>.
+The first instructions of the callee push the contents
+of <code>BP</code>
+and <code>LP</code> onto the stack, to be restored just prior
+to the eventual return to the caller.
+
+
+<p></p>
+<inset float="left"
+       width="170px"
+       pngfile="call-seq-2"
+       ></inset>
+ 
+Immediately following these two <code>PUSH</code> operations,
+<code>SP</code> is copied into <code>BP</code> (via <code>MOVE(SP,BP)</code>),
+allowing <code>BP</code> to serve as a fixed base address within
+the newly created stack frame.
+Although the value in <code>SP</code> may vary during execution of
+the procedures code, the address in <code>BP</code> remains constant
+(and, consquently, a constant offset from arguments and other values
+in the frame).
+Note, in particular, that the most recently stacked argument appears
+at offset -12 from <code>BP</code>, and other arguments at
+increasingly negative constant offsets.
+
+<p></p> 
+<inset float="right"
+       width="170px"
+       pngfile="call-seq-3"
+       ></inset>
+
+Finally, the callee allocates whatever local and temporary
+variables it needs, incrementing <code>SP</code> at each allocation.
+Our convention allows a return value to be passed back to the caller
+in <code>R0</code>, but requires that all other registers be restored
+to the values at the time of the call; thus, any registers used by
+the callee must be carefully saved and restored prior to return.
+<p></p>
+The called procedure then performs its advertised computation,
+accessing arguments via negative offsets
+and locals by positive offsets from <code>BP</code>.
+During the computation the stack may be used for various purposes,
+including nested and recursive procedure calls.  Of course, it is
+critical that all such uses follow stack discipline, returning the
+stack to its earlier state after each use.
+
+<p></p>  
+<inset float="left"
+       width="170px"
+       pngfile="call-seq-2"
+       ></inset>
+ 
+When the promised computation is complete, the callee restores
+any saved register values and does a bulk deallocation of all
+locals and temporaries via a <code>MOVE(BP, SP)</code> which leaves the
+stack containing only the saved <code>BP</code>, <code>LP</code>, and
+arguments.
+The saved values are popped back into <code>BP</code>
+and <code>LP</code>,
+and control is returned to the caller via a <code>JMP(LP)</code>
+instruction.
+
+<p></p> 
+<inset float="right"
+       width="150px"
+       pngfile="call-seq-1"
+       ></inset>
+When control returns to the caller (specifically, to the instruction
+following the <code>BR(callee, LP)</code>) <code>R0</code> contains
+the return value, all other registers have their values at the time
+of the call, and the arguments remain on the stack.
+In our
+convention, it is the responsibility of the callee to remove any
+stacked arguments following the call; typically, it does so by a
+single <code>DEALLOCATE(N)</code> where <code>N</code> is the number
+of arguments passed.
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.6"
+     SECTION="16.6">Resulting Stack Structure</div>
+<a name='TARGET_16.6'></a>
+<h2>16.6.  Resulting Stack Structure</h2>
+
+
+
+
+Given our linkage conventions, at any instant
+the stack may be viewed as a concatenation of successive stack frames
+that represent currently active procedure calls.  The <em>current</em>
+stack frame, whose base address is identified in <code>BP</code>,
+represents the procedure call currently occupying the CPU's attention;
+stack frames at successively lower addresses represent unfinished
+procedure invocations that are awaiting completion of nested calls
+(including the current one).
+
+<p></p>
+
+<inset float="right"
+       width="150px"
+       pngfile="dynamic-links"
+       caption="Dynamic Links"
+       ></inset>
+
+A region of the stack containing typical stack frames is diagrammed
+to the right; the three frames shown might correspond to the invocation
+of <code>h(...)</code> during the computation of <code>g(...)</code>
+which was, in turn, invoked by <code>h(...)</code>.  Although most
+detail is omitted from the diagram, the diagram depicts the chain
+of pointers that characterizes the stack as a sequence of frames.
+The address in <code>BP</code> points to the base address of the
+current frame.  That frame contains, in its <em>old BP</em> slot,
+the base address of the immediately preceding frame on the stack.
+The latter frame contains the base address for the frame of its
+caller, and similarly through the entire history of procedures that
+have been called but have not yet returned.
+
+<p></p>
+These pointers, reflecting a dynamic history of <code>BP</code>
+values, are often referred to as <em>dynamic links</em> since
+they reflect the program's dynamics rather than its static
+structure (such as textual nesting).  The dynamic link in a
+stack frame is simply the immediately previous value that was in
+<code>BP</code>; it always points to an adjacent stack frame at
+a lower address.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.6.1"
+     SECTION="16.6.1">Stack Frame Details</div>
+<a name='TARGET_16.6.1'></a>
+<h3>16.6.1.  Stack Frame Details</h3>
+
+
+
+
+
+
+
+
+
+
+
+<inset float="left"
+       width="250px"
+       pngfile="frame-details"
+       caption="Stack Snapshot"
+       ></inset>
+
+To the left is shown a typical frame at the top of the stack, in somewhat
+more detail.
+As always, <code>BP</code> points to the base address of the frame; per
+our convention, the base address identifies the location immediately
+following the location containing the saved <code>BP</code> value --
+the dynamic link to the caller's stack frame.
+The address in <code>BP</code> is the first address of the set of local variables
+stored in the frame.  From this picture, we conclude that the first local
+variable has offset 0 from <code>BP</code>, the second has offset 4, and so
+on.
+The stacked arguments are similarly accessible using negative offsets from
+<code>BP</code>: the first argument has offset -12 (owing to the stored <code>BP</code>
+and <code>LP</code> values.
+
+<p></p>
+As a consequence, the code within the procedure can access locals and
+arguments systematically: to access
+
+<div class="defn">
+  <b>The $k^{th}$ local variable:</b><br/> use
+  <code>LD(BP, k*4, Rx)</code> or <code>ST(Rx, k*4, BP)</code>;
+</div>
+
+<div class="defn">
+  <b>The $j^{th}$ argument:</b><br/> use
+  <code>LD(BP, -4*(j+3), Rx)</code> or <code>ST(Rx, -4*(j+3), BP)</code>.
+</div>
+
+These patterns apply throughout the code that represents the
+body of the called procedure; once <code>BP</code> is set up,
+its value remains constant.
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.6.1.1"
+     SECTION="16.6.1.1">Why BP?</div>
+<a name='TARGET_16.6.1.1'></a>
+<h4>16.6.1.1.  Why BP?</h4>
+
+
+
+
+
+
+
+One might question why it is necessary to allocate a register
+to the function performed by <code>BP</code>.  In fact, the use
+of a base register is <em>not</em> necessary; its possible, with
+additional bookkeeping, to access contents of the local stack
+frame via constant offsets from <code>SP</code>.  The extra
+complexity of this route comes from the fact that we allow
+the value of <code>SP</code> to vary from instruction to instruction,
+due to various uses of the stack (to deal with register spill and
+other such purposes).  As a consquence, offsets from <code>SP</code>
+(say, to the first argument) may vary from instruction to instruction;
+keeping track of proper offsets is tedious for a human programmer.
+
+<p></p>
+Such arithmetic is straightforward for a compiler, however,
+so the no-<code>BP</code> option is realistic in practice (where
+nearly all code is generated by a compiler).  We prefer the
+more humane <code>BP</code> scheme for this course in large part
+because it makes example code easier to understand.
+
+  
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.6.1.2"
+     SECTION="16.6.1.2">Order of Stacked Arguments</div>
+<a name='TARGET_16.6.1.2'></a>
+<h4>16.6.1.2.  Order of Stacked Arguments</h4>
+
+
+
+
+
+
+
+It is important to note that the above pattern for accessing the $j{th}$
+argument would not work if the arguments were stacked in the opposite
+order.  By our convention, the first argument always appears in the
+stack frame at an offset of -12 from its base address.
+If the arguments were stacked in the inverse order, the offset between
+the base address and the $j{th}$ argument would depend on the number
+of arguments, complicating argument access considerably.
+
+<p></p>
+A consequence of this ordering, however, is that the caller must push
+arguments onto the stack in <em>inverse</em> order from their left-to-right
+sequence in common notation.
+
+<inset float="right"
+       caption="Call to <code>f(1,2,3)</code>"
+       width="250px">
+  <codeblock>
+  CMOVE(3, R0)  PUSH(R0)
+  CMOVE(2, R0)  PUSH(R0)
+  CMOVE(1, R0)  PUSH(R0)
+  BR(proc, LP)
+  DEALLOCATE(3)
+</codeblock></inset>
+
+Thus the call <code>f(1, 2, 3)</code> to the 3-argument procedure f
+must be translated as shown to the right.
+Note that there is no real cost to this convention: it is as easy for
+a compiler to generate the above code as it would be to push the
+arguments in the more straightforward order.
+
+<p></p>
+This choice has other advantages as well.  Since early arguments can
+be accessed by the callee without knowing the total number of arguments,
+it is possible to define procedures taking a variable number of arguments --
+say, a procedure $sum(k, a_1, a_2, ..., a_k)$ that computes the sum of
+$a_1 ... a_k$ where $k$ is specified as its first argument.
+
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.7"
+     SECTION="16.7">Caller/Callee Contract</div>
+<a name='TARGET_16.7'></a>
+<h2>16.7.  Caller/Callee Contract</h2>
+
+
+
+
+We now have the elements of a standard "contractual" relationship
+beteen the callers and callees of procedures.
+
+<inset float="left"
+       width="400px"
+       pngfile="procedure-contract"
+       ></inset>
+
+Generally, the caller deals with arguments: putting them onto the stack
+prior to the call, and removing them following the call.  The
+caller is responsible for transferring control to the callee, and
+ensuring that <code>LP</code> has a proper return address on entry.
+The callee is responsible for computing the promised result, leaving
+it in <code>R0</code>, and returning to the caller with its state
+(stack and registers) preserved, save <code>R0</code> which contains
+the return value (if any).
+
+<p></p>
+There are many common variations in the details of this protocol.
+Some versions require that only a subset of the registers be preserved,
+e.g. designating <code>R0-R3</code> as "temporary" registers whose
+contents may be trashed by a procedure call.  Other schemes allow
+the first several arguments to be passed in registers rather than
+on the stack.  Each of these issues has advantages and disadvantages.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.7.1"
+     SECTION="16.7.1">Code Sequences</div>
+<a name='TARGET_16.7.1'></a>
+<h3>16.7.1.  Code Sequences</h3>
+
+
+
+
+
+
+
+
+
+
+
+It is common to establish standard instruction sequences that
+fulfill various steps of a procedure call.
+
+<p></p>
+
+<inset float="right"
+       width="250px"
+       caption="Calling Sequence">
+  <codeblock>
+    PUSH($arg_N$)
+    ...
+    PUSH($arg_1$)
+    BR(f, LP)
+    DEALLOCATE(N)
+}</codeblock></inset>
+The first such instruction sequence is the call itself: the <em>calling sequence</em>
+executed by the caller to invoke the procedure.  Note that arguments are shown
+stacked by consecutive <code>PUSH</code> operations; in practice, there may
+be interspersed instructions computing the value of each argument as it is
+stacked.
+
+<p></p>
+
+<inset float="right"
+       width="250px"
+       caption="Entry Sequence">
+  <codeblock>
+    PUSH(LP)
+    PUSH(BP)
+    MOVE(SP, BP)
+    ALLOCATE(nlocals)
+    (push other regs)
+}</codeblock></inset>
+
+The first few instructions executed by the callee are termed the <em>entry sequence</em>,
+and establish the new stack frame and <code>BP</code> value.  Again variations
+are possible; for example, the <code>ALLOCATE</code> may be eliminated if the
+callee requires no local variables.
+
+<p></p>
+
+<inset float="right"
+       width="250px"
+       caption="Return Sequence">
+  <codeblock>
+    (pop regs, reverse order)
+    (put return value in R0)
+    MOVE(BP, SP)
+    POP(BP)
+    POP(LP)
+    JMP(LP)
+}</codeblock></inset>
+
+The final instructions executed by the callee are the <em>return sequence</em>,
+responsible for restoring the callee's state and returning control.  It performs
+roughly the reverse of the steps performed by the entry sequence; a notable
+asymmetry, however, is its lack of a <code>DEALLOCATE</code> to undo the
+<code>ALLOCATE</code> of the entry sequence.  While a <code>DEALLOCATE</code>
+might be harmlessly included in the return sequence, it is unnecessary since
+the <code>MOVE(BP,SP)</code> does a "brute force" reset of <code>SP</code>
+to the proper value.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.7.2"
+     SECTION="16.7.2">Example&#58; GCD Procedure</div>
+<a name='TARGET_16.7.2'></a>
+<h3>16.7.2.  Example&#58; GCD Procedure</h3>
+
+
+
+
+
+
+
+
+
+
+
+Consider a procedure <code>gcd(a, b)</code> which computes the
+<em>greatest common divisor</em> of two positive integers.
+
+<inset float="left"
+       width="250px"
+       caption="Euclid's Algorithm">
+  <codeblock>
+int gcd(a, b) {
+  if (a == b) return a;
+  if (a > b) return gcd(a-b, b);
+  else return gcd(a, b-a);
+}</codeblock></inset>
+
+A time-honored algorithm to for <code>gcd</code> is shown, in C, to the left.
+Note that the algorithm itself contains two recursive calls to <code>gcd</code>.
+The reader might verify that it computes <code>gcd(6,15)</code>, for example via the steps
+<code>gcd(6,15) &rarr; gcd(6,9) &rarr; gcd(6,3) &rarr; gcd(3,3) &rarr; 3</code>.
+
+<p></p>
+<inset float="right"
+       width="240px"
+       pngfile="gcd.uasm"
+       click="../../tools/bsim_workbook.html?gcd=../notes/code/gcd.uasm&*beta.uasm=../notes/code/beta.uasm"
+       ></inset>
+
+A runnable translation of <code>gcd</code> to Beta assembly language is shown to the right.
+Note that the first few instructions correspond to our boiler-plate <em>entry sequence</em>,
+and the instructions following the tag <code>rtn:</code> constitute a <em>return sequence</em>
+that is shared among the three <code>return</code>s in the C code.
+Each of the two recursive calls exemplifies the <em>calling sequence</em>.
+
+<p></p>
+Clicking this diagram will present a runnable simulation of this code,
+together with a tiny main program that sets up the stack and calls <code>gcd</code>
+with sample argument values.  It is worth experimenting with this setup to
+familiarize yourself with the <a href="#bsimx.pdf">Beta simulator</a>:
+try running, single-stepping, changing argument values, and setting breakpoints.
+Uncommenting the breakpoint at line 34, for example, causes the simulator to
+pause with arguments in <code>R0</code> and <code>R1</code> as each <code>gcd</code>
+call is entered.
+<p></p>
+If you feel ambitious, you might look for ways to improve the code by making it
+shorter and/or faster.
+
+<p></p>
+We might use <code>gcd</code> to determine whether a pair of positive integers is
+<em>relatively prime</em> or <em>coprime</em> by defining the simple procedure
+shown to the left.
+
+<inset float="left"
+       width="250px"
+       caption="<code>coprime</code> Procedure">
+  <codeblock>
+int coprime(a, b) {
+  return gcd(a, b) == 1;
+}</codeblock></inset>
+
+Note that this procedure simply calls <code>gcd</code> on the supplied
+arguments and compares the result to one; it returns a Boolean (true/false)
+value, reflecting the fact that <code>a</code> and <code>b</code> are
+relatively prime if and only if their greatest common divisor is one.
+
+<p></p>
+<inset float="right"
+       width="240px"
+       pngfile="coprime"
+       caption="<code>coprime</code> Procedure"
+       click="../../tools/bsim_workbook.html?coprime=../notes/code/coprime.uasm&*beta.uasm=../notes/code/beta.uasm"
+       ></inset>
+
+The straightforward translation of <code>coprime</code> is shown to the right;
+clicking it yields a runnable example, including <code>gcd</code> and a test
+case.
+
+<p></p>
+
+Note that the Boolean (1 or 0) value produced by the <code>CMPEEQC</code>
+instruction, comparing the value returned by <code>gcd</code> with 1, is
+itself returned as the result of the <code>coprime</code> call.
+
+Again, we recommend experimenting with this example: verify that while
+33 and 28 are relatively prime, 35 and 28 are not.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.7.3"
+     SECTION="16.7.3">Exploring BSim</div>
+<a name='TARGET_16.7.3'></a>
+<h3>16.7.3.  Exploring BSim</h3>
+
+
+
+
+
+
+
+
+
+
+
+At this point, the reader is encouraged to run this sample code
+and gain familiarity with BSim.
+
+<inset float="right"
+       width="240px"
+       pngfile="coprime-bsim"
+       caption="BSim Run"
+       click="../../tools/bsim_workbook.html?coprime=../notes/code/coprime.uasm&*beta.uasm=../notes/code/beta.uasm"
+       ></inset>
+
+Clicking the image to the right will invoke BSim in a new
+window, running the example code along with <code>bsim.uasm</code>
+and required setup code.
+After making any desired edits to the source code, click <em>assemble</em>
+to translate and load the result into the simulated Beta memory.  If
+no errors are detected in the translation, you'll see a summary of CPU
+state (registers) along with scrollable windows showing several regions
+of memory.  Buttons at the top left will single-step, reload, or run the
+program to completion (or until it hits a breakpoint).
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.7.4"
+     SECTION="16.7.4">Stack Detective Skills</div>
+<a name='TARGET_16.7.4'></a>
+<h3>16.7.4.  Stack Detective Skills</h3>
+
+
+
+
+
+
+
+
+
+
+
+Skilled assembly language programmers develop masterful techniques for
+debugging that involve deducing details of a program's state and history
+from binary snapshots of its memory.
+One such technique, often termed <em>stack crawling</em>, deals with
+using the critical information in the stack to reconstruct the history
+of nested calls that led to its current state.
+
+<p></p>
+For a simple but concrete example, suppose <code>coprime(4,6)</code>
+is called with the above <code>coprime</code> and <code>gcd</code>
+implementations.
+
+<p></p>
+<inset float="left"
+       width="120px"
+       pngfile="coprime-stack-sketch"
+       caption="Expected Frames"
+       ></inset>
+
+Prior to diving into the details of stacked hex values, it is worth envisioning the
+general structure we expect our litte example to induce on the
+stack.  From the C sources, we expect <code>coprime(4,6)</code>
+to invoke <code>gcd(4,6)</code>, invoking in turn the recursive
+calls to <code>gcd</code> diagramed to the left.  The recursion
+bottoms out with a call to <code>gcd(2,2)</code>, which returns
+2; this value is passed up through the stacked calls, and is
+returned as the value of <code>coprime(6,4)</code>.
+Each of these nested calls generates a stack frame; at the
+point of deepest nesting (during the call to <code>gcd(2,2)</code>)
+we expect the laout of frames depicted above.
+
+<p></p>
+Lets corroborate this understanding by 
+starting our <code>coprime(4,6)</code> example
+and, after running a while, stopping execution at the (commented) breakpoint shown at line 34
+of the above <code>gcd</code> listing, i.e. when it is about to
+execute the <code>CMPEQ</code> instruction.
+Note that you can duplicate this experiment by clicking on the
+<code>coprime</code> code, editing the source file to specify
+arguments and enable the <code>.breakpoint</code>, assembling,
+and clicking <em>run</em> several times.
+
+<p></p>
+<inset float="right"
+       width="160px"
+       pngfile="coprime-stack-1"
+       caption="Stack Dump"
+       ></inset>
+
+We find that the stopped program has <code>BP=0x174</code>,
+<code>SP=0x17c</code>, and a stack containing the values 
+shown on the right.  What can we determine about the history
+and state of the computation?
+
+<p></p>
+In puzzling over this programmer's analog of an archaeological dig,
+it is useful to annotate the stack dump with
+some deductions.  We start by marking the locations pointed
+to by the values in <code>SP</code> and <code>BP</code>,
+identifying the top of the stack and the base of the current
+stack frame.
+
+<p></p>
+Our first deductions come from locations surrounding <code>BP</code>:
+since we know the program is stopped within <code>gcd</code>, we know
+the format of the local stack frame.  We annotate the stack dump to
+identify the values below <code>BP=0x174</code> as saved <code>LP</code>,
+saved <code>BP</code> and the arguments <code>a</code> and <code>b</code>.
+The value pointed to by <code>BP</code> is the saved <code>R1</code>,
+followed by the saved <code>R2</code>.  We might note that <code>0x174</code>
+is the base of the stack frame corresponding to a call to <code>gcd(2,2)</code>.
+
+<p></p>
+Next, we can follow the saved <code>BP</code> pointer in
+<code>0x16c</code> to the base of the caller's frame at
+<code>0x15c</code>.
+
+
+<inset float="left"
+       width="260px"
+       caption="Stack Crawl"
+       ><codeblock>
+124 00000006 arg a
+128 00000004 arg b
+12c 00000000 old BP
+130 8000002c old LP
+134 00000006 arg b coprime(4,6)
+138 00000004 arg a
+13c 00000134 old BP
+140 80000060 old LP
+144 00000006 old R1 gcd(4,6)
+148 00000004 old R2
+14c 00000002 arg b
+150 00000004 arg a
+154 00000144 old BP
+158 8000011c old LP
+15c 00000002 old R1 gcd(4,2)
+160 00000001 old R2
+164 00000002 arg b
+168 00000002 arg a
+16c 0000015c old BP
+170 800000fc old LP
+BP->00000002 old R1 gcd(2,2)
+178 00000000 old R2
+SP->...
+</codeblock></inset>
+
+Using this base address, we annotate values stacked by the <code>gcd(4,2)</code>,
+and continue up the stack until we reach the initial call <code>coprime(4,6)</code>.
+The result might be the annotated stack dump shown to the left.
+
+<p></p>
+Note that its structure is consistent
+with the layout we expected; of course, the annotated dump
+contains much greater detail.
+We can deduce, for example, that <code>coprime(4,6)</code>
+was called from location <code>0x28</code> since the
+corresponding return address points to the immediately
+following instruction.
+
+<p></p>
+Observe that all stacked PC values in our example
+have the Kernel bit (discussed in <a href='../../notes/isas/notes.html#TARGET_14.9.2'>Section 14.9.2</a>) set,
+reflecting that the Beta starts running in Kernel mode.
+
+
+<!-- CHAPTER SUMMARY ---------------------------------------------->
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/stacks/notes.html#TARGET_16.8"
+     SECTION="16.8">Chapter Summary</div>
+<a name='TARGET_16.8'></a>
+<h2>16.8.  Chapter Summary</h2>
+
+
+
+
+This Chapter focuses on a set of protocols for implementing
+<em>procedures</em>, an important abstraction in the construction
+of software systems.
+The principal technology relied upon is the use of a single
+<em>stack</em>, a simple and effective means for allocating
+and de-allocating blocks of storage in situations whose
+storage needs conform to the last-in-first-out constraints
+of <em>stack discipline</em>.
+
+<p></p>
+Happily, many common storage usage patterns fit naturally
+with the constraints of stack discipline.  In addition to
+nested procedure call/return support, these include the
+entry/exit of code blocks in common block-structured compiled
+language, and the nesting of interrupt handler invocations
+mentioned in <a href='../../notes/isas/notes.html#TARGET_14.9'>Section 14.9</a> and explored in detail
+in Chapters 22 and .
+
+<p></p> 
+However, not all allocation/deallocation needs conform neatly
+to stack discipline.  These include several situations that
+arise naturally in common languages, such as the nesting of
+procedure <em>definitions</em> mentioned in
+<a href='../../notes/compiled/notes.html#TARGET_17'>Chapter 17</a>; support for these patterns requires
+the use of a storage <em>heap</em>, a more sophisticated
+allocation/deallocation pool that liberates the user from
+the requirements of stack discipline.
+
+<p></p>
+It is noteworthy that the combined allocation/deallocation pattern
+arising from the parallel execution of several asynchronous
+sequential <em>processes</em> does not in general obey stack
+discipline, even if each process obeys stack discipline.
+As we will see in <a href='../../notes/timesharing/notes.html#TARGET_22'>Chapter 22</a>, we
+deal with such systems by allocating a separate stack for
+each sequential process.
+
+
+
+
+
+
+    <div class="footer" style="font-size: small;">
+    <p/><hr/><p/>
+    <!--Last revised 2016-03-01 13:34:57 ward-->
+
+    <br>
+    Copyright &copy; 2015-2017 M.I.T. Department of Electrical Engineering and Computer Science
+
+    <br>
+    Your use of this site and materials is subject to our
+    <a href="../../terms.html">terms of use</a>.
+</div>
+
+  </div>
+</body>
+</html>

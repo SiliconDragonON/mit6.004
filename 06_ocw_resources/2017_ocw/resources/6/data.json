@@ -1,0 +1,43 @@
+{
+  "audience": [],
+  "content": "",
+  "content_type": "resource",
+  "description": "",
+  "draft": false,
+  "end_time": "",
+  "file": null,
+  "file_size": "11328568",
+  "file_type": "",
+  "image_metadata": {
+    "caption": "",
+    "credit": "",
+    "image-alt": ""
+  },
+  "iscjklanguage": false,
+  "learning_resource_types": [
+    "Lecture Videos"
+  ],
+  "level": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "",
+  "optional_tab_title": "",
+  "optional_text": "",
+  "parent_title": "21.2 Topic Videos",
+  "parent_type": "CourseSection",
+  "related_resources_text": "",
+  "resource_index_text": "",
+  "resourcetype": "Video",
+  "start_time": "",
+  "title": "6.004 Wrap-up",
+  "uid": "c46ec4fe-2022-7ac8-8fca-564699a41f44",
+  "video_files": {
+    "archive_url": "https://archive.org/download/MIT6.004S17/MIT6_004S17_21-02-06_300k.mp4",
+    "video_captions_file": "/courses/6-004-computation-structures-spring-2017/fc88e01ff44a526db116cd1e92b357e0_R6EzJKevAE8.vtt",
+    "video_thumbnail_file": "https://img.youtube.com/vi/R6EzJKevAE8/default.jpg",
+    "video_transcript_file": "/courses/6-004-computation-structures-spring-2017/63e45575db8f2e48aa430c348d4812be_R6EzJKevAE8.pdf"
+  },
+  "video_metadata": {
+    "video_tags": "6-004-computation-structures-spring-2017, computation structures, summary",
+    "youtube_id": "R6EzJKevAE8"
+  }
+}

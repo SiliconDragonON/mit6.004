@@ -1,0 +1,1292 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Lecture Videos on MIT OpenCourseWare</title>
+    <link>/resources/lecture-videos/</link>
+    <description>Recent content in Lecture Videos on MIT OpenCourseWare</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="/resources/lecture-videos/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>6.004 Wrap-up</title>
+      <link>/resources/6/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/6/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>A Common Challenge Students Face: Developing Confidence in Systematically Solving Problems</title>
+      <link>/resources/a-common-challenge-students-face-developing-confidence-in-systematically-solving-problems/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/a-common-challenge-students-face-developing-confidence-in-systematically-solving-problems/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Activation Records and Stacks (8:41)</title>
+      <link>/resources/activation-records-and-stacks-8-41-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/activation-records-and-stacks-8-41-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>ALU Instructions (6:57)</title>
+      <link>/resources/alu-instructions-6-57-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/alu-instructions-6-57-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>ALU Instructions (7:00)</title>
+      <link>/resources/alu-instructions-7-00-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/alu-instructions-7-00-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>An Interview with Christopher Terman on Teaching Computation Structures</title>
+      <link>/resources/an-interview-with-christopher-terman-on-teaching-computation-structures/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/an-interview-with-christopher-terman-on-teaching-computation-structures/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Analog Signaling (7:20)</title>
+      <link>/resources/analog-signaling-7-20-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/analog-signaling-7-20-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Assembly Wrap-up (4:44)</title>
+      <link>/resources/assembly-wrap-up-4-44-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/assembly-wrap-up-4-44-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Associative Caches (9:32)</title>
+      <link>/resources/associative-caches-9-32-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/associative-caches-9-32-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Atomic Transactions</title>
+      <link>/resources/atomic-transactions-8-25-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/atomic-transactions-8-25-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Basic 5-Stage Pipeline</title>
+      <link>/resources/basic-5-stage-pipeline-7-01-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/basic-5-stage-pipeline-7-01-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Basics of Virtual Memory</title>
+      <link>/resources/basics-of-virtual-memory-12-19-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/basics-of-virtual-memory-12-19-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Beta Junkyard</title>
+      <link>/resources/beta-junkyard/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/beta-junkyard/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Beyond Inverters (5:29)</title>
+      <link>/resources/beyond-inverters-5-29-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/beyond-inverters-5-29-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Binary Multiplication (6:03)</title>
+      <link>/resources/binary-multiplication-6-03-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/binary-multiplication-6-03-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Block Size; Cache Conflicts (6:04)</title>
+      <link>/resources/block-size-cache-conflicts-6-04-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/block-size-cache-conflicts-6-04-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Branches (6:19)</title>
+      <link>/resources/branches-6-19-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/branches-6-19-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Building Blocks (10:13)</title>
+      <link>/resources/building-blocks-10-13-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/building-blocks-10-13-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Building the MMU</title>
+      <link>/resources/building-the-mmu-10-16-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/building-the-mmu-10-16-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Buses</title>
+      <link>/resources/buses-4-54-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/buses-4-54-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Cache Coherence</title>
+      <link>/resources/cache-coherence-9-30-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/cache-coherence-9-30-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Caches (5:54)</title>
+      <link>/resources/caches-5-54-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/caches-5-54-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Carry-lookahead Adders (5:19)</title>
+      <link>/resources/carry-lookahead-adders-5-19-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/carry-lookahead-adders-5-19-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Carry-select Adders (5:40)</title>
+      <link>/resources/carry-select-adders-5-40-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/carry-select-adders-5-40-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Circuit Interleaving (7:08)</title>
+      <link>/resources/circuit-interleaving-7-08-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/circuit-interleaving-7-08-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>CMOS Gates (3:40)</title>
+      <link>/resources/cmos-gates-3-40-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/cmos-gates-3-40-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>CMOS Recipe (5:15)</title>
+      <link>/resources/cmos-recipe-5-15-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/cmos-recipe-5-15-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>CMOS Timing (10:03)</title>
+      <link>/resources/cmos-timing-10-03-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/cmos-timing-10-03-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Combinational Devices (6:06)</title>
+      <link>/resources/combinational-devices-6-06-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/combinational-devices-6-06-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Communication Topologies (6:28)</title>
+      <link>/resources/communication-topologies-6-28-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/communication-topologies-6-28-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Compiler Frontend (4:32)</title>
+      <link>/resources/compiler-frontend-4-32-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/compiler-frontend-4-32-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Compiling a Procedure (4:45)</title>
+      <link>/resources/compiling-a-procedure-4-45-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/compiling-a-procedure-4-45-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Compiling Expressions (8:34)</title>
+      <link>/resources/compiling-expressions-8-34-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/compiling-expressions-8-34-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Compiling Statements (3.53)</title>
+      <link>/resources/compiling-statements-3/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/compiling-statements-3/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Computability, Universality (6:01)</title>
+      <link>/resources/computability-universality-6-01-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/computability-universality-6-01-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Conceptualizing Online Courses as Educational Labs</title>
+      <link>/resources/conceptualizing-online-courses-as-educational-labs/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/conceptualizing-online-courses-as-educational-labs/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Concrete Encoding of Information (4:16)</title>
+      <link>/resources/concrete-encoding-of-information-4-16-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/concrete-encoding-of-information-4-16-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Constant Operands (5:29)</title>
+      <link>/resources/constant-operands-5-29-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/constant-operands-5-29-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Contexts</title>
+      <link>/resources/contexts-4-57-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/contexts-4-57-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Control Hazards</title>
+      <link>/resources/control-hazards-11-25-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/control-hazards-11-25-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Control Structures (2:16)</title>
+      <link>/resources/control-structures-2-16-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/control-structures-2-16-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>D Latch (6:12)</title>
+      <link>/resources/d-latch-6-12-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/d-latch-6-12-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>D Register (5:06)</title>
+      <link>/resources/d-register-5-06-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/d-register-5-06-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>D Register Timing (5:46)</title>
+      <link>/resources/d-register-timing-5-46-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/d-register-timing-5-46-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Data Hazards</title>
+      <link>/resources/data-hazards-14-37-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/data-hazards-14-37-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Data-level Parallelism</title>
+      <link>/resources/data-level-parallelism-6-44-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/data-level-parallelism-6-44-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Datapaths and FSMs (5:17)</title>
+      <link>/resources/datapaths-and-fsms-5-17-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/datapaths-and-fsms-5-17-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Deadlock</title>
+      <link>/resources/deadlock-7-36-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/deadlock-7-36-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Dealing with Noise (4:20)</title>
+      <link>/resources/dealing-with-noise-4-20-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/dealing-with-noise-4-20-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Digital State (10:05)</title>
+      <link>/resources/digital-state-10-05-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/digital-state-10-05-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Direct-mapped Caches (7:09)</title>
+      <link>/resources/direct-mapped-caches-7-09-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/direct-mapped-caches-7-09-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>DRAM (5:10)</title>
+      <link>/resources/dram-5-10-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/dram-5-10-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Encoding (3:49)</title>
+      <link>/resources/encoding-3-49-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/encoding-3-49-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Engineering Learning Materials: An Iterative Process</title>
+      <link>/resources/engineering-learning-materials-an-iterative-process/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/engineering-learning-materials-an-iterative-process/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Entropy (2:49)</title>
+      <link>/resources/entropy-2-49-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/entropy-2-49-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Equivalent States; Implementation (6:03)</title>
+      <link>/resources/equivalent-states-implementation-6-03-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/equivalent-states-implementation-6-03-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Error Correction (1:34)</title>
+      <link>/resources/error-correction-1-34-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/error-correction-1-34-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Error Detection (5:09)</title>
+      <link>/resources/error-detection-5-09-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/error-detection-5-09-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Even More Memory Hierarchy</title>
+      <link>/resources/even-more-memory-hierarchy-7-09-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/even-more-memory-hierarchy-7-09-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Example: Match Handler with OS (5:23)</title>
+      <link>/resources/example-match-handler-with-os-5-23-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/example-match-handler-with-os-5-23-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Example: Priorities in Action!</title>
+      <link>/resources/example-priorities-in-action-6-52-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/example-priorities-in-action-6-52-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Exceptions (6:04)</title>
+      <link>/resources/exceptions-6-04-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/exceptions-6-04-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Exceptions and Interrupts</title>
+      <link>/resources/exceptions-and-interrupts-5-18-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/exceptions-and-interrupts-5-18-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Finite State Machines (5:56)</title>
+      <link>/resources/finite-state-machines-5-56-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/finite-state-machines-5-56-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Fixed-length Encodings (5:51)</title>
+      <link>/resources/fixed-length-encodings-5-51-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/fixed-length-encodings-5-51-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>FSM States (3:45)</title>
+      <link>/resources/fsm-states-3-45-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/fsm-states-3-45-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hallway Learning: The Value of Common Learning Experiences at the Undergraduate Level</title>
+      <link>/resources/hallway-learning-the-value-of-common-learning-experiences-at-the-undergraduate-level/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/hallway-learning-the-value-of-common-learning-experiences-at-the-undergraduate-level/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Handling Illegal Instructions</title>
+      <link>/resources/handling-illegal-instructions-7-29-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/handling-illegal-instructions-7-29-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Huffman Code (1:20)</title>
+      <link>/resources/huffman-code-1-20-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/huffman-code-1-20-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Huffman&#39;s Algorithm (2:09)</title>
+      <link>/resources/huffman-s-algorithm-2-09-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/huffman-s-algorithm-2-09-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Improving Beta Performance</title>
+      <link>/resources/improving-beta-performance-9-50-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/improving-beta-performance-9-50-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Instruction Macros (7:39)</title>
+      <link>/resources/instruction-macros-7-39-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/instruction-macros-7-39-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Instruction-level Parallelism</title>
+      <link>/resources/instruction-level-parallelism-13-57-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/instruction-level-parallelism-13-57-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Intepretation and Compilation (9:36)</title>
+      <link>/resources/intepretation-and-compilation-9-36-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/intepretation-and-compilation-9-36-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Interprocess Communication</title>
+      <link>/resources/interprocess-communication-9-00-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/interprocess-communication-9-00-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Intro to Assembly Language (8:13)</title>
+      <link>/resources/intro-to-assembly-language-8-13-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/intro-to-assembly-language-8-13-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Inverting Logic (7:26)</title>
+      <link>/resources/inverting-logic-7-26-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/inverting-logic-7-26-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Jumps (3:24)</title>
+      <link>/resources/jumps-3-24-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/jumps-3-24-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Jumps and Branches (7:46)</title>
+      <link>/resources/jumps-and-branches-7-46-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/jumps-and-branches-7-46-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Karnaugh Maps (10:57)</title>
+      <link>/resources/karnaugh-maps-10-57-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/karnaugh-maps-10-57-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Latency and Throughput (6:17)</title>
+      <link>/resources/latency-and-throughput-6-17-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/latency-and-throughput-6-17-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lenient Gates (4:21)</title>
+      <link>/resources/lenient-gates-4-21-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/lenient-gates-4-21-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Load and Store (4:34)</title>
+      <link>/resources/load-and-store-4-34-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/load-and-store-4-34-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Logic Simplification (5:00)</title>
+      <link>/resources/logic-simplification-5-00-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/logic-simplification-5-00-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Meet the Educator</title>
+      <link>/resources/meet-the-educator/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/meet-the-educator/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Memory Access (2:56)</title>
+      <link>/resources/memory-access-2-56-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/memory-access-2-56-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Memory Technologies (4:16)</title>
+      <link>/resources/memory-technologies-4-16-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/memory-technologies-4-16-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>MMU Improvements</title>
+      <link>/resources/mmu-improvements-7-33-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/mmu-improvements-7-33-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Models of Computation (6:12)</title>
+      <link>/resources/models-of-computation-6-12-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/models-of-computation-6-12-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>MOSFET: Electrical View (8:10)</title>
+      <link>/resources/mosfet-electrical-view-8-10-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/mosfet-electrical-view-8-10-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>MOSFET: Physical View (7:59)</title>
+      <link>/resources/mosfet-physical-view-7-59-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/mosfet-physical-view-7-59-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Multiplexers (3:14)</title>
+      <link>/resources/multiplexers-3-14-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/multiplexers-3-14-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Multiplier Tradeoffs (5:13)</title>
+      <link>/resources/multiplier-tradeoffs-5-13-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/multiplier-tradeoffs-5-13-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Non-volatile Storage; Using the Hierarchy (8:43)</title>
+      <link>/resources/non-volatile-storage-using-the-hierarchy-8-43-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/non-volatile-storage-using-the-hierarchy-8-43-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Optimization and Code Generation (8:23)</title>
+      <link>/resources/optimization-and-code-generation-8-23-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/optimization-and-code-generation-8-23-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>OS Device Handlers</title>
+      <link>/resources/os-device-handlers-6-07-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/os-device-handlers-6-07-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Page Faults</title>
+      <link>/resources/page-faults-6-47-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/page-faults-6-47-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Part 1 Wrap-up (3:02)</title>
+      <link>/resources/part-1-wrap-up-3-02-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/part-1-wrap-up-3-02-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pipelined Beta</title>
+      <link>/resources/pipelined-beta/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/pipelined-beta/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pipelined Circuits (6:11)</title>
+      <link>/resources/pipelined-circuits-6-11-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/pipelined-circuits-6-11-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pipelining Methodology (5:59)</title>
+      <link>/resources/pipelining-methodology-5-59-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/pipelining-methodology-5-59-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pipelining Summary</title>
+      <link>/resources/pipelining-summary-1-55-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/pipelining-summary-1-55-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Point-to-point Communication</title>
+      <link>/resources/point-to-point-communication-6-46-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/point-to-point-communication-6-46-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Power Dissipation (11:48)</title>
+      <link>/resources/power-dissipation-11-48-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/power-dissipation-11-48-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Procedures (10:04)</title>
+      <link>/resources/procedures-10-04-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/procedures-10-04-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Processes</title>
+      <link>/resources/processes-8-36-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/processes-8-36-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Programmable Datapaths (4:50)</title>
+      <link>/resources/programmable-datapaths-4-50-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/programmable-datapaths-4-50-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Quantifying Information (5:22)</title>
+      <link>/resources/quantifying-information-5-22-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/quantifying-information-5-22-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Read-only Memories (5:38)</title>
+      <link>/resources/read-only-memories-5-38-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/read-only-memories-5-38-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Real Time (5:47)</title>
+      <link>/resources/real-time-5-47/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/real-time-5-47/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Recap: Virtual Memory</title>
+      <link>/resources/recap-virtual-memory-4-57-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/recap-virtual-memory-4-57-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Roboant Example (5:33)</title>
+      <link>/resources/roboant-example-5-33-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/roboant-example-5-33-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Self-timed Circuits (6:21)</title>
+      <link>/resources/self-timed-circuits-6-21-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/self-timed-circuits-6-21-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Semaphore Implementation (4:16)</title>
+      <link>/resources/semaphore-implementation-4-16-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/semaphore-implementation-4-16-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Semaphores (7:31)</title>
+      <link>/resources/semaphores-7-31-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/semaphores-7-31-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sequential Circuit Timing (6:52)</title>
+      <link>/resources/sequential-circuit-timing-6-52-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sequential-circuit-timing-6-52-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Shared Memory &amp;amp; Caches</title>
+      <link>/resources/shared-memory-caches-5-50-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/shared-memory-caches-5-50-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Signed Integers: 2&#39;s complement (4:34)</title>
+      <link>/resources/signed-integers-2-s-complement-4-34-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/signed-integers-2-s-complement-4-34-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>SRAM (6:58)</title>
+      <link>/resources/sram-6-58-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sram-6-58-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Stack Detective (5:57)</title>
+      <link>/resources/stack-detective-5-57-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/stack-detective-5-57-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Stack Frame Organization (5:49)</title>
+      <link>/resources/stack-frame-organization-5-49-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/stack-frame-organization-5-49-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>State Transition Diagrams (11:18)</title>
+      <link>/resources/state-transition-diagrams-11-18-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/state-transition-diagrams-11-18-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Storage (6:37)</title>
+      <link>/resources/storage-6-37-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/storage-6-37-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Strong Priorities (7:56)</title>
+      <link>/resources/strong-priorities-7-56-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/strong-priorities-7-56-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sum of Products (9:38)</title>
+      <link>/resources/sum-of-products-9-38-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sum-of-products-9-38-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Summary (3:42)</title>
+      <link>/resources/summary-3-42-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/summary-3-42-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Supervisor Calls</title>
+      <link>/resources/supervisor-calls-6-52-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/supervisor-calls-6-52-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>SVCs for Input/Output (8:52)</title>
+      <link>/resources/svcs-for-input-output-8-52-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/svcs-for-input-output-8-52-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Symbols and Labels (4:24)</title>
+      <link>/resources/symbols-and-labels-4-24-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/symbols-and-labels-4-24-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Synchronization and Metastability (9:52)</title>
+      <link>/resources/synchronization-and-metastability-9-52-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/synchronization-and-metastability-9-52-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>System-level Interconnect</title>
+      <link>/resources/system-level-interconnect-3-57-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/system-level-interconnect-3-57-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>System-level Interfaces</title>
+      <link>/resources/system-level-interfaces-7-42-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/system-level-interfaces-7-42-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Teaching Large Lecture Classes: The Importance of Stories and Disfluency</title>
+      <link>/resources/teaching-large-lecture-classes-the-importance-of-stories-and-disfluency/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/teaching-large-lecture-classes-the-importance-of-stories-and-disfluency/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Fun is in the Doing of the Puzzle: Self-Paced Mastery Learning and Moving Beyond the Answer</title>
+      <link>/resources/the-fun-is-in-the-doing-of-the-puzzle-self-paced-mastery-learning-and-moving-beyond/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/the-fun-is-in-the-doing-of-the-puzzle-self-paced-mastery-learning-and-moving-beyond/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Locality Principle (7:12)</title>
+      <link>/resources/the-locality-principle-7-12-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/the-locality-principle-7-12-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Teaching Team: From Lab Assistants to Faculty Members, the Range of Experience is Key</title>
+      <link>/resources/the-teaching-team-from-lab-assistants-to-faculty-members-the-range-of-experience-is-key/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/the-teaching-team-from-lab-assistants-to-faculty-members-the-range-of-experience-is-key/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The von Neumann Model (10:29)</title>
+      <link>/resources/the-von-neumann-model-10-29-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/the-von-neumann-model-10-29-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Thread-level Parallelism</title>
+      <link>/resources/thread-level-parallelism-5-17-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/thread-level-parallelism-5-17-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Timesharing</title>
+      <link>/resources/timesharing-10-25-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/timesharing-10-25-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Timing Example (3:28)</title>
+      <link>/resources/timing-example-3-28-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/timing-example-3-28-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Uncomputable Functions (2:57)</title>
+      <link>/resources/uncomputable-functions-2-57-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/uncomputable-functions-2-57-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Useful Logic Gates (5:56)</title>
+      <link>/resources/useful-logic-gates-5-56-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/useful-logic-gates-5-56-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Using Browser-Based Programming Environments to Engage Students in the Practice of Engineering</title>
+      <link>/resources/using-browser-based-programming-environments-to-engage-students-in-the-practice-of-engineering/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/using-browser-based-programming-environments-to-engage-students-in-the-practice-of-engineering/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Using the MITx Platform to Structure Learning Sequences</title>
+      <link>/resources/using-the-mitx-platform-to-structure-learning-sequences/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/using-the-mitx-platform-to-structure-learning-sequences/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Using Voltages Digitally (4:28)</title>
+      <link>/resources/using-voltages-digitally-4-28-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/using-voltages-digitally-4-28-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Variable-length Encoding (3:40)</title>
+      <link>/resources/variable-length-encoding-3-40-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/variable-length-encoding-3-40-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Voltage Transfer Characteristic (5:06)</title>
+      <link>/resources/voltage-transfer-characteristic-5-06-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/voltage-transfer-characteristic-5-06-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VTC Example (2:18)</title>
+      <link>/resources/vtc-example-2-18-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/vtc-example-2-18-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Weak Priorities (5:10)</title>
+      <link>/resources/weak-priorities-5-10-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/weak-priorities-5-10-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>What is information? (2:16)</title>
+      <link>/resources/what-is-information-2-16-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/what-is-information-2-16-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>When Students Come with Different Backgrounds, Offer a Buffet of Learning Materials</title>
+      <link>/resources/when-students-come-with-different-backgrounds-offer-a-buffet-of-learning-materials/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/when-students-come-with-different-backgrounds-offer-a-buffet-of-learning-materials/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Wires</title>
+      <link>/resources/wires-9-43-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/wires-9-43-/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>With Online Fora, Being Stuck is Just a 10-Minute Process</title>
+      <link>/resources/with-online-fora-being-stuck-is-just-a-10-minute-process/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/with-online-fora-being-stuck-is-just-a-10-minute-process/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: A Better Beta</title>
+      <link>/resources/a-better-beta/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/a-better-beta/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Beta Assembly</title>
+      <link>/resources/beta-assembly/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/beta-assembly/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Beta Control Signals</title>
+      <link>/resources/beta-control-signals/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/beta-control-signals/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Cache Benefits</title>
+      <link>/resources/cache-benefits/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/cache-benefits/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Caches</title>
+      <link>/resources/caches/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/caches/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: CMOS Functions</title>
+      <link>/resources/worked-example-cmos-functions/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/worked-example-cmos-functions/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: CMOS Logic Gates</title>
+      <link>/resources/worked-example-cmos-logic-gates/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/worked-example-cmos-logic-gates/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Combinational Logic Timing</title>
+      <link>/resources/combinational-logic-timing/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/combinational-logic-timing/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Compilers</title>
+      <link>/resources/compilers/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/compilers/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Devices and Interrupts</title>
+      <link>/resources/devices-and-interrupts/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/devices-and-interrupts/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Error Correction</title>
+      <link>/resources/worked-example-error-correction/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/worked-example-error-correction/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: FSM Implementation</title>
+      <link>/resources/fsm-implementation/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/fsm-implementation/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: FSM States and Transitions</title>
+      <link>/resources/fsm-states-and-transitions/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/fsm-states-and-transitions/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Gates and Boolean Logic</title>
+      <link>/resources/gates-and-boolean-logic/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/gates-and-boolean-logic/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Huffman Encoding</title>
+      <link>/resources/worked-example-huffman-encoding/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/worked-example-huffman-encoding/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Karnaugh Maps</title>
+      <link>/resources/karnaugh-maps/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/karnaugh-maps/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Latch Implementation</title>
+      <link>/resources/latch-implementation/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/latch-implementation/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Operating Systems</title>
+      <link>/resources/operating-systems/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/operating-systems/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Pipelining</title>
+      <link>/resources/pipelining/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/pipelining/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Pipelining 2</title>
+      <link>/resources/pipelining-2/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/pipelining-2/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Procedures and Stacks</title>
+      <link>/resources/procedures-and-stacks/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/procedures-and-stacks/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Programmable Architectures</title>
+      <link>/resources/programmable-architectures/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/programmable-architectures/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Semaphores</title>
+      <link>/resources/semaphores/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/semaphores/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Sequential Logic Timing</title>
+      <link>/resources/sequential-logic-timing/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sequential-logic-timing/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: The Static Discipline</title>
+      <link>/resources/worked-example-the-static-discipline/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/worked-example-the-static-discipline/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Truth Tables</title>
+      <link>/resources/truth-tables/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/truth-tables/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Two&#39;s Complement Addition</title>
+      <link>/resources/worked-example-two-s-complement-addition/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/worked-example-two-s-complement-addition/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Two&#39;s Complement Representation</title>
+      <link>/resources/worked-example-two-s-complement-representation/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/worked-example-two-s-complement-representation/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Worked Example: Virtual Memory</title>
+      <link>/resources/virtual-memory/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/virtual-memory/data.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Write Strategies (4:16)</title>
+      <link>/resources/write-strategies-4-16-/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/write-strategies-4-16-/data.json</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

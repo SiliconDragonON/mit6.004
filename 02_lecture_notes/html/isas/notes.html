@@ -1,0 +1,3757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+<title>Instruction Set Architectures</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+<meta name="viewport" content="width=870">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WB1KGP4SW3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-WB1KGP4SW3');
+</script>
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({ tex2jax: {inlineMath: [['$','$'],
+  ['\\(','\\)']], processEscapes: true}, TeX: {equationNumbers: { autoNumber: "AMS" }}
+  });
+</script>
+<script type="text/javascript" async src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML'></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital@0;1&family=IBM+Plex+Sans+Condensed:ital@0;1&family=IBM+Plex+Sans:ital,wght@0,100;0,400;0,700;1,100;1,400;1,700&family=IBM+Plex+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+<script src="../../tools/jquery-3.2.1.min.js"></script>
+<link rel="stylesheet" href="../../tools/font-awesome.css">
+<link href="../../tools/workbook.css" rel="stylesheet" type="text/css">
+<script src="../../tools/workbook.js"></script>
+<script src="../../tools/answers.js"></script>
+
+</head>
+
+<body>
+  <div class="navigation">
+    <center><img src="../../title.gif" width="200" onclick="window.location='../../index.html';"></center>
+    <table width="100%">
+  <tr>
+    <td align="center">
+      <a href="../../lectures/index.html"><span class="navtab">lectures</span></a>
+    </td>
+    <td align="center">
+      <a href="../../videos/index.html"><span class="navtab">videos</span></a>
+    </td>
+    <td align="center">
+      <a href="../../worksheets/index.html"><span class="navtab">worksheets</span></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a class="selected" href="../../notes/index.html"><span class="navtab">notes</span></a>
+    </td>
+    <td align="center">
+      <a href="../../exercises/index.html"><span class="navtab">labs</span></a>
+    </td>
+  </tr>
+</table>
+
+<p><b><a href="../../playpen/contents.html">Contents</a></b><br/></p>
+
+
+
+
+<b>Preliminaries</b><br/>
+  <ul>
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   1. About this course</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   2. Engineering Abstraction</a><br/>
+
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+   </ul>
+
+<b>Digital Circuits</b><br/>
+  <ul>
+    
+      
+        
+    
+      
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/information/notes.html">
+ 	   3. Information</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/circuits/notes.html">
+ 	   4. Circuits</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/digitalabstraction/notes.html">
+ 	   5. The Digital Abstraction</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/cmos/notes.html">
+ 	   6. CMOS</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/combinational_logic/notes.html">
+ 	   7. Combinational Logic</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/sequential_logic/notes.html">
+ 	   8. Sequential Logic</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/fsms/notes.html">
+ 	   9. Finite State Machines</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/arbitration/notes.html">
+ 	   10. Synchronization and Arbitration</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/performance/notes.html">
+ 	   11. Performance Measures</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/tradeoffs/notes.html">
+ 	   12. Design Tradeoffs</a><br/>
+
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+   </ul>
+
+<b>Programmable Architectures</b><br/>
+  <ul>
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/models/notes.html">
+ 	   13. Models of Computation</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/isas/notes.html">
+ 	   14. Instruction Set Architectures</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/assembly/notes.html">
+ 	   15. Assembly Language</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/stacks/notes.html">
+ 	   16. Stacks and Procedures</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   17. Compiled Languages</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   18. Processor Implementation</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   19. Memory Systems</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   20. Pipelined Processors</a><br/>
+
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+   </ul>
+
+<b>Computer Systems</b><br/>
+  <ul>
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   21. Virtual Memory</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   22. Virtualizing the Processor</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   23. Devices &amp; Interrupts</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   24. System-level Communication</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   25. Concurrency &amp; Synchronization</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   26. Parallel Processing</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   27. Future of Computing</a><br/>
+
+        
+    
+   </ul>
+
+
+<p><center><i>Authored by Steve Ward</i></center></p>
+  
+
+
+
+
+  </div>
+  <div class="content">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14"
+     SECTION="14">Instruction Set Architectures</div>
+<a name='TARGET_14'></a>
+
+<h1>14.  Instruction Set Architectures</h1>
+
+
+In this Chapter, we begin the transition of our focus from the engineering
+of digital systems in general to the engineering of contemporary general
+purpose computers, the practical embodiment of the universal Turing
+machines of <a href='../../notes/models/notes.html#TARGET_13.4'>Section 13.4</a>.
+
+<p/>
+The universal TM was intended as a conceptual tool -- a thought experiment
+rather than a proposal for a practical implementation.  In practical terms,
+it suffers from at least three difficulties:
+
+<ol>
+
+  <li> <b>Infinite hardware:</b> an infinite tape as its main
+    storage resource.
+    </li>
+    
+  <li> <b>Performance limitations:</b>
+    including bit-serial computations, long access times for
+    distant memory locations on the tape.
+    </li>
+
+  <li> <b>Programming model:</b>
+    An unconstrained string of 1s and 0s on a tape
+    provide a poor programming interface for building and
+    maintaining large, modular software systems.
+  </li>
+      
+</ol>
+
+While the first two of these issues are fairly obvious, the last is
+a bit more subtle.
+Our desire to structure programs to reflect structure of a problem --
+for example, to be able to simply construct a program that computes
+$f(g(x))$ from two programs that compute $f(x)$ and $g(x)$ respectively --
+requires some discipline in the design of the programming interface
+itself.
+
+<p/>
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.1"
+     SECTION="14.1">Steps toward a General Purpose Computer</div>
+<a name='TARGET_14.1'></a>
+<h2>14.1.  Steps toward a General Purpose Computer</h2>
+
+
+
+
+We naturally tend to view algorithms for practical computations as sequences of
+operations: each algorithm is a recipe outlining a series of sequential steps
+to be followed.
+
+
+<inset pngfile="isas-fact-c"
+       float="right" width="150px"
+       caption="Factorial Computation"></inset>
+
+There may of course be conditionals and loops, as shown in the
+sample program to the right; but the code describes finite
+sequence of operations such as $a \leftarrow a \cdot b$ replacing
+the value of some variable $a$ with the product of the values $b$ and $c$.
+This C program computes $N!$ using
+a loop that is executed as the variable $b$
+is counted down from $N$ to $0$, accumulating
+in $a$ the product of all nonzero values of $b$ along the way.
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.1.1"
+     SECTION="14.1.1">Datapath vs. Control Circuitry</div>
+<a name='TARGET_14.1.1'></a>
+<h3>14.1.1.  Datapath vs. Control Circuitry</h3>
+
+
+
+
+
+
+
+
+
+
+
+<inset pngfile="isas-fact-fsm" float="left" width="250px"
+       caption="Factorial FSM"></inset>
+
+We might express the logic that orders the exection of the steps
+in this program execution as an FSM like that on the left.  A
+starting state initializes the $a$ and $b$ variable values, after
+which the loop state is executed so long as $b \neq 0$.
+At each looping step, $a$ is replaced by a new $a \cdot b$ product
+and $b$ is counted down, escaping the loop when $b = 0$.
+Once completed, our FSM halts with the answer -- $F!$ -- in $a$.
+
+<p/>
+To complete the construction of a factorial computer, we need
+to augment this FSM with the circuit for a <em>datapath</em>,
+controlled by our FSM, that implements the operations to be
+performed at each step.
+
+<inset pngfile="isas-fact-datapath.png"
+       float="right" width="300px"
+       caption="Fact(N) Data Path"></inset>
+
+The datapath might contain two registers to hold values of $a$ and $b$,
+allong with operators that perform multiplication and decrementing
+required by our algorithm.
+Note that we have chosen to represent $a$, $b$, and $N$ as 32-bit
+unsigned binary values; hence the widths of data lines within our
+data path are 32 bits.
+
+<p/>
+Our data path uses two 3-way multiplexors to select, on each
+clock cycle, inputs for the $a$ and $b$ registers.
+
+The select
+inputs to these multiplexors we view as control signal inputs to
+the datapath: inputs, generated by our separate control FSM,
+that control the operations and flow of data around the data
+path diagram.
+
+<p/>
+
+<inset pngfile="isas-fact-control"
+       float="right" width="150px"
+       caption="Fact(N) Control"></inset>
+
+The control FSM itself, shown to the right, is a simple clocked 3-state FSM
+whose state transition diagram is shown above.
+
+<inset pngfile="isas-fact-control-tt"
+       float="left" width="200px"
+       caption="Control FSM Logic"></inset>
+
+It has as its single input
+the 1-bit $z$ value from the data path indicating whether the contents of
+$b$ are zero.
+
+The ouputs of the FSM are the control signals required by
+the data path, <em>viz.</em> the select inputs for the two multiplexors.
+
+
+Logic for the control FSM, derived from the state transition diagram, is
+shown to the left.
+
+<p/>
+The decomposition of a system into control and data path subsystems
+is a common technique for structuring complex digital systems, and
+one that we will follow in the processor design of <a href='../../notes/cpu/notes.html#TARGET_18'>Chapter 18</a>.
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.1.2"
+     SECTION="14.1.2">Generalizing Datapath Design</div>
+<a name='TARGET_14.1.2'></a>
+<h3>14.1.2.  Generalizing Datapath Design</h3>
+
+
+
+
+
+
+
+
+
+
+
+The ad-hoc datapaths sketched in the above example could be generalized
+to allow a modestly wider range of computations to be implemented by modifying
+the logic of the control FSM.
+
+<inset pngfile="isas-fact2.png"
+       float="left" width="300px"
+       caption="Programmable Datapath"></inset>
+
+Consider for example the data path to the left, offering a
+set of four registers (labeled $R10$ through $R3$) and repertoire
+of four possible operations (sum, difference, product, and bitwise NAND).
+During each clock cycle, two <em>source</em> operands are selected from among the
+contents of the four registers via $a_{SEL}$ and $b_{SEL}$,
+and one the output of one of the four
+operators is selected by the $OP_{SEL}$ control signal.
+The result of the selected operation can optionally be routed to one
+<en>destination</en> regiser selected by the $W_{SEL}$ signal.
+The single input to the control FSM is the result of an equality
+test between the contents of the two selected source registers.
+<p/>
+This enhanced data path design can be used to compute factorial
+as well as a number of other interesting functions.  Of course, further
+enhancements are possible: a greater number of registers may be offered,
+as well as a larger repertoire of operations.
+Indeed, early multi-purpose machines similar to this design were
+constructed and used during the 1940s.
+Their programming typically involved setting myriad switches,
+establishing the logic of their FSM controller.
+
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.2"
+     SECTION="14.2">von Neumann Architecture</div>
+<a name='TARGET_14.2'></a>
+<h2>14.2.  von Neumann Architecture</h2>
+
+
+
+
+The multi-purpose architectures of the 1940s fail the test for
+Turing universality of <a href='../../notes/models/notes.html#TARGET_13.4.1'>Section 13.4.1</a>, for at least
+two simple reasons:
+
+<ol>
+
+  <li> A finite bound on the size of their control logic, hence
+    on the complexity of the "program" to be executed;
+    </li>
+
+  <li> A finite bound on the amount of data that can be stored
+    during the course of their computation.
+    </li>
+
+</ol>
+
+Both of these finiteness limitations are avoided by the infinite
+tape of the universal Turing machine, whose use for both program
+and data allows the two issues to be resolved by a single infinite
+resource.
+
+
+<p/>
+In 1945, John von Neumann
+<a href="#JVN1945">articulated a plan</a>
+for building
+general-purpose computers that has become known as the
+<em>von Neumann architecture</em> and remains the rough
+blueprint for general purpose computers to this day.
+
+<inset pngfile="vn"
+       float="right" width="200px"
+       caption="Main Memory"></inset>
+
+Major components of the von Neumann architecture include
+<ul>
+  <li>a <em>Central Processing Unit</em> or <em>CPU</em>,
+    comprising logic that performs actual computation;
+  </li>
+  <li> a <em>Main Memory</em> used to store both data and
+    coded instructions that constitute a <em>program</em>
+    for processing that data; and
+  </li>
+  <li>
+    an <em>Input/Output</em> component for communicating
+    inputs and results with the outside world.
+  </li>
+  
+</ul>
+
+This plan may be loosely viewed as a pragmatic adaptation of the
+Universal Turing Machine.
+Main memory serves the function of the Turing machine's infinite
+tape, storing both programs (coded as sequences of instructions)
+and data.
+Although the size of main memory is finite, its size is viewed
+as a parameter of the implementation: in theory, it can be
+expanded to whatever finite size is required by the current
+computation.
+As noted in <a href='../../notes/models/notes.html#TARGET_13.2.1'>Section 13.2.1</a>, such parameterization
+offers a practical alternative to making memory infinite.
+
+<p/>
+The CPU performs roughly the function of the FSM of a Turing
+machine, reading instructions from main memory and executing
+them, accessing data from memory in the process.
+
+<p/>
+The I/O provision of the von Neumann architecture an embellishment
+over the starkly minimalist approach to I/O used by Turing machines,
+which requires the infinite tape to double as the sole I/O device.
+The von Neumann plan anticipates dedicated I/O devices such as
+keyboards, displays, and bulk storage.
+
+<p/>
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.2.1"
+     SECTION="14.2.1">The Stored-Program Computer</div>
+<a name='TARGET_14.2.1'></a>
+<h3>14.2.1.  The Stored-Program Computer</h3>
+
+
+
+
+
+
+
+
+
+
+
+The use of a single memory subsystem to store both programs and data, inspired
+by the tape of the Universal Turing Machine, constitutes a major difference between
+von Neumann's proposal and prior <em>special-purpose</em> computers whose
+computational function was wired into their circuitry.
+
+<inset pngfile="isas-vn-memory"
+       float="left" width="200px"
+       caption="Main Memory"></inset>
+
+The von Neumann machine uses a single main memory, capable of holding a finite number
+of $W$-bit <em>words</em> of data, where the <em>word size</em> $W$ is a parameter
+of the architecture while the total main memory size is a parameter of the implementation.
+For example the IBM 360 (an influential architecture introduced in the 1960s)
+dictated a 32-bit word size and a specific instruction set,
+shared by all machines of the family.
+However, specific IBM 360 computers might have memory sizes
+varying from thousands to millions of words, depending on the
+budget and requirements of the customer.
+
+<p/>
+<inset pngfile="isas-mem-addressing"
+       float="right" width="200px"
+       caption="32-bit Memory Layout"></inset>
+
+It is conventional to identify each $W$-bit storage location in main memory
+with a unique <em>address</em>, typically an integer ranging from 0 to the
+total number of words of main memory.
+We can thus view main memory as a table of binary values as shown to the right,
+each of whose entries represents a location containing a word of data.
+In modern computer architectures the the word size $W$, as well as the number
+of bits in an address, are both typically powers of two.
+Often they are the same: thus an architecture whose word size is 32 bits
+will typically restrict main memory addresses to 32 bits as well - an
+architectural constraint that has been responsible for the obsolescence of
+many once popular architectures.
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.2.2"
+     SECTION="14.2.2">Anatomy of a von Neumann Computer</div>
+<a name='TARGET_14.2.2'></a>
+<h3>14.2.2.  Anatomy of a von Neumann Computer</h3>
+
+
+
+
+
+
+
+
+
+
+
+<inset pngfile="isas-cpu-dp-mem"
+       float="right" width="350px"
+       caption="Datapath vs Control Subsystems"></inset>
+
+Although there are boundless ways to approach the implementation of a CPU,
+a good choice is the separation of the design problem using roughly the
+<em>datapath</em> versus <em>control</em> partitioning of
+ shown to the right.
+
+This diagram teases the datapath portion of the CPU, containing
+logic for performing arithmetic and other operations on data,
+apart from the control portion that interprets instructions fetched
+from main memory and generates control signals for the datapath.
+Each of these two CPU subsystems needs an interface to main memory:
+the datapath needs to load and store data values, while the CPU
+needs to fetch coded instructions to be executed.
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.2.2.1"
+     SECTION="14.2.2.1">CPU Datapath</div>
+<a name='TARGET_14.2.2.1'></a>
+<h4>14.2.2.1.  CPU Datapath</h4>
+
+
+
+
+
+
+
+
+The datapath portion of the CPU typically includes some modest amount of
+internal storage, often in the form of a set of general-purpose <em>registers</em>
+each capable of holding a word of data.
+
+<inset pngfile="isas-cpu-dp.png"
+       float="right" width="270px"
+       caption="Datapath sketch"></inset>
+
+These registers serve as both sources and destinations of data for the
+simple arithmetic and logical operations performed by each coded
+instruction, using a datapath approach similar to that sketched on the right.
+In this datapath, control signals (generated by the control subsystem
+from a fetched instruction) include <em>asel</em> and <em>bsel</em>,
+which select two source data words as input to the ALU; a <em>function</em>
+code to specify the operation to be performed by the ALU; and <em>dest</em>,
+dictating a destination register into which the resulting value will be
+loaded.
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.2.2.2"
+     SECTION="14.2.2.2">CPU Control</div>
+<a name='TARGET_14.2.2.2'></a>
+<h4>14.2.2.2.  CPU Control</h4>
+
+
+
+
+
+
+
+<inset pngfile="isas-cpu-pc"
+       float="left" width="200px"
+       caption="Program Counter"></inset>
+
+The control circuitry of the CPU includes a modest amount
+of storage, to maintain its state; typically this consists
+primarily of a <em>program counter</em> or <em>PC</em>, a register capable of
+holding an arbitrary main memory address.
+The contents of the program counter specify the main memory address
+containing the next coded instruction to be executed by the CPU.
+Each instruction encodes the operations to be performed, as well
+as the locations of <em>source</em> (input) and <em>destination</em>
+(output) operands, typically both registers within the datapath.
+
+With certain exceptions, the CPU increments the contents of
+the PC after the execution of each instruction, effecting the
+execution of a sequence of instructions stored in consecutive
+locations of main memory.
+
+
+
+
+
+
+
+
+
+
+
+
+<div style="float:right; text-align: center; margin: 20px">
+<img src="../../notes/images/isas-vn-fetch-execute.png" width=180px align="right">
+
+
+  <br/>
+  <b>Control Fetch/Execute loop</b>
+
+</div>
+
+
+The control of a typical von Neumann CPU roughly comprises the steps
+of the flow diagram to the right, a <em>fetch/execute</em> loop
+that fetches and executes a stream of single instructions in some prescribed
+sequence.
+The main memory location of the next instruction to be executed is
+stored in the program counter, which is updated after every instruction
+execution.
+Because of their sequential execution of a single stream of instructions, such
+CPUs are sometimes refered to as <em>single-sequence</em> machines, distinguishing
+them from processors capable of executing multiple instructions concurrently.
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.3"
+     SECTION="14.3">Instruction Set Architecture as an Abstraction</div>
+<a name='TARGET_14.3'></a>
+<h2>14.3.  Instruction Set Architecture as an Abstraction</h2>
+
+
+
+
+Before diving into the detailed specification of our example
+stored-program instruction set, it is worth reflecting on the design
+of an <em>instruction set architecture</em> or <em>ISA</em>
+as an engineering problem.
+
+<p/>
+An instruction set architecture specifies how programs are to be encoded
+for a family of computers sharing that architecture.
+Once coded in a specific ISA, a program can generally be run on
+various machines sharing that ISA provided sufficient memory and
+I/O resources are available.
+In this respect, an ISA is an important engineering abstraction:
+it specifies an interface between hardware and software, and -- like
+other engineering abstractions -- allows both technologies to evolve
+independently.
+
+<p/>
+The design of an instruction set is subject to a number of pressures:
+
+<ul>
+
+  <li> <b>Cost/performance.</b>
+    It is clearly desireable that an ISA be cheap to implement and
+    execute programs quickly.
+  </li>
+
+  <li> <b>Cost/performance scaling.</b>
+    A related, more subtle goal is that the ISA be consistent with
+    implementations over a wide range of the cost/performance spectrum;
+    that is, allowing specific programs to be run quickly on expensive
+    computers or more slowly on cheaper ones.
+  </li>
+    
+  <li> <b>Model of computation.</b>
+    During much of the history of general-purpose computing,
+    an ISA design often reflected a particular language family
+    or computation model: machines were designed around, say,
+    ALGOL or LISP.
+  </li>
+
+  <li> <b>Backward compatibility.</b>
+    Common ISA desiderata include the requirement that a new
+    architecture be able to run <em>dusty deck</em> software
+    written for now-obsolescent machines.
+  </li>
+
+  <li> <b>Future compatibility.</b>
+    Forward-looking ISAs are designed to anticipate new trends in
+    both hardware and software, often by providing an evolutionary
+    path for the ISA itself.
+  </li>
+
+</ul>
+
+Each of these goals represents an engineering challenge; satisfying
+each involves some cost, and different chapters of the evolving
+computer engineering technology have led to successive trends in ISA
+design.
+Well-designed ISAs, like the IBM 360, have been spectacularly successful
+as engineering abstractions by allowing the same software to be run on
+many computers spanning a wide range of cost/performance tradeoffs and
+decades of technology advances.
+
+<p/>
+The isolation of software compatibility from technology-dependent
+hardware details remains a major goal in the design of instruction sets.
+In recent decades, however, it has been increasingly popular to downplay
+ISA details as the key to this compatibility, viewing instead some
+relatively machine-independent compiled language (such as C) as
+the interface specification.
+This view, popularized by
+<a href="#HennessyPatterson">Patterson and Hennessey</a>
+as part of the
+<em>Reduced Instruction Set Computer (RISC)</em>
+movement, argues for starkly simplifying instruction sets
+by eliminating ISA "baggage" whose performance impact on the
+execution of real programs cannot be demonstrated by actual
+or simulated execution.
+
+<p/>
+The appeal of this RISC argument stems in part from the Turing universality
+of the general purpose machines for which we are designing ISAs.
+Each general purpose machine can perform the same computations,
+which we can specify in a reasonably machine-independent way using
+a higher-level language than machine instructions.
+So why not use our body of existing software as benchmarks, and tune
+the ISA design to maximize performance?
+Such thinking has been a major driver for ISA evolution over recent
+decades, resulting in steady, incremental progress in the design and
+implementation of ISAs.
+
+<p/>
+One plausible danger in this quantitative <em>hill climbing</em>
+approach to ISA evolution is that its basis on existing benchmarks
+may miss architectural innovations that require a new, alternative
+programming discipline: existing programs are optimized, to varying
+extents, to existing ISAs.
+It is possible that certain radical ISA improvements will require
+radically different software structures to demonstrate their
+advantages.
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.4"
+     SECTION="14.4">The Beta&#58; An Example Instruction Set Architecture</div>
+<a name='TARGET_14.4'></a>
+<h2>14.4.  The Beta&#58; An Example Instruction Set Architecture</h2>
+
+
+
+
+To facilitate concrete examples throughout the remainder of this
+course, we introduce a simple but representative instruction set
+architecture called the <em>Beta</em> (a name inspired by the
+<em>Alpha</em> architecture of the now-defunct Digital Equipment
+Corporation).
+The Beta's ISA and programming model will be described in remaining
+sections of this Chapter and
+<a href='../../notes/stacks/notes.html#TARGET_16'>Chapter 16</a>; two different implementations will
+be the subjects of
+<a href='../../notes/cpu/notes.html#TARGET_18'>Chapter 18</a> and <a href='../../notes/pipelinedcpu/notes.html#TARGET_20'>Chapter 20</a>.
+
+<p/>
+The Beta ISA is a representative 32-bit RISC design, and lends itself
+to implementation strategies similar to that sketched in
+<a href='../../notes/isas/notes.html#TARGET_14.2.2'>Section 14.2.2</a>.
+The programmer-visible state of the CPU is stored in a set of
+general-purpose registers and a program counter.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.4.1"
+     SECTION="14.4.1">Beta CPU State</div>
+<a name='TARGET_14.4.1'></a>
+<h3>14.4.1.  Beta CPU State</h3>
+
+
+
+
+
+
+
+
+
+
+
+<inset pngfile="isas-beta-cpu-state"
+       float="right" width="180px"
+       caption="Visible CPU State"></inset>
+
+The programmer-visible state of a Beta CPU includes a 32-bit program counter (PC) and
+a set of 32 general-purpose registers, each holding 32 bits.
+We distinguish <em>programmer-visible</em> state from other storage
+that may be hidden within a Beta implementation; remember that an
+ISA is an engineering abstraction, designed to allow various different
+implementation strategies.
+
+<p/>
+The pool of general registers are intended to be used for various
+purposes dictated by the running software, e.g. to hold data
+relevent to the computation currently being performed.
+We number them
+consecutively from $0$ through $31$, and refer to them in text and
+programs as $r0$ through $r31$.
+<p/>
+
+Register $r31$ is a special case
+whose contents are always a 32-bit
+word of zeros.  This special case serves as a ready source of
+the constant zero as well as a destination for data to be discarded.
+The remaining registers, $r0$ through $r30$ are functionally
+identical from a hardware standpoint,
+although shortly we will establish
+software conventions for the use of certain of them.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.4.2"
+     SECTION="14.4.2">Byte Addressing</div>
+<a name='TARGET_14.4.2'></a>
+<h3>14.4.2.  Byte Addressing</h3>
+
+
+
+
+
+
+
+
+
+
+
+<inset pngfile="isas-beta-main-memory.png"
+       float="left" width="180px"
+       caption="Beta Main Memory"></inset>
+
+The main memory of the Beta consists of an implementation-dependent
+number of 32-bit locations as described in
+<a href='../../notes/isas/notes.html#TARGET_14.2.1'>Section 14.2.1</a>, with one important
+additional complication:
+a unique address is assigned to each <em>8-bit byte</em> in
+memory, rather than to each 32-bit word.
+This <em>byte addressing</em> scheme was introduced in the 1960s
+in the IBM 360 ISA, and remains popular among current architectures.
+
+<p/>
+As a consequence of byte addressing, the main memory addresses of
+consecutive words differ by four rather than by one, since there are
+four 8-bit bytes in each 32-bit word.
+Squandering addresses in this way affords the option of addressing
+individual bytes within a word, say to deal conveniently with character
+strings stored as sequences of 8-bit character codes.
+While we will not implement byte-level addressing in our Beta hardware,
+some machines (like the IBM 360) have done so.
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.4.2.1"
+     SECTION="14.4.2.1">Endian Battles</div>
+<a name='TARGET_14.4.2.1'></a>
+<h4>14.4.2.1.  Endian Battles</h4>
+
+
+
+
+
+
+
+The advent of byte addressing stimulated a famous and costly battle
+within the computer industry, dubbed the <em>Endian</em> battle in a
+<a href="#Cohen1980">tongue-in-cheek article by Danny Cohen</a>.
+The issue arises on machines that allow both individual bytes and
+32-bit words to be addressed within the same memory.
+The 32-bit word stored at location 0 comprises four bytes, whose
+addresses are 0, 1, 2, and 3; but which portion of the 32-bit word
+addressed as byte 0?
+
+<p/>
+There are two obvious answers to this question: byte 0 is the
+<em>high-order</em> byte of the 32-bit word, or its the <em>low</em>-order
+byte.
+Although in retrospect the industry could have done fine using
+either convention, manufacturers split quite evenly between the
+two options:
+DEC and Intel, for example, used the <em>little endian</em>
+(byte 0 is low order) convention,
+while IBM and Motorola chose the opposite <em>big endian</em> byte order
+(until IBM chose to use Intel processors in its PC product line).
+
+This lack of standardization of byte ordering extends
+beyond ISA design to representation of multi-byte data in shared
+data structures and network communications, complicating interface
+specifications and communication.
+
+<p/>
+While proponents of each byte ordering convention
+once defended their choice with religious zeal, it is
+generally recognized today that, aside from backwards compatibility
+issues, the advantages of either choice are outweighed by
+the costs of inconsistency among the industry.
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.5"
+     SECTION="14.5">Notation&#58; Register Transfer Language</div>
+<a name='TARGET_14.5'></a>
+<h2>14.5.  Notation&#58; Register Transfer Language</h2>
+
+
+
+
+In order to describe sequences of computation steps in a relatively ISA-independent
+way, e.g. for documenting the semantics of individual instructions,
+we use an informal <em>register transfer language</em> (RTL).
+
+<inset float="left" caption="RTL Example"><pre>
+R0 &larr; Mem[0x100]
+tmp &larr; R0 + 3
+Mem[104] &larr; tmp | 0x7
+</pre></inset>
+
+The sample RTL shown to the left specifies a sequence of computational steps,
+one corresponding to each line of the pseudocode.  Each step involves an
+transfer of a value specified by the expression to the right of the
+<tt>&larr;</tt> operator to a destination specified by the expression to
+the left of the <tt>&larr;</tt>.
+
+Source expressions may involve constants, main memory locations (designated
+in the form <tt>Mem[</tt><em>address</em><tt>]</tt>,
+or register names like <tt>R0</tt> or <tt>PC</tt>.  Destinations may be
+variable names, memory locations, or registers.
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.6"
+     SECTION="14.6">Programming Conventions&#58; Storage Use</div>
+<a name='TARGET_14.6'></a>
+<h2>14.6.  Programming Conventions&#58; Storage Use</h2>
+
+
+
+
+The design of an instruction set architecture reflects, to a great extent,
+the set of programming conventions it is intended to support.  Modern programming
+involves a basic set of common constructs such as variables, expressions,
+procedures, and loops that need to be supported efficiently.
+
+<inset float="right" caption="C Snippet" width=160px><pre>
+int x, y;
+y = x * 37;
+</pre></inset>
+
+Consider, for example, the 2-line snipped of C code on the right.
+The first line declares two variables, <tt>x</tt> and <tt>y</tt>;
+the second line assigns a new value to <tt>y</tt> computed from
+the current value of <tt>x</tt>.
+
+<p/>
+Like most contemporary computer systems, we choose a systematic
+strategy for representation of variables and the evaluation of
+expressions involving them.  In particular:
+
+<ul>
+
+  <li>
+    For every variable, we assign a location in main memory to hold
+    a representation of its current value.
+    </li>
+
+  <li>
+    Instructions operate on operands in general registers,
+    which are used to hold for short-term copies of variable
+    and other temporary values.
+    </li>
+
+  <li>
+    Computations involving variables requires (1) loading the variable
+    values from main memory into registers, (2) performing the computation
+    using values in registers, and then (3) storing results back into
+    the main memory locations assigned to effected variables.
+    </li>
+  
+</ul>
+
+<inset float="left" width=120px
+       caption="Variable Storage"
+       pngfile="isas-csnippet-mem"></inset>
+
+Following this model, the declaration of the variables
+<tt>x</tt> and <tt>y</tt>
+in the snippet of C code above would cause each to be
+assigned a main memory address, perhaps at hex addresses
+0x1008 and 0x100C in a region of memory reserved for
+variable storage.
+
+Note that each variable is assigned a full four byte (32-bit)
+storage location, since our chosen run time representation of
+an integer variable requires 32 bits.
+
+Given byte addressing, this implies that addresses of such
+variables stored in consecutive memory locations differ by
+four.
+
+<p></p>
+
+In order to effect the assignment statement
+<tt>y = x * 37;</tt> of our C code snippet, we need to
+(1) load the value of <tt>x</tt> into a register, (2) multiply it
+by 37, and (3) store the result into the main memory location
+assigned to <tt>y</tt>.
+
+<inset float="right" width=150px
+       caption="<tt>y=x*37</tt> steps">
+<pre>
+R0 &larr; Mem[0x1008]
+R0 &larr; R0 * 37
+Mem[100C] &larr; R0
+</pre></inset>
+
+Choosing arbitrarily general register 0 from the pool
+of registers available in our datapath for temporary
+use, we can effect the three required steps as shown
+in the RTL to the right.  A remaining task is to specify
+how operations like the three steps in the given RTL can
+be encoded as Beta instructions.
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.7"
+     SECTION="14.7">Instruction Coding</div>
+<a name='TARGET_14.7'></a>
+<h2>14.7.  Instruction Coding</h2>
+
+
+
+
+A major portion of an Instruction Set Architecture specification
+deals with the repertoire of instructions provided by compliant
+machines, and details of their encoding as binary contents of
+locations in main memory.
+An understanding of the representation of instructions and their
+interpretation by the machine constitutes the
+<em>programming model</em> presented by the machine: a
+specification of the <em>machine language</em> that constitutes
+the most basic hardware/software interface presented by that
+machine.
+
+<p></p>
+Approaches to coding of machine instructions are subject to the engineering
+pressures mentioned in
+<a href='../../notes/isas/notes.html#TARGET_14.3'>Section 14.3</a>,
+and have evolved with hardware and software technologies over the history
+of the von Neumann architecture.
+Aspects of this evolution include
+
+<ul>
+  <li><b>Complexity:</b>
+    Certain historically successful instruction sets --
+    including the IBM 360 and DEC VAX --
+    offer a rich repertoire of high-level instructions to
+    perform relatively complex computations within a single
+    instruction.  As an example, the VAX has a single instruction
+    whose execution evaluates an arbitrary single-variable polynomial
+    for a given value of its variable.
+    Such complex instruction sets -- derisively called <em>CISC</em> in
+    contrast to the simpler RISC approach popularized in the 1980s --
+    typically demanded a simpler machine language (called <em>microcode</em>)
+    hidden within the hardware that interprets the complex machine language
+    advertised by the ISA.
+    RISC ISAs, like the Beta, offer a limited set of basic operations as
+    single instructions, depending on sequences of such instructions
+    to perform more complex computations.
+    </li>
+
+  <li><b>Instruction size:</b>
+    A related issue is the number of bits used to encode a single
+    instruction.  Many CISC ISAs have variable-length instructions,
+    allowing simple operations to be performed by short instructions
+    (e.g. one or 2 bytes of memory) intermixed with longer instructions
+    encoding elaborate computations.
+    While this feature offers flexibility to encode a wide variety
+    of operations as single instructions, it complicates instruction
+    fetch and decoding, making certain performance improvements
+    (such as the <em>pipelined execution</em> of
+    <a href='../../notes/pipelinedcpu/notes.html#TARGET_20'>Chapter 20</a>) impractical.
+    The Beta ISA takes the typical RISC route of using a single 32-bit
+    word to encode each instruction.
+    </li>
+
+  <li><b>Access to main memory:</b>
+    Some ISAs support enconding of single instructions that perform
+    operations (like addition) of operands stored in main memory,
+    which requires somehow encoding their main memory locations
+    within the instruction itself.
+    Others, like the Beta, restrict such operations to operands in
+    CPU registers, and provide separate instructions to move data
+    between registers and main memory.
+    </li>
+
+  <li><b>Access to constants:</b>
+    Common computations often involve constants: you need $\pi$ to
+    compute the area of a circle from its diameter, and 6 to compute
+    to compute the number of ounces in a sixpack.
+    Given that an ISA needs the ability to access the value of variables
+    stored in main memory, constants might simply be implemented as variables
+    that are initialized to the appropriate value and never changed.
+    But this approach involves time and program size costs for every
+    use of a constant; consequently, instruction sets commonly provide
+    a simple way of embedding short <em>instruction-stream constants</em> directly in certain
+    instructions to avoid the overhead of additional memory accesses.
+    The Beta provides instructions containing short (16-bit) constants.
+    </li>
+</ul>
+
+There are many other such tensions between ISA design choices and
+technology -- both software and hardware -- that
+surface as we consider implementation strategies.
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.8"
+     SECTION="14.8">Beta Instructions</div>
+<a name='TARGET_14.8'></a>
+<h2>14.8.  Beta Instructions</h2>
+
+
+
+
+As suggested by the previous sections, the Beta ISA offers three
+general classes of instructions:
+
+<ul>
+
+  <li><b>Operate class</b> instructions:
+    encode an ALU operation to be performed on operands held in general registers within
+    the CPU.
+    </li>
+
+  <li><b>Memory access</b> instructions:
+    Load CPU registers from and store registers to locations within main memory.
+    </li>
+
+  <li><b>Flow control</b> instructions:
+    By default, the Beta program counter is incremented (by 4, due to byte addressing)
+    after each instruction is fetched; hence its default operation is to execute
+    a sequence of instructions stored at successively increasing <em>word</em>
+    addresses in main memory.
+
+    The <em>flow control</em> insructions allow this sequential execution
+    default to be varied; they change, perhaps conditionally,
+    the contents of the program counter
+    and hence the next instruction to be executed.
+    They provide for programmed loops, branches, conditional execution,
+    and procedure calls.
+    </li>
+
+</ul>
+
+
+All Beta instructions are encoded as 32-bit words.
+
+<inset pngfile="isas-inst-formats"
+       float="right" width="300px"
+       caption="Beta Instruction Formats"></inset>
+
+Each instruction is encoded in one of two similar formats, shown to the right;
+in each case, the 32 bits of the instruction comprise four shorter fields,
+each specifying an independent parameter of the instruction.  The fields are
+
+<ul>
+
+  <li><b>OPCODE:</b> bits 26 through 31 of every Beta instruction.
+    The value stored in this 6-bit field dictates what operation is
+    encoded by the instruction, including which of the three instruction
+    classes it represents and which of the two formats are used for the
+    remaining bits of the instruction.
+  </li>
+  
+  <li><b>Rc:</b> bits 21-25 of every Beta instruction.
+    This 5-bit field encodes the "name" of a register (meaning a number
+    from 0 through 31 identifying one of the 32 CPU registers).
+    It is used to encode a <em>destination</em> register for an operation,
+    i.e., which register is to receive the result computed by that instruction.
+  </li>
+
+  <li><b>Ra:</b> bits 16-20 of every Beta instruction.
+    This 5-bit field encodes another register, typically the register
+    containing a <em>source</em> operand to be used as an input to the
+    operation performed by the instruction.
+  </li>
+
+  <li><b>Rb:</b> bits 11-15 of Beta instructions using the <em>first</em>
+    instruction format.
+    This 5-bit field encodes another register, typically containing
+    a second source operand.
+  </li>
+
+  <li><b>literal:</b> bits 0-15 of Beta instructions using the <em>second</em>
+    instruction format.
+    This 16-bit field replaces the <b>Rb</b> field of the first format,
+    and holds a 16-bit instruction-stream constant.
+    Among other uses, it provides for operations (like <tt>ADD</tt>) in
+    which one operation is a small constant.
+  </li>
+
+</ul>
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.8.1"
+     SECTION="14.8.1">Encoding Binary Operations</div>
+<a name='TARGET_14.8.1'></a>
+<h3>14.8.1.  Encoding Binary Operations</h3>
+
+
+
+
+
+
+
+
+
+
+
+The largest class of instructions in the Beta ISA are those that
+perform actual computation: binary arithmetic, comparisons,
+and bitwise logical operations on data stored in CPU registers.
+In a typical Beta CPU, these operations are performed in an Arithmetic
+Logic Unit (ALU) that takes two 32-bit binary operands as input, along
+with a function code specifying the operation to be performed, and
+produces a single 32-bit binary result.
+
+<p></p>
+Using our first instruction format, we can encode an operation
+by choosing an appropriate opcode (which identifies the operation
+as well as the instruction format), and filling the three
+register-name fields to specify two source and one destination
+registers.
+
+<p></p>
+
+<inset pngfile="isas-add-inst"
+       float="right" width="300px"
+       caption="Beta <tt>ADD(R1,R2,R3)</tt> encoding"></inset>
+
+For example, a Beta instruction to add the contents of registers
+R1 and R2 and place the result in R3 would be encoded as shown to
+the right.  The leftmost field of the instruction, its 6-bit OPCODE,
+is filled with a binary operation code assigned to the <tt>ADD</tt>
+operation.
+The next $r_c$ field contains the 5-bit "name" (binary number 3) of
+the <em>destination</em> register <tt>R3</tt> that is to be loaded with the
+result of the operation.
+The remaining two 5-bit fields, $r_a$ and $r_b$, indicate <em>source</em>
+registers <tt>R1</tt> and <tt>R2</tt> whose contents are the values
+to be added.
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.8.2"
+     SECTION="14.8.2">Notation&#58; Symbolic Instructions</div>
+<a name='TARGET_14.8.2'></a>
+<h3>14.8.2.  Notation&#58; Symbolic Instructions</h3>
+
+
+
+
+
+
+
+
+
+
+
+It is convenient to have a textual symbolic representation for machine
+instructions; we use the notation <tt>ADD(R1,R2,R3)</tt> to designate
+the Beta instruction encoded with the <tt>ADD</tt> opcode, and 1, 2 and
+3 in the respective fields $r_c$, $r_a$, and $r_b$.
+As elaborated in <a href='../../notes/assembly/notes.html#TARGET_15.2'>Section 15.2</a>, this representation
+is an example of the <em>assembly language</em> we will use as
+the lowest-level programming interface to Beta processors.
+
+<p></p>
+We might document the semantics of the <tt>ADD</tt> instruction
+by associating the symbolic representation of its encoding with
+an RTL description of the resulting execution:
+
+<codeblock>
+    ADD(Ra,Rb,Rc):   Reg[Rc] &larr; Reg[Ra] + Reg[Rb]
+</codeblock>
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.8.3"
+     SECTION="14.8.3">Beta Operate Instructions</div>
+<a name='TARGET_14.8.3'></a>
+<h3>14.8.3.  Beta Operate Instructions</h3>
+
+
+
+
+
+
+
+
+
+
+
+There is a modest repertoire of binary arithmetic and logical operations
+that neatly fit the same pattern as the <tt>ADD</tt> instruction.
+Each of these has a corresponding operate-class Beta instruction,
+with its unique opcode.  These instructions are summarized below:
+
+<div>
+  <table class="instsummary">
+
+    <tr><th colspan=3>Operate Class:</th></tr>
+    <tr><th width="15px"></th><th colspan=4>
+	<img src="../../notes/images/isa-format-10xxxx.png"
+	     width="500px"
+	     align="left"></img></th></tr> 
+    <tr><th width="15px"></th>
+      <th><codeblock>OP(Ra,Rb,Rc)</codeblock>: </th>
+      <th><codeblock>Reg[Rc] &larr; Reg[Ra] op Reg[Rb]; PC &larr; PC+4</codeblock></th>
+    </tr>
+  </table>
+
+  <table class="instsummary">
+    <tr><th width="30px"></th>
+      <th>OP</th><th>Opcode</th><th>op</th><th>Description</th></tr>
+
+    <tr class="inst"><th></th>
+      <td>ADD</td><td><tt>100000</tt></td><td><tt>+</tt></td>
+      <td>Twos-complement addition</td></tr>
+    
+    <tr class="inst"><th></th>
+      <td>SUB</td><td><tt>100001</tt></td><td><tt>-</tt></td>
+      <td>Twos-complement subtraction</td></tr>
+    
+    <tr class="inst"><th></th>
+      <td>MUL</td><td><tt>100010</tt></td><td><tt>*</tt></td>
+      <td>Twos-complement multiplication</td></tr>
+    
+    <tr class="inst"><th></th>
+      <td>DIV</td><td><tt>100011</tt></td><td><tt>/</tt></td>
+      <td>Twos-complement division</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>CMPEQ</td><td><tt>100100</tt></td><td><tt>==</tt></td>
+      <td>equals</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>CMPLT</td><td><tt>100101</tt></td><td><tt>&lt;</tt></td>
+      <td>less than</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>CMPLE</td><td><tt>100110</tt></td><td><tt>&lt;=</tt></td>
+      <td>less than or equals</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>AND</td><td><tt>101000</tt></td><td><tt>&amp;</tt></td>
+      <td>bitwise AND</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>OR</td><td><tt>101001</tt></td><td><tt>&#124;</tt></td>
+      <td>bitwise OR</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>XOR</td><td><tt>101010</tt></td><td><tt>&#94;</tt></td>
+      <td>bitwise XOR</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>XNOR</td><td><tt>101011</tt></td><td><tt>&tilde;&#94;</tt></td>
+      <td>bitwise XNOR</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>SHL</td><td><tt>101100</tt></td><td><tt>&lt;&lt;</tt></td>
+      <td>Shift left</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>SHR</td><td><tt>101101</tt></td><td><tt>&gt;&gt;</tt></td>
+      <td>Shift right</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>SRA</td><td><tt>101111</tt></td><td><tt>&gt;&gt;</tt></td>
+      <td>Shift right arithmetic (signed)</td></tr>
+
+  </table>
+</div>
+
+In addtion to familiar arithmetic operations on binary integers,
+the Beta provides bitwise logical operations on 32-bit binary words,
+signed integer comparisons, and shifts.
+This set of operations corresponds roughly to the operators available
+in expressions in popular high-level languages like C and Python;
+the <b>op</b> column of the table gives typical operator syntax
+in these languages.
+
+<p></p>
+
+Note that any of the 32 Beta registers can be specified for any
+of the operands of these instructions, including the special R31
+whose contents are hard wired to the value zero.
+This leads to some useful special cases; for example,
+
+<ul>
+
+  <li> <tt>ADD(Rx, R31, Ry)</tt> adds the (zero) contents
+	of R31 to <tt>Rx</tt>, storing the result in <tt>Ry</tt>.
+	It effectivly copies the value from <tt>Rx</tt> to <tt>Ry</tt>.
+  </li>
+
+  <li><tt>ADD(Rx, Ry, Rx)</tt> increments the value in <tt>Rx</tt>
+    by the value in <tt>Ry</tt>.  It is important to note that
+    the source operands get the values in the registers <em>prior</em>
+    to the execution of the instruction, not (in this case) the
+    updated value being stored back into <tt>Rx</tt>.
+
+  <li><tt>ADD(Rx, Rx, Ry)</tt> doubles the value in <tt>Rx</tt>,
+    storing the result in <tt>Ry</tt>.
+  </li>
+
+  <li><tt>ADD(Rx, Ry, R31)</tt> computes the sum of its two source
+    operands, but stores the result in the always-zero <tt>R31</tt> --
+    effectively discarding the result.
+    This is an example of a no-operation (or <tt>NOP</tt>) instruction,
+    whose execution has no visible effect on the CPU state beyond
+    incrementing the PC.
+  </li>
+
+
+</ul>
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.8.3.1"
+     SECTION="14.8.3.1">32-bit Arithmetic and Overflow</div>
+<a name='TARGET_14.8.3.1'></a>
+<h4>14.8.3.1.  32-bit Arithmetic and Overflow</h4>
+
+
+
+
+
+
+
+The Beta ISA includes the four basic arithmetic operations, each of
+which takes 32-bit operands from the source registers and returns a
+32-bit result in the destination register.
+It is worth noting that the addition or subtraction of 32-bit values
+may yield a 33-bit result, incapable of fitting into the 32-bit
+destination register; these operations store the low-order 32 bits
+of the sum, discarding the high-order bit.  We view arithmetic
+operations whose results are truncated to the low-order 32 bits
+as examples of <em>arithmetic overflow</em>, an error condition
+that must be considered by software.  It is noteworthy that overflow
+of an <tt>ADD</tt> operation occurs when both source operands have
+the same sign (high-order bit) but the result has the opposite sign.
+
+<p></p>
+Similarly, the result of a 32-bit multiplication can return a 32-bit
+result; the Beta <tt>MUL</tt> instruction returns only the low-order
+32-bits of the product.
+Again, the circumspect programmer is responsible for avoiding or
+dealing with errors due to such overflow.
+
+<p></p>
+Arithmetic overflow can be managed in a variety of ways.  Among
+these is using more sophisticated number representations, e.g.
+fixed-size floating-point representations (which eliminates
+many overflow possibilities at the cost of numeric precision)
+or varible-length (or <em>bignum</em>) representations which
+require more sophisticated storage management and arithmetic
+implementations.
+While such representations can be implemented in software on the
+Beta, the instruction set provides direct support only for basic
+32-bit arithmetic.
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.8.3.2"
+     SECTION="14.8.3.2">Comparisons and Boolean Values</div>
+<a name='TARGET_14.8.3.2'></a>
+<h4>14.8.3.2.  Comparisons and Boolean Values</h4>
+
+
+
+
+
+
+
+Operate class instuctions on the Beta include three comparison
+operations -- <tt>CMPEQ</tt>, <tt>CMPLT</tt>, and <tt>CMPLE</tt>,
+that operate on two signed binary source operands and return a
+Boolean (true/false) result in the destination register.
+The output of these instructions is a single bit in the low-order
+position of the result: <em>true</em> is represented by a binary 1,
+while <em>false</em> is represented by 0.
+These Boolean results may be used in subsequent conditional branch
+instructions to effect the flow of control, e.g. for implementing
+conditional execution of blocks of code, loops, and recursion;
+we'll see examples shortly.
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.8.3.3"
+     SECTION="14.8.3.3">Logical and Arithmetic Shifts</div>
+<a name='TARGET_14.8.3.3'></a>
+<h4>14.8.3.3.  Logical and Arithmetic Shifts</h4>
+
+
+
+
+
+
+
+The logical <em>shift</em> operations of the
+Beta, <tt>SHL(Ra,Rb,Rc)</tt> and <tt>SHR(Ra,Rb,Rc)</tt>
+produce a result in <tt>Rc</tt> which is the contents of <tt>Ra</tt>
+shifted left or right by a number of bit positions given by the
+low-order 5 bits of <tt>Rb</tt>; vacated bit positions in the
+result are filled with zero.
+Such shifts have many uses -- among them, the multiplication or
+rough division of binary integers by powers of two.
+If <tt>R1</tt> contains a positive integer $N$ and <tt>R2</tt>
+contains 5, for example, executing <tt>SHL(R1, R2, R3)</tt> leaves
+the value $2^5 \cdot N$ in <tt>R3</tt>.  Again, this operation is
+subject to possible overflow, whence the result will be the low-order
+32 bits of the product $2^5 \cdot N$.
+
+<p></p>
+Similarly, shifting a positive integer $N$ <em>right</em> by 5 bits
+using <tt>SHR</tt> yields the integer portion of $N / 2^5$.
+If $N$ is a negative integer, however, the result will not
+reflect this division by a power of two: zeros shifted into high
+order bits will render a positive output word.
+To support scaling of signed quantities by right shifting, the
+Beta provides an additional instruction <tt>SRA</tt> which behaves
+like <tt>SHR</tt> with the exception that vacated bit positions
+are filled with the sign bit of the original <tt>Ra</tt> contents.
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.8.4"
+     SECTION="14.8.4">Operate Instructions with Constants</div>
+<a name='TARGET_14.8.4'></a>
+<h3>14.8.4.  Operate Instructions with Constants</h3>
+
+
+
+
+
+
+
+
+
+
+
+To support operations involving constants, the Beta ISA supports
+variants of each of the above instructions in which the second
+source operand is a 16-bit signed constant embedded directly in
+the instruction itself.
+The symbolic names of these instuctions are the names of the
+corresponding operate class instruction with an appended "C" --
+indicating that the <tt>Rb</tt> field has been replaced by a
+literal constant operand.
+
+<p></p>
+The format of these instructions allows only 16 bits for
+the representation of the constant.
+To support negative as well as positive embedded constants,
+this 16-bit field is <em>sign-extended</em> to yield a signed
+32-bit value which is used as the second source operand.
+Sign extension simply involves replication of the sign bit of
+the embedded constant -- bit 15 -- to synthesize the high-order
+16 bits of the 32-bit source operand.
+
+<div>
+  <table class="instsummary">
+
+    <tr><th colspan=3>Operate Class with Constant:</th></tr>
+    <tr><th width="15px"></th><th colspan=4>
+	<img src="../../notes/images/isa-format-11xxxx.png"
+	     width="500px"
+	     align="left"></img></th></tr> 
+    <tr><th width="15px"></th>
+      <th><codeblock>OPC(Ra, C ,Rc)</codeblock>: </th>
+      <th><codeblock>Reg[Rc] &larr; Reg[Ra] op SEXT(C); PC &larr; PC+4</codeblock></th>
+    </tr>
+  </table>
+
+  <table class="instsummary">
+    <tr><th width="30px"></th>
+      <th>OPC</th><th>Opcode</th><th>op</th><th>Description</th></tr>
+
+    <tr class="inst"><th></th>
+      <td>ADDC</td><td><tt>110000</tt></td><td><tt>+</tt></td>
+      <td>Twos-complement addition</td></tr>
+    
+    <tr class="inst"><th></th>
+      <td>SUBC</td><td><tt>110001</tt></td><td><tt>-</tt></td>
+      <td>Twos-complement subtraction</td></tr>
+    
+    <tr class="inst"><th></th>
+      <td>MULC</td><td><tt>110010</tt></td><td><tt>*</tt></td>
+      <td>Twos-complement multiplication</td></tr>
+    
+    <tr class="inst"><th></th>
+      <td>DIVC</td><td><tt>110011</tt></td><td><tt>/</tt></td>
+      <td>Twos-complement division</td></tr>
+
+    A<tr class="inst"><th></th>
+      <td>CMPEQC</td><td><tt>110100</tt></td><td><tt>==</tt></td>
+      <td>equals</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>CMPLTC</td><td><tt>110101</tt></td><td><tt>&lt;</tt></td>
+      <td>less than</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>CMPLEC</td><td><tt>110110</tt></td><td><tt>&lt;=</tt></td>
+      <td>less than or equals</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>ANDC</td><td><tt>111000</tt></td><td><tt>&amp;</tt></td>
+      <td>bitwise AND</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>ORC</td><td><tt>111001</tt></td><td><tt>&#124;</tt></td>
+      <td>bitwise OR</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>XORC</td><td><tt>111010</tt></td><td><tt>&#94;</tt></td>
+      <td>bitwise XOR</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>XNORC</td><td><tt>111011</tt></td><td><tt>&tilde;&#94;</tt></td>
+      <td>bitwise XNOR</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>SHLC</td><td><tt>111100</tt></td><td><tt>&lt;&lt;</tt></td>
+      <td>Shift left</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>SHRC</td><td><tt>111101</tt></td><td><tt>&gt;&gt;</tt></td>
+      <td>Shift right</td></tr>
+
+    <tr class="inst"><th></th>
+      <td>SRAC</td><td><tt>111111</tt></td><td><tt>&gt;&gt;</tt></td>
+      <td>Shift right arithmetic (signed)</td></tr>
+
+  </table>
+</div>
+
+Useful examples and special cases include:
+
+<ul>
+  <li><tt>ADDC(R31, C, Rx)</tt>
+    adds zero to the sign-extended literal and stores it in <tt>Rx</tt>;
+    it provides a convenient way to initialize the value in a register
+    to a small constant.
+  </li>
+
+  <li><tt>XORC(Rx, -1, Ry)</tt>
+    flips all 32 bits of the value in <tt>Rx</tt>, by XORing it with
+    a word of 32 1s.  This is a convenient way to compute the bitwise
+    complement of a binary word.
+  </li>
+
+  <li><tt>SHLC(Rx, 5, Ry)</tt> multiplies the value in <tt>Rx</tt>
+    by $2^5 = 32$, so long as overflow is avoided.
+    </li>
+
+  <li><tt>ANDC(Rx, 0xFFF, Ry)</tt> zeros all but the low-order 12 bits
+    of <tt>Rx</tt>, using the 12-bit <em>mask</em> <tt>0xFFF</tt>.
+    This is a useful step in extracting selected bits from a binary
+    word.
+    </li>
+
+</ul>
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.8.5"
+     SECTION="14.8.5">Flow Control Instructions</div>
+<a name='TARGET_14.8.5'></a>
+<h3>14.8.5.  Flow Control Instructions</h3>
+
+
+
+
+
+
+
+
+
+
+
+Since by default the new value of the <tt>PC</tt> after execution of an
+instruction is <tt>PC+4</tt>, by default the Beta executes sequences of
+instructions stored at consecutively increasing word locations.
+Flow control instructions allow us to vary this default by storing
+alternative values into the PC.
+<p></p>
+
+The Beta has three such instructions: a simple unconditional <em>jump</em>
+instruction which allows an arbitary address to be computed and loaded
+into the PC; and two <em>conditional branches</em> that allow such a
+jump to happen only if a computed value is zero or nonzero.
+
+<p></p>
+As each of these instructions may load a new value into the PC,
+the old value in the PC may be lost as a result of their execution.
+While this information loss often causes no problems, the Beta
+flow control instructions provide a mechanism for optionally preserving
+the old PC value in a specified destination register.
+We will find this mechanism useful when we discuss <em>procedure calls</em>
+in <a href='../../notes/stacks/notes.html#TARGET_16'>Chapter 16</a>.
+When saving the prior PC value is unnecessary, we simply specify <tt>R31</tt>
+as the destination register in jumps and branches.
+
+
+<div>
+  <table class="instsummary">
+
+    <tr><th colspan=3>Flow Control:</th></tr>
+    <tr><th width="15px"></th><th colspan=4>
+	<img src="../../notes/images/isa-format-011xxx.png"
+	     width="500px"
+	     align="left"></img></th></tr> 
+
+    <tr><th></th><th colspan=3>Jump: opcode 011011</th></tr>
+    <tr><th></th>
+      <th><codeblock>JMP(Ra, Rc)</codeblock>: </th>
+      <th><codeblock>Reg[Rc] &larr; PC + 4;<br/>   PC &larr; Ra</codeblock></th>
+    </tr>
+
+    <tr><th></th><th colspan=3>Branch on Equal to zero: opcode 011100</th></tr>
+    <tr><th></th>
+      <th><codeblock>BEQ(Ra, label ,Rc)</codeblock>: </th>
+      <th><codeblock>Reg[Rc] &larr; PC + 4;<br/>  if Reg[Ra] == 0 then PC &larr; PC + 4 + 4*SEXT(C)<br/>  else PC &larr; PC+4</codeblock></th>
+    </tr>
+
+    <tr><th></th><th colspan=3>Branch on Not Equal to zero: opcode 011101</th></tr>
+    <tr><th></th>
+      <th><codeblock>BNE(Ra, label ,Rc)</codeblock>: </th>
+      <th><codeblock>Reg[Rc] &larr; PC + 4;<br/>  if Reg[Ra] != 0 then PC &larr; PC + 4 + 4*SEXT(C)<br/>  else PC &larr; PC+4</codeblock></th>
+    </tr>
+
+  </table>
+
+</div>
+
+The <tt>JMP</tt> instruction is very simple; it uses neither the <tt>Rb</tt>
+nor the constant fields, so is compatible with both of the Beta instruction
+formats.
+
+<p></p>
+The <tt>BEQ</tt> and <tt>BNE</tt> instructions, however, use the constant
+field of the instruction to specify a <em>signed word offset</em> from the
+current PC value as a <em>target address</em> for the branch.
+Note carefully that, in each case, the constant <tt>C</tt> is sign extended
+(to allow branches to lower as well as higher memory locations from the
+current PC contents) and multiplied by 4 (to restrict the branch target
+to <em>word</em> addresses, which differ by 4 bytes).
+This computed offset is then applied to the <em>incremented</em> value
+of the PC, viz. <tt>PC+4</tt>.
+
+<p></p>
+One important consequence of this approach to specifying branch target
+addresses is that a branch instruction cannot branch to an <em>arbrary</em>
+location in main memory -- only to one within about $2^{15}$ word locations
+on either side of the branch instruction itself.
+This is rarely a problem, particularly in the small programs dealt with
+in this course.
+However, if a transfer to an arbitary main memory address is required,
+a <tt>JMP</tt> instruction must be used rather than the shorter branches.
+
+<p></p>
+The computation of the value to be placed in the constant field of a
+branch instruction is tedious, so our assembly language provides the
+humane alternative of specifying a <tt>label</tt> -- effectively the
+target address of the branch -- rather than the actual value to be
+stored in the instruction.
+We will see details of this support, as well as examples, shortly.
+
+<p></p>
+Some useful observations:
+
+<ul>
+
+  <li>If the constent field of a branch instruction contains <em>zero</em>,
+    the branch target is the instruction immediately following the branch
+    instruction itself.
+  </li>
+  
+  <li>If the constent field of a branch instruction contains -1,
+    the branch target that branch instruction itself.
+    Such an instruction constitutes a "tight loop", whose only action
+    is to transfer control back to itself.
+  </li>
+  
+  <li><tt>BEQ(R31, label, R31)</tt> effects an <em>unconditional</em>
+    branch since the contents of <tt>R31</tt> are always zero.
+
+  <li>Although rarely necessary, Beta flow control instructions provide
+    a way for programs to access the value in the program counter as data.
+    For example, a branch instruction whose constant field contains 0 and
+    which specifies <tt>R0</tt> as the destination register <tt>Rc</tt>
+    will have the effect of loading into <tt>R0</tt> the address of the
+    instruction <em>following</em> the branch.
+
+</ul>
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.8.6"
+     SECTION="14.8.6">Memory Access Instructions</div>
+<a name='TARGET_14.8.6'></a>
+<h3>14.8.6.  Memory Access Instructions</h3>
+
+
+
+
+
+
+
+
+
+
+
+The most basic requirement for access to main memory are instructions
+that can read the contents of a given main memory address into a register,
+and write the contents of some register into a specified location in
+main memory.
+In such a minimalist approach, a register would be used to pass the
+main memory address in read or write instructions.  That address
+could be the result of some arbitrary computation, so the minimalist
+approach is completely general.
+However, most ISAs provide some address computation mechanism to
+reduce the extra instructions needed for memory addressing.
+The mechanism reflects, to a great extent, software conventions
+for the organization of data in main memory.
+
+<p></p>
+Common memory access patterns that have different addressing
+requirements include
+
+<ul>
+
+  <li><em>Statically-allocated:</em> address is a
+    constant.
+  </li>
+  
+  <li>
+    <em>indirect addressing:</em> the address to be accessed
+    is stored in another program variable.
+    </li>
+
+  <li>
+    <em>Array element:</em>  an access <tt>Array[i]</tt> to one of a number
+    of elements stored in consecutive main memory locations.
+    In this case the address of the accessed location is the sum of
+    a base address and a computed offset.
+  </li>
+
+  <li>
+    <em>Record element:</em> an access like <tt>Employee.age</tt>
+    involving an address computed as a fixed offset
+    from a variable record address (a <em>pointer</em> to the record).
+    </li>
+
+  <li>
+    <em>PC-relative</em> addressing, useful for access to constant
+    data local to the code being executed.
+    </li>
+
+</ul>
+
+There are a number of additional patterns that might be added to this
+list.  We could consider, for example, combinations of arbitrary
+complexity such as <em>indirect array access</em>, where the
+address of the desired location is stored in an array.
+Many successful machines have provided hardware support for a
+rich repertoire of memory <em>addressing modes</em>, providing
+memory access instructions
+that compute, for example, the address of an array element from
+a base address and an offset.
+
+<p></p>
+The Beta memory access instructions <tt>LD</tt> and <tt>ST</tt>
+provide a representative
+compromise: instructions for reading and writing a memory location
+whose address is the sum of a variable component (passed in a register)
+and a constant component (incorporated as an instruction-stream
+constant).  Special cases of this pattern deal well with all of the
+patterns in our list above except for <em>PC-relative</em>
+addressing, for which we provide a separate <em>load relative</em>
+<tt>LDR</tt> instruction.
+
+
+<div>
+  <table class="instsummary">
+
+    <tr><th colspan=3>Memory Access:</th></tr>
+    <tr><th width="15px"></th><th colspan=4>
+	<img src="../../notes/images/isa-format-011xxx.png"
+	     width="500px"
+	     align="left"></img></th></tr> 
+
+    <tr><th></th><th colspan=3>Load from Memory: opcode 011000</th></tr>
+    <tr><th></th>
+      <th><codeblock>LD(Ra, C ,Rc)</codeblock>: </th>
+      <th><codeblock>Reg[Rc] &larr; Reg[Rc &larr; Mem[Reg[Ra]+SEXT(C)];<br/>   PC &larr; PC+4</codeblock></th>
+    </tr>
+
+    <tr><th></th><th colspan=3>Store to Memory: opcode 011001</th></tr>
+    <tr><th></th>
+      <th><codeblock>ST(Rc, C ,Ra)</codeblock>: </th>
+      <th><codeblock>Mem[Reg[Ra]+SEXT(C)] &larr; Ra;<br/>   PC &larr; PC+4</codeblock></th>
+    </tr>
+
+    <tr><th></th><th colspan=3>Load Relative: opcode 011111</th></tr>
+    <tr><th></th>
+      <th><codeblock>LDR(label, Rc)</codeblock>: </th>
+      <th><codeblock>Reg[Rc] &larr; Mem[PC + 4 + 4*SEXT(C)];<br/>   PC &larr; PC+4</codeblock></th>
+    </tr>
+
+  </table>
+
+</div>
+
+Note that the symbolic form <tt>ST(Rc, C, Ra)</tt> has its registers
+in an unusual order.  This reflects an effort at consistency with our
+convention that, in our symbolic representations of instructions, the
+destination location is <em>last</em>.  In the case of <tt>ST</tt>,
+<tt>Rc</tt> is actually the <em>source</em> of data to be written
+in a location determined by <tt>C</tt> and <tt>Ra</tt>.  The design
+of <tt>ST</tt> with these roles for each register will become
+better motivated in <a href='../../notes/cpu/notes.html#TARGET_18'>Chapter 18</a>.
+
+
+
+<p></p>
+
+<p></p>
+
+Note several useful special cases:
+
+<ul>
+
+  <li> <tt>LD(Ra, 0, Rc)</tt> or <tt>ST(Rc, 0, Ra)</tt> access the
+    location whose address is in <tt>Ra</tt>.
+  </li>
+
+  <li> <tt>LD(R31, C, Rc)</tt> or <tt>ST(Rc, C, R31)</tt> access the
+    location whose address C, so long as C fits within 15 bits.
+    This is useful for accessing fixed locations in low memory.
+    </li>
+</ul>
+
+The <tt>LDR</tt> instruction uses the same addressing mechanism
+as that used by the branch instructions.  In both cases, the
+instructions exploit an address encoding economy that comes at
+the cost of a limitation on their addressing range to locations
+near the addressing instruction.
+Most branches are to nearby locations, making the branch instructions
+a viable alternative to the less convenient <tt>JMP</tt> for the
+majority of control transfers.
+Loading 32-bit constants from nearby locations is a common special
+case of memory access, although (as we will see) PC-relative addressing
+is less useful for writes or variable accesses.  Given the
+provision for the PC-relative addressing used by branch instructions,
+however, the addition of the <tt>LDR</tt> instruction comes at
+low cost.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.8.7"
+     SECTION="14.8.7">Opcode assignments</div>
+<a name='TARGET_14.8.7'></a>
+<h3>14.8.7.  Opcode assignments</h3>
+
+
+
+
+
+
+
+
+
+
+
+The 6-bit Opcodes that uniquely identify each Beta instruction
+are shown in the table below:
+
+<img src="../../notes/images/beta-opcodes.png"
+     width="96%"
+     align="center"></img>
+
+Although actual opcode assignments are generally uninteresting to the
+programmer and
+may be assigned arbitrarily, they are often grouped
+by instruction type or on some other logical basis.
+There may be implementation advantages to certain
+features of the assignments; for example, the fact that
+the functionally similar <tt>BEQ</tt> and <tt>BNE</tt>
+opcodes differ by a single bit may make it convenient
+to share the mechanism that interprets and executes them.
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.8.7.1"
+     SECTION="14.8.7.1">Unused Opcodes</div>
+<a name='TARGET_14.8.7.1'></a>
+<h4>14.8.7.1.  Unused Opcodes</h4>
+
+
+
+
+
+
+
+Note that many of the possible 6-bit opcodes are unspecified in the
+table: they constitute <em>unused opcodes</em> (<em>UUO</em>s)
+whose function has not been specified in the ISA.
+The UUOs may be viewed as reserved for future expansion: subsequent
+versions of the Beta ISA might assign opcodes, for example, to
+floating-point operations or instructions for accessing individual
+bytes of main memory.
+
+<p></p>
+Alternatively, the UUOs may serve to allow some degree of
+implementation-specific customization of the instruction set.
+A manufacturer of signal-processing equipment might, for example,
+extend the Beta with application-specific instructions for a
+custom processor used in her products.
+Even users of off-the-shelf stock Beta processors may extend the
+instruction set by software (via mechanism to be discussed shortly).
+
+<p></p>
+While these alternative perspectives regarding UUOs -- and others --
+are legitimate, there are tensions among them.  To the extent that
+the ISA establishes a <em>standard</em> for the Beta, use of
+unspecified or functionally ambiguous aspects undermines the
+guarantee that software written to that ISA will run on hardware
+that implements the ISA.
+A user who writes software for a customised Beta ISA forgoes
+compatibility with existing Betas, although her software
+might run alongside existing software on an extended Beta.
+Two users building on mutually incompatibile ISA extensions
+guarantee that their software will never run on the same
+processor.
+<p></p>
+
+History has shown that careful thinking about major abstractions
+like the design of an ISA is a worthwhile engineering investment.
+An ISA that aspires to transcend several generations of hardware
+technology, for example, needs to provide an evolutionary path
+for the hardware/software interface.
+An ISA designed to support multiple implementations reflecting
+a variety of cost/performance tradeoffs might provide alternative
+implementation approaches to certain functions.
+
+For example, an ISA might specify floating-point instructions
+that are implemented in (slow) software in cheap CPUs and in
+(faster) hardware in higher-end processors.  Each processor
+in this spectrum can execute the same software, albeit at
+varying speeds and cost.
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.8.7.2"
+     SECTION="14.8.7.2">Handling UUOs</div>
+<a name='TARGET_14.8.7.2'></a>
+<h4>14.8.7.2.  Handling UUOs</h4>
+
+
+
+
+
+
+
+Recognising that certain opcodes are unused in our ISA raises
+a subtle question: should the ISA specifiy the behavior of the
+Beta when it encounters an instruction containing one of these
+illegal opcodes?  And if so, what behavior is desirable?
+
+<p></p>
+There are a number advantages to the careful handling of UUOs
+(and other error conditions that may arise) and the complete
+specification this handling in the ISA.
+A key capability is the ability for an error to invoke a
+software <em>handler</em>, whose execution somehow deals
+with the error.
+The handler might simply give a coherent error message.
+More ambitious handlers might perform a
+divide operation in software, masking the fact that the
+current Beta does not provide hardware support for the
+<tt>DIV</tt> instruction.
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.9"
+     SECTION="14.9">Exception Handling</div>
+<a name='TARGET_14.9'></a>
+<h2>14.9.  Exception Handling</h2>
+
+
+
+
+Handling of UUOs motivates the remaining aspect of our ISA
+specification: dealing with various computational events
+that are extraneous to the normal steps in instruction execution.
+We use the term <em>exceptions</em> to describe this class of
+events, which fall into three categories:
+
+<ul class="hanging_tag">
+
+  <li class="hanging">
+    <b>Faults</b> represent error conditions that arise
+    as a result of executing an instruction.  Examples include
+    <em>illegal opcode</em> errors arising from attempts to execute
+    instructions having unimplemented opcodes,
+    <em>out-of-bounds-access</em> faults resulting from access to a main memory
+    location beyond the range of addresses available on the machine, or a
+    <em>divide-by-zero</em> fault resulting from a division by a
+    zero denominator.
+  </li>
+
+  <li class="hanging">
+    <b>Traps</b> are similar to faults, but are the intended consequence
+    of instruction execution.
+    For example, a UUO whose execution invokes a handler that emulates
+    an unsupported hardware instruction may provide a measure of software
+    compatibility at low cost.
+  </li>
+
+  <li class="hanging">
+    <b>External Interupts</b> are events generated by external stimuli,
+    such as input/output devices.
+    Examples include a <em>keyboard</em> interrupt that signals the fact
+    that a key has been struck, or a <em>network</em> interrupt that
+    signals the arrival of a packet of network traffic.
+  </li>
+
+</ul>
+
+All three classes invoke the same exception handling mechanism, and we
+will see detailed examples of each in the third module of this course.
+For the present, we sketch the basic mechanism necessary to for their
+support.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.9.1"
+     SECTION="14.9.1">Invoking a handler</div>
+<a name='TARGET_14.9.1'></a>
+<h3>14.9.1.  Invoking a handler</h3>
+
+
+
+
+
+
+
+
+
+
+
+The key mechanism required for processing exceptions is the ability
+to specify, for each exception type, a <em>handler</em> to be run
+when that exception occurs.
+A handler is simply a Beta program, stored as a sequence of Beta
+instructions in some region of main memory, whose execution is triggered
+by the computational event associated with the exception.
+
+<p></p>
+Each type of exception interrupts the execution of the currently
+running program, temporarily "borrowing" the CPU to run the handler
+code to deal with the exception.
+In the case of traps and external interrupts, the handler returns
+control to the interrupted program, which continues executing from
+the point at which it was interrupted.
+
+<p></p>
+The invocation of a handler simply requires loading the Beta's PC
+with the starting address of that handler, and executing instructions
+from there.
+However, there are several closely related characteristics we require from our
+mechanism for exception processing:
+
+<ul class="hanging_tag">
+
+  <li class="hanging">
+    <b>Information preserving:</b>
+    The state of the interrupted program must be preserved (so it
+    can be restarted), and accessible to the handler code (for
+    error diagnosis or instruction set extension);
+    </li>
+
+  <li class="hanging">
+    <b>Transparency:</b>
+    It must be possible to interrupt an arbitrary program, and
+    return to that program without effecting its subsequent
+    execution.  The interrupt is thus <em>invisible</em> to
+    the interrupted program.
+    </li>
+</ul>
+
+We will place most of the burden of these requirements on the
+exception handlers themselves: they must be carefully coded to
+be information preserving and transparent.
+However, our minimalist architectural support cannot lose
+information in their invocation.
+Since invoking an exception handler necessarily involves loading its
+address into the PC, the prior contents of the PC -- critical state of
+the interrupted program -- will be lost unless we take steps to
+preserve it.
+
+<p></p>
+There are a variety of different approaches taken by contemporary
+CPUs to preserve the state of interrupted programs, including the PC.
+The approach taken by the beta simplifies its hardware complexity, at
+the cost of one register from its pool of 32:
+
+<ol>
+  <li> One of the Beta's general registers, <tt>R30</tt>, is dedicated
+    to use by exception processing.
+    We memorialize this dedication by renaming it <tt>XP</tt>, for
+    <em>eXception Pointer</em>.
+    </li>
+  
+  <li> <tt>XP</tt> is not to be used for ordinary programming, e.g.applications.
+  </li>
+
+  <li>
+    Each type of exception is assigned a unique address in main
+    memory for an <em>interrupt vector</em>, a single Beta instruction
+    that branches to the handler for that exception.
+    </li>
+
+  <li> An exception of type $e$ is processed by the two step sequence:<br/>
+    <div class="indent">
+      <tt>XP &larr; PC+4</tt><br/>
+      <tt>PC &larr;</tt>$IVector_e$<br/>
+    </div>
+    where $IVector_e$ is the interrupt vector address assigned for
+    exceptions of type $e$.    
+    </li>
+
+  <li>To maintatin transparency, interrupt handlers must save all CPU state
+    (e.g. contents of registers) and restore it prior to returning
+    to the interrupted program.
+    </li>
+
+  <li>Since the value in <tt>XP</tt> is the address of the instruction
+    <em>following</em> the interrupted instruction, a handler for an
+    external interrupt will typically return to the interrupted program
+    via a sequence like
+    <code>
+      SUBC(XP, 4, XP)
+      JMP(XP)
+    </code>
+
+</ol>
+
+Beta interrupt vectors are assigned low memory locations, starting at zero.
+Location 0 is assigned to the <em>RESET</em> exception, which signals
+the startup of the CPU (e.g., on power-on).
+Location 4 is assigned to the <em>IllOp</em> exception, taken when an
+instruction containing an unused opcode is encountered.
+Other exception types, e.g. for I/O events, are assigned following
+locations.
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.9.2"
+     SECTION="14.9.2">Kernel Mode</div>
+<a name='TARGET_14.9.2'></a>
+<h3>14.9.2.  Kernel Mode</h3>
+
+
+
+
+
+
+
+
+
+
+
+In the Beta, interrupt handlers are part of the <em>operating system kernel</em>,
+a body of code permanently installed in a region of main memory that
+is a topic of the final module of this course.
+<p></p>
+
+Typically the operating system kernel is <em>priviledged</em>, in
+that it may directly access I/O devices and other basic system
+resources that unpriviledged programs, such as applications,
+access only via requests to the operating system.
+For this reason, it is common to maintain a bit of CPU state that
+distinguishes whether the CPU is currently executing priviledged
+OS code -- eg an interrupt handler -- or unpriviledged <em>user</em>
+code.
+
+<inset pngfile="isas-beta-pc"
+       float="left" width="300px"
+       caption="Beta PC"></inset>
+
+
+In the Beta we dedicate the high-order bit -- bit 31 --
+of the PC as the <em>kernel mode</em> bit: it contains 1 while
+executing code within the operating system kernel, or 0 while
+executing ordinary applications.
+We refer to these modes of CPU operation as <em>kernel</em> and
+<em>user</em> modes, respectively.
+
+<p></p>
+When a user mode program is interrupted by an exception, its
+PC (with a high-order 0 indicating user mode) is copied to
+XP, and the handler is entered with the kernel bit of the PC
+set to 1
+ensuring that the handler runs in kernel mode.
+When the handler returns to the interrupted program via
+a <tt>JMP(XP)</tt> instruction, the entire PC -- including
+the K bit -- is restored from the value in XP.  This restores
+the CPU to user mode to continue executing the program.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.9.3"
+     SECTION="14.9.3">Reentrance</div>
+<a name='TARGET_14.9.3'></a>
+<h3>14.9.3.  Reentrance</h3>
+
+
+
+
+
+
+
+
+
+
+
+Although some systems allow the execution of exception
+handlers themselves to be interruped by exceptions, such
+<em>reentrant</em> handler execution presents some
+new difficulties.
+Since we have allocated the single register XP to hold
+the address of the interrupted program, for example,
+what happens if the handler is interrupted before it
+is able to save XP elsewhere?
+Such problems are solvable, but at some cost in complexity.
+As a result, handler reentrance is often avoided rather
+than being supported.
+
+<p></p>
+A simple way to avoid reentrant interrupts is to make the
+processor only take exceptions while in user mode.
+This requires that the operating system kernel be
+carefully written, both to avoid errors (which may
+not be properly handled) and to avoid depending on
+trapped instructions for functional extensions.
+
+<p></p>
+The Beta follows this route.
+Errors and traps are best avoided in kernel mode code, and
+attention to external interrupt requests from I/O devices is
+deferred until the CPU is running in user mode.
+
+This implies that the Beta will turn a deaf ear to I/O devices
+while in kernal mode, and must return occasionally to user
+mode to process external interrupt requests.
+The impact of these constraints on operating system structure
+will be explored in the next module of this course.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.10"
+     SECTION="14.10">Factorial in Software</div>
+<a name='TARGET_14.10'></a>
+<h2>14.10.  Factorial in Software</h2>
+
+
+
+
+The Beta ISA introduced in later sections of this chapter
+provide minimalist but representative support for contenporary
+programming practices.  Subsequent chapters will provide many
+substantive examples, illustrating typical software conventions
+for application and operating system programming.
+
+<p></p>
+<inset float="right"
+       width="400px"
+       caption="Factorial Computation: Software">
+  <pre>
+  N:    (input value)
+
+        ...
+
+        // Compute Fact(N), leave in R0:
+  Fact: ADDC(R31, 1, R0)  // R0 <- 1
+        LD(R31, N, R1)    // load N into R1
+
+  loop: MUL(R0, R1, R0)   // R0 = R0 * R1
+        SUBC(R1, 1, R1)   // R1 = R1 - 1
+        BNE(R1, loop, R31)// if R1 != 0, branch
+
+        // HERE with R0 = Fact(N)
+  </pre>
+</inset>
+				   
+We close this chapter with a glimpse at a tiny fragment of assembly language
+code, shown to the right, that performs the same Fact(N) computation
+that we addressed with ad-hoc hardware in
+<a href='../../notes/isas/notes.html#TARGET_14.1'>Section 14.1</a>.
+Although details of the assembly language will be the
+subject of the next chapter, the astute reader will notice
+that the little program contains a sequence of five symbolic
+Beta instructions that have been discussed in this chapter,
+each on a separate line.
+The 32-bit binary translations of each symbolic instruction
+are stored in five consecutive locations in the Beta's
+main memory.
+
+<p></p>
+
+Comments in the code begin with <tt>//</tt> and extend to
+the end of the line, and are ignored by the translation to
+binary instructions.  Notations like <tt>Fact:</tt> and <tt>loop:</tt>
+are <em>tags</em> that establish symbolic names for the memory
+<em>address</em> containing the following instructions; thus
+<tt>Fact</tt> denotes the memory address containing the first
+of the five instructions, and <tt>loop</tt> is the address of
+the subsequent <tt>MUL</tt> instruction.  Another memory
+location, bearing the tag <tt>N:</tt>, is reserved to hold
+the input value $N$.
+
+<p></p>
+The instruction of the sequencer, <tt>ADDC</tt>,
+initializes <tt>R0</tt> to 1 by computing the
+sum of zero (always the contents of <tt>R31</tt>) and the constant 1.
+The second loads <tt>R1</tt> with the input value stored in the
+location tagged <tt>N:</tt>, via a load from the address computed
+by adding zero to the symbolic address <tt>N</tt> of the tagged
+location.  These steps roughly correspond to the initializations
+performed in the <em>start</em> state of the FSM diagrammed in
+.
+
+<p></p>
+The remaining three instructions correspond to the looping
+state of that FSM, successively updating <tt>R0</tt> by a
+new product while counting down the value in <tt>R1</tt>
+until it reaches zero.
+The <tt>BNE(R1, loop, R31)</tt> is translated to an
+appropriate branch instruction whose constant portion
+is computed to make the target of the conditional branch
+be the instruction bearing the tag <tt>loop:</tt> --
+the <tt>MUL</tt> instruction.  In this case the constant
+computed will be -3, branching backwards three instructions
+from the location following the <tt>BNE</tt>.
+The branch to <tt>loop</tt> is taken whenever the
+value in <tt>R1</tt> is nonzero; once <tt>R1</tt>
+is counted down to zero, control will pass to the
+following instruction with the computed value left
+in <tt>R0</tt>.
+
+
+
+
+
+
+<!-- References ---------------------------------------------->
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.11"
+     SECTION="14.11">References</div>
+<a name='TARGET_14.11'></a>
+<h2>14.11.  References</h2>
+
+
+
+<ul>
+  <li id="beta.pdf">
+     <a href="../../notes/pdfs/beta.pdf">Beta ISA reference</a>
+     </li>
+  <li id="betainst.pdf">
+     <a href="../../notes/pdfs/betainst.pdf">Single-sheet Beta summary</a>,
+     a useful cheat-sheet to have around when working Beta-related problems.
+     </li>
+</ul>
+
+<!-- FURTHER READING ---------------------------------------------->
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/isas/notes.html#TARGET_14.12"
+     SECTION="14.12">Further Reading</div>
+<a name='TARGET_14.12'></a>
+<h2>14.12.  Further Reading</h2>
+
+
+
+<ul>
+  <li id="JVN1945">
+    von Neumann, John,
+     <a target="_blank"
+      href="http://www.di.ens.fr/~pouzet/cours/systeme/bib/edvac.pdf">
+      First Draft Report on the EDVAC</a> (1945).
+     Incomplete draft by von Neumann detailing what became known as the <em>von Neumann</em>
+     architecture.
+  </li>
+  <li id="HennessyPatterson">
+    Hennessy, John L., and Patterson, David A.,
+    <em>Computer Architecture: A Quantitative Approach</em>, Fifth Edition,
+    Elsevier 1012.
+    Leading contemporary text on computer architecture, by the two best-known
+    proponents of the RISC movement.
+    </li>
+  <li id="Cohen1980">
+    Cohen, Danny,
+    <a target="_blank"
+       href="http://www.ietf.org/rfc/ien/ien137.txt">
+       "On Holy Wars and a Plea for Peace"</a>, 1980.
+    </li>
+</ul>
+
+    <div class="footer" style="font-size: small;">
+    <p/><hr/><p/>
+    <!--Last revised 2016-03-16 12:01:34 ward-->
+
+    <br>
+    Copyright &copy; 2015-2017 M.I.T. Department of Electrical Engineering and Computer Science
+
+    <br>
+    Your use of this site and materials is subject to our
+    <a href="../../terms.html">terms of use</a>.
+</div>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "content": "",
+  "content_type": "resource",
+  "description": "",
+  "draft": false,
+  "file": "/courses/6-004-computation-structures-spring-2017/3a6d35b0390ffb5180ed20f5fadd63db_6-004S17.jpg",
+  "file_size": 50099,
+  "file_type": "image/jpeg",
+  "image_metadata": {
+    "caption": "Artwork featuring microprocessor chips. (Courtesy of {{% resource_link \"e8abdd65-66de-4d2f-8261-45eccdc682c9\" \"buglogic\" %}}. License CC BY-NC-SA.)",
+    "credit": "",
+    "image-alt": "A photo featuring many computer processors in black and white"
+  },
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "OCWImage",
+  "resourcetype": "Image",
+  "title": "6-004S17",
+  "uid": "3a6d35b0-390f-fb51-80ed-20f5fadd63db"
+}

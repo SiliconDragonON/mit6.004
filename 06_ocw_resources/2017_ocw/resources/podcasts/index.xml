@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Podcasts on MIT OpenCourseWare</title>
+    <link>/resources/podcasts/</link>
+    <description>Recent content in Podcasts on MIT OpenCourseWare</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="/resources/podcasts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hand-on, Minds On with Dr. Christopher Terman</title>
+      <link>/resources/hand-on-minds-on-with-dr-christopher-terman/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/hand-on-minds-on-with-dr-christopher-terman/data.json</guid>
+      <description>&lt;p&gt;You might imagine that fluency is an inherently good thing in teaching. But Dr. Christopher Terman, Senior Lecturer Emeritus at MIT’s Computer Science &amp;amp; Artificial Intelligence Lab, explains that breaks in the flow of the classroom can actually make the learning experience more memorable. This is just one of the insights Dr. Terman has gained in twenty years of teaching the course 6.004 Computation Structures. “If you’re going to spend 40% of your time in the classroom,” he says, “you might as well teach well.” He and the rest of the teaching team for 6.004 are always seeking to optimize their students’ learning experience, adapting the course through repeated iterations to include as much as possible of what they’ve found works best. Among the details Dr. Terman shares in this episode are how the course engages students from different backgrounds by offering a “buffet” of learning materials through the use of the MITx learning platform, how creating hands-on browser-based digital design lab experiences help students internalize the material, and how online forums reduce student frustration by offering quicker answers to questions that arise outside of class.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

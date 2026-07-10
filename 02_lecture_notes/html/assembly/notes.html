@@ -1,0 +1,2275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+<title>Assembly Language</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+<meta name="viewport" content="width=870">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WB1KGP4SW3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-WB1KGP4SW3');
+</script>
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({ tex2jax: {inlineMath: [['$','$'],
+  ['\\(','\\)']], processEscapes: true}, TeX: {equationNumbers: { autoNumber: "AMS" }}
+  });
+</script>
+<script type="text/javascript" async src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML'></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital@0;1&family=IBM+Plex+Sans+Condensed:ital@0;1&family=IBM+Plex+Sans:ital,wght@0,100;0,400;0,700;1,100;1,400;1,700&family=IBM+Plex+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+<script src="../../tools/jquery-3.2.1.min.js"></script>
+<link rel="stylesheet" href="../../tools/font-awesome.css">
+<link href="../../tools/workbook.css" rel="stylesheet" type="text/css">
+<script src="../../tools/workbook.js"></script>
+<script src="../../tools/answers.js"></script>
+
+</head>
+
+<body>
+  <div class="navigation">
+    <center><img src="../../title.gif" width="200" onclick="window.location='../../index.html';"></center>
+    <table width="100%">
+  <tr>
+    <td align="center">
+      <a href="../../lectures/index.html"><span class="navtab">lectures</span></a>
+    </td>
+    <td align="center">
+      <a href="../../videos/index.html"><span class="navtab">videos</span></a>
+    </td>
+    <td align="center">
+      <a href="../../worksheets/index.html"><span class="navtab">worksheets</span></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a class="selected" href="../../notes/index.html"><span class="navtab">notes</span></a>
+    </td>
+    <td align="center">
+      <a href="../../exercises/index.html"><span class="navtab">labs</span></a>
+    </td>
+  </tr>
+</table>
+
+<p><b><a href="../../playpen/contents.html">Contents</a></b><br/></p>
+
+
+
+
+<b>Preliminaries</b><br/>
+  <ul>
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   1. About this course</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   2. Engineering Abstraction</a><br/>
+
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+   </ul>
+
+<b>Digital Circuits</b><br/>
+  <ul>
+    
+      
+        
+    
+      
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/information/notes.html">
+ 	   3. Information</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/circuits/notes.html">
+ 	   4. Circuits</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/digitalabstraction/notes.html">
+ 	   5. The Digital Abstraction</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/cmos/notes.html">
+ 	   6. CMOS</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/combinational_logic/notes.html">
+ 	   7. Combinational Logic</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/sequential_logic/notes.html">
+ 	   8. Sequential Logic</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/fsms/notes.html">
+ 	   9. Finite State Machines</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/arbitration/notes.html">
+ 	   10. Synchronization and Arbitration</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/performance/notes.html">
+ 	   11. Performance Measures</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/tradeoffs/notes.html">
+ 	   12. Design Tradeoffs</a><br/>
+
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+   </ul>
+
+<b>Programmable Architectures</b><br/>
+  <ul>
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/models/notes.html">
+ 	   13. Models of Computation</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/isas/notes.html">
+ 	   14. Instruction Set Architectures</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/assembly/notes.html">
+ 	   15. Assembly Language</a><br/>
+
+        
+    
+      
+        
+
+         <a class="
+		   "
+	     href="../../notes/stacks/notes.html">
+ 	   16. Stacks and Procedures</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   17. Compiled Languages</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   18. Processor Implementation</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   19. Memory Systems</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   20. Pipelined Processors</a><br/>
+
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+   </ul>
+
+<b>Computer Systems</b><br/>
+  <ul>
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   21. Virtual Memory</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   22. Virtualizing the Processor</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   23. Devices &amp; Interrupts</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   24. System-level Communication</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   25. Concurrency &amp; Synchronization</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   26. Parallel Processing</a><br/>
+
+        
+    
+      
+        
+
+         <a class=" placeholder 
+		   "
+	    >
+ 	   27. Future of Computing</a><br/>
+
+        
+    
+   </ul>
+
+
+<p><center><i>Authored by Steve Ward</i></center></p>
+  
+
+
+
+
+  </div>
+  <div class="content">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/assembly/notes.html#TARGET_15"
+     SECTION="15">Assembly Language</div>
+<a name='TARGET_15'></a>
+
+<h1>15.  Assembly Language</h1>
+
+
+The remainder of this course will involve software as well as
+hardware structures, both in examples and exercises.  In many
+cases the software is coded in the very simple assembly
+language used for symbolic representation of Beta instructions
+in the last chapter.  This language choice serves an important
+pedagogic goal of demystifying the technology underlying software,
+owing to its direct relation to the binary instructions executed
+by the Beta processors that we describe.
+
+<p></p>
+However, the low level and machine-dependent detail involved
+in assembly language programming is tedious, occasionally to
+the point of obscuring the algorithm it is intended to represent.
+For this reason, we use a high-level language, <em>C</em>, for
+some examples.
+C is a compiled language developed in the early 1970s and still
+widely used for system programming; among compiled languages,
+its semantics are fairly close to our implementation technology,
+while presenting a straightforward programming model that is
+independent of ISA details.
+We assume sufficient understanding of C on the poart of the student
+to read and understand our examples.
+If you are unfamilar with C, an
+<a href="../../notes/pdfs/c_overview.html">overview</a>
+is available for your perusal.
+
+<p></p>
+Indeed, today's assembly languages are primarily important as
+a specification of the target to which programs written
+in higher-level languages are translated --
+a process explored further in <a href='../../notes/compiled/notes.html#TARGET_17'>Chapter 17</a>.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/assembly/notes.html#TARGET_15.1"
+     SECTION="15.1">The Assembly Process</div>
+<a name='TARGET_15.1'></a>
+<h2>15.1.  The Assembly Process</h2>
+
+
+
+
+An <em>assembler</em> is a program that translates a symbolic
+<em>assembly language program</em>, contained in a text file,
+to an initial configuration of a processors main memory.
+
+<inset pngfile="assembly-process.png"
+       float="left" width="250px"
+       ></inset>
+
+Assemblers for typical machines typically produce as output
+a binary <em>object file</em>; separately assembled software
+components are assembled and their object files combined
+via a <em>linker</em> and loaded into memory.
+
+<p></p>
+In the interests of pedagogic minimalism, we have bundled
+our assembler into an integrated <a href="#bsimx.pdf">Beta simulator</a>, BSim,
+which allows assembly language programs to be edited, assembled, and
+run without explicit linking or loading.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/assembly/notes.html#TARGET_15.2"
+     SECTION="15.2">Assembly Language</div>
+<a name='TARGET_15.2'></a>
+<h2>15.2.  Assembly Language</h2>
+
+
+
+
+Assembly languages are often specific to an ISA, and may be
+quite complex.
+The assembly language for the Beta, named <em>uasm</em> (for
+"microassembler", translating $\mu$ to an ASCII approximation)
+is uncharacteristically simple.  It is also ISA-independent:
+its customization to the Beta ISA is done within the assembly
+language input file itself.
+A summary of the uasm assembly language is contained in the
+<a href="#bsimx.pdf">BSim documentation</a>, which should be referred
+to as a reference.
+
+<p></p>
+The assembly source language defines a sequence of 8-bit binary
+<em>bytes</em> to be loaded into consecutive <em>byte addresses</em>
+of memory.
+
+<inset float="right"
+       width="250px">
+  <pre>
+    // Six bytes of data:
+    14 15 0b10000 0x11
+    3*6 20-1 
+  </pre>
+</inset>
+
+A source file may specify a sequence of expressions separated by
+white space, giving values of consecutive bytes within memory;
+the fragement to the right, for example, fills six byte locations
+with consecutive values from 14 through 19.
+The double slash <tt>//</tt> marks a comment that extends through
+the end of the line.
+Syntax of comments and expressions are largely consistent with
+those used in C (and other C-like languages).
+
+<p></p>
+<inset float="left"
+       width="200px"
+       caption="Symbolic Values">
+  <pre>
+    X = 2
+    Y = X+1
+    Z = X*Y
+    X+X+Y    // 11
+  </pre>
+</inset>
+
+Symbolic names can be given to values, and subsequently used in
+expressions.  The first three lines of the code to the left define
+values of 2, 3, and 6 respectively for the symbols X, Y, and Z,
+and generates a single byte value (11) to be placed in the next
+byte of memory.
+Note that the first three lines generate no output data: they serve
+only to associate values with symbols for subsequent use in the
+program.
+
+<p></p>
+
+<inset float="right"
+       width="300px"
+       caption="Uses of 'dot' symbol">
+  <pre>
+      // Start filling from 0x100:
+      . = 0x100
+      1   2   3   4
+
+      five = .     // Location of 5
+      5   6   7   8
+
+      . = .+16    // leave 16 bytes
+nine: 9  10  11  12
+  </pre>
+</inset>
+
+The special symbol "." (period or "dot") has special significance to
+the assembler: it refers to the byte address of the next location in
+memory to be filled.  Its value can be referenced or set; setting its
+value causes the assembler to start filling consecutive byte locations
+at a new address.
+
+<p></p>  
+In the example to the left, the program directs the assembler to
+fill the byte location at address 0x100 with 1, 0x101 with 2, and
+continuing through 8 at location 0x108.  During this sequence,
+the symbol 'five' is set to the value 0x105, containing the value
+5.
+
+<p></p>   
+The notation <code>. = .+16</code> advances the value
+of <code>.</code>
+by 16, effectively skipping over 16 byte locations in memory.
+This is a common assembly language idiom for reserving a block
+of uninitialized memory locations, e.g. to be filled in with an
+array or other data structure.
+
+<p></p>   
+The syntax <code>nine:</code> in the above example, called
+a <em>tag</em>, serves to define the symbol <code>nine</code>
+as the location in memory of the next byte to be assembled; it
+is the equivalent of typing <code>nine=.</code>, and provides
+a convenient means for attaching symbolic names to locations
+of instructions and data.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/assembly/notes.html#TARGET_15.2.1"
+     SECTION="15.2.1">Macros</div>
+<a name='TARGET_15.2.1'></a>
+<h3>15.2.1.  Macros</h3>
+
+
+
+
+
+
+
+
+
+
+
+The primary abstraction mechanism provided in our assembly
+language is the ability to define named, parameterized
+<em>templates</em> to generate sequences of values to be
+assembled into memory locations.
+
+<p></p>  
+Consider, for example, our frequent need to fill a 32-bit
+word in memory with a given 32-bit value.  Since by default
+our assembler fills 8-bit bytes, this need translates into
+a pattern involving filling four consecutive bytes with
+appropriate 8-bit segments of the given 32-bit value.
+
+<inset float="right"
+       width="250px"
+       caption="Macro Definition">
+  <pre>
+// Assemble a 32-bit word
+//    having the value x:
+.macro WORD(x) {
+    x & 0xFF
+    (x>>8) & 0xFF
+    (x>>16) & 0xFF
+    (x>>24) & 0xFF
+}
+  </pre>
+</inset>
+
+We can encapsulate this pattern in the <code>WORD</code> macro
+whose definition is shown to the right.  The first line of
+the definition starts with the keyword <code>.macro</code>,
+signifying a macro definition.  Note the leading period, marking
+<code>.macro</code> as one of the reserved keywords in our
+assembly language.  The keyword is followed by the name of the
+macro being defined, and zero or more parameter names separated
+by commas.  The following curly bracket marks the start of the
+<em>body</em> of the macro definition, which extends through
+the closing curly bracket.
+
+<p></p>
+Subsequent code may contain <em>invocations</em> of the newly
+defined macro, each stamping out a parameterized instance of
+the pattern defined by its body.
+
+<inset float="left"
+       width="250px">
+  <pre>
+// Table of Squares:
+
+squares:
+    WORD(0)
+    WORD(1*1)
+    WORD(2*2)
+    ...
+  </pre>
+</inset>
+
+The code to the left, for example, shows the beginning of
+a table of squares constructed from consecutive <em>word</em>
+locations each containing the square of a natural number,
+represented as a 32-bit binary quantity.  Note that the
+first location of the table is given the symbolic address
+<code>squares</code>; thus the $n^{th}$ entry in the table,
+containing the 32-bit value of $n^2$, will be at address
+<code>squares+4*n</code> since each entry comprises four
+consecutive byte locations.
+
+<p></p>
+<inset float="right"
+       width="320px">
+  <pre>
+// Alternative table approach:
+.macro square(n)  WORD(n*n)
+
+squares:
+  square(0)  square(1)  square(2)
+  square(3)  square(4)  square(5)
+  ...
+  </pre>
+</inset>
+
+We could make our table easier to type (and read) by
+defining a new <em>ad-hoc</em> macro, <code>square</code>,
+and rewriting the table as shown to the left.  This example
+uses an alternative single-line syntax for defining the macro
+<code>square</code>.  Its body computes the square, and
+uses the <code>WORD</code> macro to output the 32-bit value
+of $n^2$ for the supplied $n$.
+
+<p></p>  
+For each macro invocation, the assembler evaluates the supplied
+arguments and binds each resulting 32-bit value to a new temporary
+symbol whose scope includes the body of the macro.  The body then
+undergoes the normal assembly process, except that each symbolic
+parameter encountered represents the 32-bit value supplied for
+that parameter in the macro invocation.  Macro bodies can contain
+invocations of other macros, allowing increasingly complex structures
+to be defined using layers of defined macros.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/assembly/notes.html#TARGET_15.3"
+     SECTION="15.3">Beta Instructions</div>
+<a name='TARGET_15.3'></a>
+<h2>15.3.  Beta Instructions</h2>
+
+
+
+
+The astute reader will recognise that the symbolic notation we
+have been using to represent Beta machine instructions is precisely
+the syntax of macro invocations: we customize the assembler to
+the Beta by defining macros to assemble each instruction.
+The definitions of these macros, along with other definitions
+relating the the Beta ISA, are collected in an assembler source
+file <a href="#beta.uasm">beta.uasm</a> which will be logically
+included in the input for each assembly language program.
+
+<p></p>
+
+<inset float="right"
+       width="100px"
+       caption="beta.uasm excerpt">
+  <codeblock>
+    r0=0
+    r1=1
+    r2=2
+    ...
+    r31=31
+
+    R0=0
+    R1=1
+    ...
+    R31=31
+    ...
+  </codeblock>
+</inset>
+
+Among the useful definitions contained in beta.uasm is the definitions
+of symbols <code>r0</code> through <code>r31</code> as the values $0$
+through $31$, and similarly for the upper case <code>R0</code> through
+<code>R31</code>.  This allows use to refer to the numeric "name" of
+a register as <code>R13</code> rather than simply the value <code>13</code>,
+making our code somewhat more readable.
+
+<p></p>
+It is worth noting, however, that the very simple assembly language
+semantic simply associates an integer value with register names like
+<code>R13</code>.  It will not flag nonsensical expressions like
+<code>R13*R14 & 23</code> as errors; instead, it will happily compute
+a 32-bit binary value and use it for whatever purpose its context
+demands: as a register number, an instruction-stream constant, or
+a branch target.
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/assembly/notes.html#TARGET_15.3.1"
+     SECTION="15.3.1">Operate Instructions</div>
+<a name='TARGET_15.3.1'></a>
+<h3>15.3.1.  Operate Instructions</h3>
+
+
+
+
+
+
+
+
+
+
+
+Since each Beta instruction occupies a single 32-bit word in
+memory, our <code>WORD</code> macro will be handy for assembling
+instructions.  However, since all Beta instructions share only
+two formats for fields such as opcode and register numbers, it
+is useful to define helper macros that build 32-bit instructions
+from the values in each contained field.  We define macros for
+this purpose as follows:
+
+<p></p>
+<inset float="right"
+       width="100%"
+       caption="Macros for assembling Beta instructions">
+  <pre>
+// Support macros for defining Beta instructions:
+// Assemble a format 1 (OP class) instruction:
+.macro betaop(OP,RA,RB,RC) {
+  WORD((OP&lt;&lt;26)+((RC%32)&lt;&lt;21)+((RA%32)%lt;&lt;16)+((RB%32)&lt;&lt;11)) 
+}
+
+// Assemble a format 2 (OPC class) instruction:
+.macro betaopc(OP,RA,CC,RC) {
+  WORD((OP&lt;&lt;26)+((RC%32)&lt;&;t;21)+((RA%32)%lt;&lt;16)+(CC&0xFFFF)) 
+}
+  </pre>
+</inset>
+
+Each of these macros assembles a 32-bit Beta instruction from four
+parameters giving the values to be placed into respective fields.
+Each field is computed by an expression like
+<code>((RC%32)&lt;&lt;21)</code>, which masks the value
+supplied for the parameter <code>RC</code> to five bits via
+the <em>modulo 32</em> operation <code>%32</code>, then
+uses a left shift <code>&lt;&lt;21</code> to shift it
+into its proper position within the 32-bit word.  Note
+that the masking can alternatively be performed by the
+bitwise AND operator, as is done in the
+<code>CC&0xFFFF</code> term which masks the constant field
+of an OPC instruction to 16 bits.
+
+<p></p>
+<inset float="left"
+       width="350px"
+       caption="ADD and ADDC macros">
+  <codeblock>
+.macro ADD(RA, RB, RC) betaop(0x20,RA,RB,RC)
+.macro ADDC(RA, C, RC) betaopc(0x30,RA,C,RC)
+  </codeblock>
+</inset>
+
+Armed with these utility macros, the definition of OP and OPC instructions
+is straightforward as illustrated to the left.
+The body of each macro is an invocation of the macro appropriate to the
+format of the instruction, supplying the opcode (from the table in
+<a href='../../notes/isas/notes.html#TARGET_14.8.7'>Section 14.8.7</a>) along with the other passed parameters.
+
+
+<p></p>
+The assembly of a Beta instruction into a sequence of four consectutive
+byte values can be viewed as a succession of steps, each of which reduces
+an assembly source expression to an equivalent source expression in more
+primitive form.
+
+<inset float="right"
+       width="250px"
+       caption="ADDC expansion">
+  <codeblock>
+   ADDC(R31, -3, R1)
+&rArr; betaopc(0x30, 31, -3,1)
+&rArr; WORD((0x30&lt;&lt;26)+
+            ((31%32)&lt;&;t;21)+
+            ((1%32)%lt;&lt;16)+
+            (-3&0xFFFF)) 
+&rArr; WORD(0xC0000000+0x1F0000+
+            0x200000+0xFFFD) 
+&rArr; WORD(0xC03FFFFD)
+&rArr; 0xFD 0xFF 0x3F 0xC0
+  </codeblock>
+</inset>
+
+For example, the processing of symbolic instruction <code>ADD(R31, -3, R1)</code>
+is sketched to the right.  The original source expression is recognized as a macro
+invocation which expands to a <code>betaopc</code> invocation with the supplied
+parameters.  The <code>betaopc</code> expands in turn to a <code>WORD</code>
+invocation, whose parameter is built from an expression whose terms represent
+the values of successive fields of the instruction.
+The <code>WORD</code> expands to a sequence of four
+8-bit bytes to be assembled into consecutive memory locations.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/assembly/notes.html#TARGET_15.3.2"
+     SECTION="15.3.2">Branch Instructions</div>
+<a name='TARGET_15.3.2'></a>
+<h3>15.3.2.  Branch Instructions</h3>
+
+
+
+
+
+
+
+
+
+
+
+The simplest -- and most general -- instruction for loading the Beta's
+program counter with a new value is the <code>JMP(Ra,Rc)</code> instruction
+which loads a 32-bit value from <code>Ra</code> into the PC, and loads
+the previous incremented PC value into the destination register <code>Rc</code>.
+
+<p></p>
+<inset float="left"
+       width="350px"
+       caption="JMP Instructions">
+  <pre>
+.macro JMP(RA, RC) betaopc(0x1B,RA,0,RC)
+.macro JMP(RA)     betaopc(0x1B,RA,0,r31)
+  </pre>
+</inset>
+
+Definitions of <code>JMP</code> are shown to the left.  The
+first of these defines the full 2-parameter <code>JMP(RA,RC)</code>
+form.  The second definition has a single parameter, and will be used
+whenever <code>JMP</code> is invoked with one rather than two parameters.
+The ability to define several forms of a macro with differing numbers of
+parameters offers a convenient way to provide default values for omitted
+parameters.  Here, we have arranged that omitting specification of the
+destination register <code>RC</code> causes it to default to <code>R31</code>,
+effectively discarding the previous PC value.
+
+<p></p>
+The <code>JMP</code> instruction is sufficiently general to serve as our
+<em>only</em> means to transfer control.  An arbitrary address can be
+computed; the computation might involve computed results and data,
+allowing conditional transfers.
+However, coding such computations is tedious, and their execution consumes
+time and program space; consequently, the easier-to-use conditional
+branch instructions <code>BEQ</code> and <code>BNE</code> are used for
+most control transfers in Beta programs.
+
+
+<p></p>
+The branch instructions are defined to compute the 16-bit constant
+field of the instruction -- the offset of the branch target from
+the current PC value -- from a supplied target address.
+
+<inset float="right"
+       width="200px"
+       caption="Branches">
+  <pre>
+x:    ...
+      ...
+      BNE(R2, y, R31)
+      BEQ(R1, x, R31)
+      ...
+y:    ...
+  </pre>
+</inset>
+
+This allows branch target locations to be specified as <em>tags</em>
+in assembly language code (such as the <code>x:</code> and <code>y:</code>
+to the right) and for the tags to be supplied directly in branches to
+the tagged locations.
+Recall from <a href='../../notes/isas/notes.html#TARGET_14.8.5'>Section 14.8.5</a> that the value in the
+16-bit offset field is a signed integer specifying the number of
+<em>words</em> -- e.g., full Beta instructions -- between the target
+address and the incremented PC value.  This arithmetic is anticipated
+by the <code>BETABR</code> helper macro, defined along with the branch
+instructions:
+
+<inset float="right"
+       width="100%"
+       caption="Branch instructions">
+  <pre>
+// Assemble a branch instuction, computing branch offset to LABEL:
+.macro BETABR(OP,RA,RC,LABEL) {
+  betaopc(OP,RA,((LABEL-(.+4))&gt;&gt;2),RC)
+}
+
+// Our two basic conditional branch instructions:
+.macro BEQ(RA, LABEL, RC)       BETABR(0x1C,RA,RC,LABEL)
+.macro BEQ(RA, LABEL)           BETABR(0x1C,RA,r31,LABEL)
+.macro BNE(RA, LABEL, RC)       BETABR(0x1D,RA,RC,LABEL)
+.macro BNE(RA, LABEL)           BETABR(0x1D,RA,r31,LABEL)
+
+// Other forms for convenience:
+.macro BF(RA, LABEL, RC) BEQ(RA,LABEL,RC)  // Brance on False
+.macro BF(RA,LABEL)      BEQ(RA,LABEL)
+.macro BT(RA,LABEL,RC)   BNE(RA,LABEL,RC)  // Branch on True
+.macro BT(RA,LABEL)      BNE(RA,LABEL)
+.macro BR(LABEL,RC)  BEQ(r31, LABEL, RC)  // Unconditional Branches
+.macro BR(LABEL)     BR(LABEL, r31)
+  </pre>
+</inset>
+
+Following the definition of <code>BETABR</code> are the definitions
+of <code>BEQ</code> and <code>BNE</code>, again allowing a missing
+destination register to default to <code>R31</code>.
+These are followed by some other useful aliases: <code>BF</code>
+and <code>BT</code>, reflecting our representation of <em>False</em>
+and <em>True</em> by the values zero and one; and an unconditional
+branch <code>BR</code>.
+
+<p></p>
+It is important to recognise that the range of target locations that
+may be specified in a branch is limited by the 16-bit signed offset
+value.  A branch target must be within about $2^15$ instructions --
+<em>word</em> addresses -- of the location containing the branch,
+in either direction.
+While programs encountered in this course are small enough that this
+limitation will not be a constraint, realistic scale software for the
+Beta (and similar ISAs) needs to defer to <code>JMP</code> instructions
+for more general (i.e., non-local) transfers of control.
+
+<p></p>
+In practice, branches in both directions are common.
+
+<inset float="left"
+       width="250px"
+       caption="Conditional Execution">
+  <pre>
+// Take absolute value of R2
+       CMPLTC(R2, 0, R0)
+       BF(RO, skip)
+       // Do this if R2&lt;0:
+       SUB(R31, R2, R2)
+skip:  ...
+  </pre>
+</inset>
+
+The code snipet to the left illustrates the use of a
+conditional branch to skip over a computation depending on
+the outcome of a comparison.  Note the use of <code>CMPLT</code>
+to compute a Boolean (truth) value in <code>R0</code>, and
+the subsequent use of this value in a <code>BF</code> (branch
+on False) to skip to the tagged instruction if the test fails.
+The result is that the skipped code will be executed only if
+the tested condition is true -- in this case, if the contents
+of <code>R2</code> are negative.
+
+<p></p>
+
+Backward branches frequently occur at the bottom of program
+<em>loops</em>,
+
+<inset float="right"
+       width="250px"
+       caption="Simple loop">
+  <pre>
+// R3 modulo 11...
+loop:  CMPLTC(R3, 11, R0)
+       BT(R0, done)
+       SUBC(R3, 11, R3)
+       BR(loop)
+done:  ...
+  </pre>
+</inset>
+
+such as the unconditional <code>BR</code> in the example to
+the right.  Assuming a positive initial value in <code>R3</code>,
+this loope computes that value modulo 11 by repeatedly subtracting
+11, leaving the result in <code>R3</code>.
+Note that the conditional branch at the top of the loop serves
+to exit the loop once the contents of <code>R3</code> are below
+eleven.
+
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/assembly/notes.html#TARGET_15.3.3"
+     SECTION="15.3.3">Load/Store Instructions</div>
+<a name='TARGET_15.3.3'></a>
+<h3>15.3.3.  Load/Store Instructions</h3>
+
+
+
+
+
+
+
+
+
+
+
+The two essential instructions for loading from and storing to main memory
+locations, <code>LD(RA, CC, RC)</code> and <code>ST(RC, CC, RA)</code>
+are straightforward applications of our <code>betaopc</code> macro, with
+two noteworthy issues:
+<ol>
+  <li> Argument order: in <code>ST</code>, <code>RA</code> is specified
+    last not first as it is in <code>LD</code>.   This reflects our informal
+    assembly-language convention that destinations (of which <code>RA</code>
+    is a part) are specified <em>last</em> in the parameter list.
+  </li>
+  <li> Two-parameter versions of each macro are defined, such that an omitted
+    <code>RA</code> defaults to <code>R31</code>.  Thus for example
+    <code>LD(0x1234, R5)</code> loads the contents of memory location
+    <code>0x1234</code> into <code>R5</code>.
+  </li>
+
+</ol>
+
+Both the <code>LD</code> and <code>ST</code> instructions compute the
+address of the location in memory to be accessed by adding the contents
+of the specified <code>RA</code> to the sign-extended value of the
+constant <code>CC</code>, as discussed in <a href='../../notes/isas/notes.html#TARGET_14.8.6'>Section 14.8.6</a>.
+As noted there, this choice reflects a number of commonly-occuring memory
+reference patterns in which the effected address is the sum of some
+<em>constant</em> term and a <em>variable</em> component resulting from
+computation.
+
+<p></p>
+We briefly examine two common patterns below.
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/assembly/notes.html#TARGET_15.3.3.1"
+     SECTION="15.3.3.1">Array Access</div>
+<a name='TARGET_15.3.3.1'></a>
+<h4>15.3.3.1.  Array Access</h4>
+
+
+
+
+
+
+
+Arrays are a common data structure in modern programming.
+In most high-level languages, arrays are an aggregate data structure
+containing an arbitrary number of components referenced by an
+integer <em>array index</em>.  Typically the elements may differ
+in value but not in <em>type</em>, meaning that the size and
+layout of each represented element is similar.
+
+<inset float="left"
+       width="350px"
+       caption="C source code: Hist">
+  <pre>
+// Histogram array:
+    int Hist[100];
+
+    ...
+    Hist[score] = Hist[score]+1;
+    ...
+  </pre>
+</inset>
+
+As a simple example, consider the fragment of C code to the left.
+The statement <code>int Hist[100];</code> declares an array of
+100 elements, each of type <code>int</code> which we interpret to
+be a 32-bit integer.
+This code fragment doesn't specify initial values for the elements;
+we might assume that initialization code somewhere in the program
+initializes the array.
+In C, the elements would be indexed from 0 to 99.
+An individual element value may be accessed via the syntax <code>Hist[n]</code>,
+where <code>n</code> is an integer within this range.
+
+<p></p>
+
+<inset pngfile="hist-array"
+       float="right" width="150px"
+       ></inset>
+
+A typical runtime convention for representing such an array is to
+allocate a number of sequential memory locations to store element
+values, in order of their indices.
+The diagram to the right depicts a region of contiguous memory, with each
+4-byte 32-bit location represented as a horizontal slice.
+The first (lowest addressed) location of the region reserved for the
+<code>Hist</code> array, termed the <em>base address</em> of the array,
+bears the tag <code>Hist</code> in the assembly language program.
+That location marks the starting location for <code>Hist[0]</code>,
+the first element of the array.
+It is immediately followed by representations of <code>Hist[1]</code>,
+<code>Hist[2]</code>, and so on through the last element <code>Hist[99]</code>
+of the array.
+
+<p></p>
+Since the array elements are stored in adjacent memory locations
+in order of increasing indices, addresses of consecutive array
+elements differ by the size (in memory) of a single element.
+In our example, each element requires one 4-byte integer, so
+consecutive array elements are stored at locations that differ
+by 4.
+Since the first element <code>Hist[0]</code> is stored at the base address
+of the array, it follows that <code>Hist[n]</code> is stored at
+an address that is $4 \cdot n$ greater than the base address
+From our sample C code, the reference to <code>Hist[score]</code>
+should access location <code>Hist+4*score</code>.
+
+<p></p>
+<inset float="right"
+       width="350px"
+       caption="Assembler: Hist">
+  <pre>
+// Histogram array:
+hist:  . = .+4*100
+    ...
+   <score in R1>
+   MULC(R1, 4, R2)
+   LD(R2,Hist,R0)   // hist[score]
+   ADDC(R0,1,R0)    // hist[score]+1
+   ST(R0, Hist, R2) // hist[score] = ...
+   ...
+  </pre>
+</inset>
+
+This insight allows us to translate the C code reference
+to assembly code, as sketched to the right.
+Assume the value of <code>score</code> is computed by code elsewhere,
+and left in <code>R1</code>.  Per discussion above, this value dictates
+the <em>offset</em> between the base address of the array and the
+location to be accessed.
+The actual offset is computed by multiplying <code>score</code> by 4,
+the size in bytes of each element.  A single <code>LD</code> instruction
+uses the array's base address as the constant portion of the address
+calculation, and the computed <code>4*score</code> as the variable
+component, properly addressing the location containing <code>Hist[score]</code>.
+After incrementing the value, the result is stored via an <code>ST</code>
+using the same address arithmetic.
+
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/assembly/notes.html#TARGET_15.3.3.2"
+     SECTION="15.3.3.2">Component Access</div>
+<a name='TARGET_15.3.3.2'></a>
+<h4>15.3.3.2.  Component Access</h4>
+
+
+
+
+
+
+
+Another class of commonly occuring data structures involves
+<em>records</em> or <em>structs</em>, each a template for a
+localized clump of hetrogeneous components in a fixed order
+and layout.
+
+<p></p>
+
+<inset float="left"
+       width="250px"
+       caption="C source code: Points">
+  <pre>
+// Points in 2-space
+struct Point {
+  int x; int y;
+} *p1, *p2;
+
+int dx, dy, dsq;
+    ...    
+    dx = p1->x - p2->x;
+    dy = p1->y - p2->y;
+    dsq = dx*dx + dy*dy;
+    ...
+  </pre>
+</inset>
+
+For example, the C code to the left contains the definition
+of a structure called a <code>Point</code>, whose two integer
+components <code>x</code> and <code>y</code> define an
+$(x, y)$ point in some two-dimensional space (e.g., a computer
+screen).  The two variables <code>p1</code> and <code>p2</code>
+are declared, by virtue of the asterisk before their names,
+to be <em>pointers</em> to structures of type <code>Point</code>.
+The run-time values of these variables will be <em>addresses</em>
+of data structures representing the points, presumably set by
+some code (not shown here) that allocates space for each structure
+and initializes
+<code>p1</code> and <code>p2</code> to point to them.
+
+<p></p>
+
+<inset pngfile="point-struct"
+       float="right" width="150px"
+       ></inset>
+
+The declaration specifies that every <code>Point</code> has two
+integer components, <code>x</code> and <code>y</code>, and implicitly
+specifies an order in which they appear in the runtime representation
+of a <code>Point</code>.  Every <code>Point</code> is represented as
+2 consecutive 32-bit locations within memory, containing <code>x</code>
+and <code>y</code> values, respectively, for that point.  Every
+<code>point</code>shares this layout template, but each point can
+be in an arbitrary location within memory.
+
+<p></p>
+Like the arrays of the prior section, finding the address of a
+component of a structure involves combining a variable address
+component with a fixed one.  In contrast to arrays, however,
+structure references typically involve a variable <em>base pointer</em>
+combined with a fixed <em>offset</em>.
+
+<p></p>
+
+<inset float="left"
+       width="350px"
+       caption="Assembler code: Points">
+  <pre>
+// Define offsets for Point structures:
+pt.x = 0  // offset of x from base adr
+pt.y = 4  // offset of y from base adr
+pt.size = 8  // size of a Point struct
+
+// Variables:
+dx:  . = .+4
+dy:  . = .+4
+dsq: . = .+4
+      ...
+      // p1 in R1, p2 in R2:
+      LD(R1, pt.x, R3)    // p1->x
+      LD(R2, pt.x, R4)    // p2->x
+      SUB(R3, R4, R5)
+      ST(R5, dx)
+
+      LD(R1, pt.y, R6)    // p1->y
+      LD(R2, pt.y, R7)    // p2->y
+      SUB(R6, R7, R8)
+      ST(R8, dy)
+
+      MUL(R5, R5, R5)    // dx*dx
+      MUL(R8, R8, R8)    // dy*dy
+      ADD(R5, R8, R0)
+      ST(R0, dsq)
+  </pre>
+</inset>
+
+The code to the left is a plausible assembly language translation of the
+C excerpt dealing with points.
+To aid readability, the assembler symbols <code>pt.x</code> and <code>pt.y</code>
+are defined to represent the constant offsets to the <code>x</code> and <code>y</code>
+components of every point.
+It then uses the familiar <code>. = .+4</code> idiom to allocate space
+for the variables <code>dx</code>, <code>dy</code>, and <code>dsq</code>.
+
+<p></p>
+The executable code that follows assumes that the values of <code>p1</code>
+and <code>p2</code> represent base addresses of valid <code>Point</code>
+structures, and have been loaded into <code>R1</code> and <code>R2</code>.
+Space for these structures might have been allocated from some dynamic
+storage pool, or may have been statically allocated by reserving a
+block of memory of size <code>pt.size</code> for each.
+    
+<p></p>
+
+Finally, the code shown accesses the <code>x</code> and <code>y</code> components
+of the <code>Point</code> structures pointed to by <code>p1</code> and
+<code>p2</code>, storing the computed deltas and squared distance into
+the allocated variables.
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/assembly/notes.html#TARGET_15.3.3.3"
+     SECTION="15.3.3.3">A Beta Program</div>
+<a name='TARGET_15.3.3.3'></a>
+<h4>15.3.3.3.  A Beta Program</h4>
+
+
+
+
+
+
+
+We are now in a position to run simple programs under <a href="#bsimx.pdf">BSim</a>.
+
+<p></p>
+
+<inset pngfile="bsim-fact1.png"
+       float="right" width="350px"
+       click="../../tools/bsim_workbook.html?fact=../notes/code/fact1.bsim&*beta.uasm=../notes/code/beta.uasm"
+       ></inset>
+
+The image to the right shows BSim applied to the
+primitive factorial program of <a href='../../notes/isas/notes.html#TARGET_14.10'>Section 14.10</a>;
+clicking on the image will launch BSim and the code shown.
+
+<p></p>
+The first line of the program logically includes the file
+<a href="#beta.uasm">beta.uasm</a> as part of the assembly source;
+this generates no code, but educates the assembler about Beta-specific
+instructions and features.
+
+<p></p>
+By default, the "current address" variable "<code>.</code>" begins
+at zero; recall from  that this location
+is reserved as the <em>RESET</em> vector, containing the first
+instruction to be executed when the Beta is powered on or otherwise
+reset.  We put an unconditional <code>BR</code> into location zero,
+transfering control to the entry point of our program.  As we
+make use of additional Beta <em>interrupt vectors</em>, we will
+fill locations following zero with similar branches.
+
+<p></p>
+The remaining code is substantially the same as that of 
+<a href='../../notes/isas/notes.html#TARGET_14.10'>Section 14.10</a>, followed by a <code>HALT()</code>
+instruction which, when executed, causes the simulation to halt.
+Click the image to run BSim on the program;
+if you click the <em>Assemble</em> button, view will switch to
+show the inital state of the simulated Beta, with the assembled
+program loaded into memory.  Try clicking <em>single step</em>,
+and follow the change in cpu state as the Beta executes the next
+instruction.  If you click <em>play</em> ("run"), the program
+runs to completion; you should see the computed $N!$ as the hex
+value in <code>R0</code>.  Experiment with the program; you might
+try changing the value of <code>N</code>, or making improvements
+in the code itself.
+
+<!---- References ---------------------------------------------->
+
+
+
+
+
+
+
+<div class="process new_section" section_url="notes/assembly/notes.html#TARGET_15.4"
+     SECTION="15.4">References</div>
+<a name='TARGET_15.4'></a>
+<h2>15.4.  References</h2>
+
+
+
+<ul>
+  <li id="bsimx.pdf">
+     <a href="../../exercises/tool_docs/bsim.html">BSim reference</a>:
+     A terse description of the assembly language used in this course,
+     along with instuctions for using the Beta simulator to run and
+     debug Beta assembly language programs.
+     </li>
+
+    <li id="c-overview">
+     <a href="../../notes/pdfs/c_overview.html">C Overview</a>:
+     A brief introduction to the <em>C</em> language used for examples
+     in this course.
+     </li>
+
+  <li id="macros.pdf">
+     <a href="../../notes/pdfs/macros.pdf">Macros</a>:
+     A summary macros commonly used in Beta assembly language programs.
+     </li>
+
+  <li id="beta.uasm">
+     <a href="../../notes/pdfs/beta.uasm" type="text">beta.uasm</a>:
+     An assembler source file defining Beta-specific macros and symbols.
+     Contains definitions for each Beta instruction, registers R0-R31
+     (and r0-r31 aliases), as well as some convenience macros.
+     </li>
+
+</ul>
+
+
+
+    <div class="footer" style="font-size: small;">
+    <p/><hr/><p/>
+    <!--Last revised 2016-03-01 12:45:27 ward-->
+
+    <br>
+    Copyright &copy; 2015-2017 M.I.T. Department of Electrical Engineering and Computer Science
+
+    <br>
+    Your use of this site and materials is subject to our
+    <a href="../../terms.html">terms of use</a>.
+</div>
+
+  </div>
+</body>
+</html>

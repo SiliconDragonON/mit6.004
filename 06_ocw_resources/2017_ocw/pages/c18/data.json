@@ -1,0 +1,14 @@
+
+{
+  "content": "<ul>\n<li><a href=\"../../pages/c17/c17s3/index.html\">BackWorksheet</a></li>\n<li><a href=\"../../pages/c18/c18s1/index.html\">ContinueAnnotated Slides</a></li>\n</ul>\n<p><strong>18.1 Annotated Slides</strong></p>\n<ul>\n<li><a href=\"../../pages/c18/c18s1/index.html\">18.1.1 Annotated slides</a></li>\n</ul>\n<p><strong>18.2 Topic Videos</strong></p>\n<ul>\n<li><a href=\"../../pages/c18/c18s2/index.html\">18.2.1 OS Device Handlers (6:07)</a></li>\n<li><a href=\"../../pages/c18/c18s2/c18s2v2/index.html\">18.2.2 SVCs for Input/Output (8:52)</a></li>\n<li><a href=\"../../pages/c18/c18s2/c18s2v3/index.html\">18.2.3 Example: Match Handler with OS (5:23)</a></li>\n<li><a href=\"../../pages/c18/c18s2/c18s2v4/index.html\">18.2.4 Real Time (5:47)</a></li>\n<li><a href=\"../../pages/c18/c18s2/c18s2v5/index.html\">18.2.5 Weak Priorities (5:10)</a></li>\n<li><a href=\"../../pages/c18/c18s2/c18s2v6/index.html\">18.2.6 Strong Priorities (7:56)</a></li>\n<li><a href=\"../../pages/c18/c18s2/c18s2v7/index.html\">18.2.7 Example: Priorities in Action! (6:52)</a></li>\n<li><a href=\"../../pages/c18/c18s2/c18s2v8/index.html\">18.2.8 Worked Examples</a></li>\n</ul>\n<p><strong>18.3 Worksheet</strong></p>\n<ul>\n<li>\n<p><a href=\"../../pages/c18/c18s3/index.html\">18.3.1 Interrupts and Real Time Worksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c17/c17s3/index.html\">BackWorksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c18/c18s1/index.html\">ContinueAnnotated Slides</a></p>\n</li>\n</ul>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "18 Devices and Interrupts",
+  "uid": "2c92b4b6-593e-3038-6fc7-38856e2308fb"
+}
+

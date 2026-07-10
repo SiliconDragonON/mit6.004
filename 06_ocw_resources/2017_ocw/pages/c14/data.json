@@ -1,0 +1,14 @@
+
+{
+  "content": "<ul>\n<li><a href=\"../../pages/c13/c13s3/index.html\">BackWorksheet</a></li>\n<li><a href=\"../../pages/c14/c14s1/index.html\">ContinueAnnotated Slides</a></li>\n</ul>\n<p><strong>14.1 Annotated Slides</strong></p>\n<ul>\n<li><a href=\"../../pages/c14/c14s1/index.html\">14.1.1 Annotated slides</a></li>\n</ul>\n<p><strong>14.2 Topic Videos</strong></p>\n<ul>\n<li><a href=\"../../pages/c14/c14s2/index.html\">14.2.1 Memory Technologies</a></li>\n<li><a href=\"../../pages/c14/c14s2/c14s2v2/index.html\">14.2.2 SRAM</a></li>\n<li><a href=\"../../pages/c14/c14s2/c14s2v3/index.html\">14.2.3 DRAM</a></li>\n<li><a href=\"../../pages/c14/c14s2/c14s2v4/index.html\">14.2.4 Non-volatile Storage; Using the Hierarchy</a></li>\n<li><a href=\"../../pages/c14/c14s2/c14s2v5/index.html\">14.2.5 The Locality Principle</a></li>\n<li><a href=\"../../pages/c14/c14s2/c14s2v6/index.html\">14.2.6 Caches</a></li>\n<li><a href=\"../../pages/c14/c14s2/c14s2v7/index.html\">14.2.7 Direct-mapped Caches</a></li>\n<li><a href=\"../../pages/c14/c14s2/c14s2v8/index.html\">14.2.8 Block Size; Cache Conflicts</a></li>\n<li><a href=\"../../pages/c14/c14s2/c14s2v9/index.html\">14.2.9 Associative Caches</a></li>\n<li><a href=\"../../pages/c14/c14s2/c14s2v10/index.html\">14.2.10 Write Strategies</a></li>\n<li><a href=\"../../pages/c14/c14s2/c14s2v11/index.html\">14.2.11 Worked Examples</a></li>\n</ul>\n<p><strong>14.3 Worksheet</strong></p>\n<ul>\n<li>\n<p><a href=\"../../pages/c14/c14s3/index.html\">14.3.1 Memory Hierarchy and Caches Worksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c13/c13s3/index.html\">BackWorksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c14/c14s1/index.html\">ContinueAnnotated Slides</a></p>\n</li>\n</ul>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "14 Caches and the Memory Hierarchy",
+  "uid": "bb0a76eb-d0c8-86bf-0a4e-2106e7f17dd5"
+}
+

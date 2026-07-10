@@ -1,0 +1,14 @@
+
+{
+  "content": "<ul>\n<li><a href=\"../../pages/c7/c7s3/index.html\">BackWorksheet</a></li>\n<li><a href=\"../../pages/c8/c8s1/index.html\">ContinueAnnotated Slides</a></li>\n</ul>\n<p><strong>8.1 Annotated Slides</strong></p>\n<ul>\n<li><a href=\"../../pages/c8/c8s1/index.html\">8.1.1 Annotated slides</a></li>\n</ul>\n<p><strong>8.2 Topic Videos</strong></p>\n<ul>\n<li>\n<p><a href=\"../../pages/c8/c8s2/index.html\">8.2.1 Power Dissipation</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c8/c8s2/c8s2v2/index.html\">8.2.2 Carry-select Adders</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c8/c8s2/c8s2v3/index.html\">8.2.3 Carry-lookahead Adders</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c8/c8s2/c8s2v4/index.html\">8.2.4 Binary Multiplication</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c8/c8s2/c8s2v5/index.html\">8.2.5 Multiplier Tradeoffs</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c8/c8s2/c8s2v6/index.html\">8.2.6 Part 1 Wrap-up</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c7/c7s3/index.html\">BackWorksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c8/c8s1/index.html\">ContinueAnnotated Slides</a></p>\n</li>\n</ul>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "8 Design Tradeoffs",
+  "uid": "6b8eb127-6fd5-8cc5-9e96-5a684d70f7c9"
+}
+

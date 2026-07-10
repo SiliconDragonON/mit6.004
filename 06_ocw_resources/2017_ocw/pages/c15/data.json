@@ -1,0 +1,14 @@
+
+{
+  "content": "<ul>\n<li><a href=\"../../pages/c14/c14s3/index.html\">BackWorksheet</a></li>\n<li><a href=\"../../pages/c15/c15s1/index.html\">ContinueAnnotated Slides</a></li>\n</ul>\n<p><strong>15.1 Annotated Slides</strong></p>\n<ul>\n<li><a href=\"../../pages/c15/c15s1/index.html\">15.1.1 Annotated slides</a></li>\n</ul>\n<p><strong>15.2 Topic Videos</strong></p>\n<ul>\n<li><a href=\"../../pages/c15/c15s2/index.html\">15.2.1 Improving Beta Performance</a></li>\n<li><a href=\"../../pages/c15/c15s2/c15s2v2/index.html\">15.2.2 Basic 5-Stage Pipeline</a></li>\n<li><a href=\"../../pages/c15/c15s2/c15s2v3/index.html\">15.2.3 Data Hazards</a></li>\n<li><a href=\"../../pages/c15/c15s2/c15s2v4/index.html\">15.2.4 Control Hazards</a></li>\n<li><a href=\"../../pages/c15/c15s2/c15s2v5/index.html\">15.2.5 Exceptions and Interrupts</a></li>\n<li><a href=\"../../pages/c15/c15s2/c15s2v6/index.html\">15.2.6 Pipelining Summary</a></li>\n<li><a href=\"../../pages/c15/c15s2/c15s2v7/index.html\">15.2.7 Worked Examples</a></li>\n</ul>\n<p><strong>15.3 Worksheet</strong></p>\n<ul>\n<li>\n<p><a href=\"../../pages/c15/c15s3/index.html\">15.3.1 Pipelining the Beta Worksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c14/c14s3/index.html\">BackWorksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c15/c15s1/index.html\">ContinueAnnotated Slides</a></p>\n</li>\n</ul>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "15 Pipelining the Beta",
+  "uid": "2b6492b8-d2dd-6c33-ae0c-6b5df540142b"
+}
+

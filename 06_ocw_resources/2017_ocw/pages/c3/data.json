@@ -1,0 +1,14 @@
+
+{
+  "content": "<ul>\n<li><a href=\"../../pages/c2/c2s3/index.html\">BackWorksheet</a></li>\n<li><a href=\"../../pages/c3/c3s1/index.html\">ContinueAnnotated Slides</a></li>\n</ul>\n<p><strong>3.1 Annotated Slides</strong></p>\n<ul>\n<li><a href=\"../../pages/c3/c3s1/index.html\">3.1.1 Annotated slides</a></li>\n</ul>\n<p><strong>3.2 Topic Videos</strong></p>\n<ul>\n<li><a href=\"../../pages/c3/c3s2/index.html\">3.2.1 MOSFET: Physical View</a></li>\n<li><a href=\"../../pages/c3/c3s2/c3s2v2/index.html\">3.2.2 MOSFET: Electrical View</a></li>\n<li><a href=\"../../pages/c3/c3s2/c3s2v3/index.html\">3.2.3 CMOS Recipe</a></li>\n<li><a href=\"../../pages/c3/c3s2/c3s2v4/index.html\">3.2.4 Beyond Inverters</a></li>\n<li><a href=\"../../pages/c3/c3s2/c3s2v5/index.html\">3.2.5 CMOS Gates</a></li>\n<li><a href=\"../../pages/c3/c3s2/c3s2v6/index.html\">3.2.6 CMOS Timing</a></li>\n<li><a href=\"../../pages/c3/c3s2/c3s2v7/index.html\">3.2.7 Lenient Gates</a></li>\n<li><a href=\"../../pages/c3/c3s2/c3s2v8/index.html\">3.2.8 Worked Examples</a></li>\n</ul>\n<p><strong>3.3 Worksheet</strong></p>\n<ul>\n<li>\n<p><a href=\"../../pages/c3/c3s3/index.html\">3.3.1 CMOS Technology Worksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c2/c2s3/index.html\">BackWorksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c3/c3s1/index.html\">ContinueAnnotated Slides</a></p>\n</li>\n</ul>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "3 CMOS",
+  "uid": "1a6131b0-2b8c-2f47-69db-158bbd05b575"
+}
+

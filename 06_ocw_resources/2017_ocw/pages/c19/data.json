@@ -1,0 +1,14 @@
+
+{
+  "content": "<ul>\n<li><a href=\"../../pages/c18/c18s3/index.html\">BackWorksheet</a></li>\n<li><a href=\"../../pages/c19/c19s1/index.html\">ContinueAnnotated Slides</a></li>\n</ul>\n<p><strong>19.1 Annotated Slides</strong></p>\n<ul>\n<li><a href=\"../../pages/c19/c19s1/index.html\">19.1.1 Annotated slides</a></li>\n</ul>\n<p><strong>19.2 Topic Videos</strong></p>\n<ul>\n<li><a href=\"../../pages/c19/c19s2/index.html\">19.2.1 Interprocess Communication</a></li>\n<li><a href=\"../../pages/c19/c19s2/c19s2v2/index.html\">19.2.2 Semaphores</a></li>\n<li><a href=\"../../pages/c19/c19s2/c19s2v3/index.html\">19.2.3 Atomic Transactions</a></li>\n<li><a href=\"../../pages/c19/c19s2/c19s2v4/index.html\">19.2.4 Semaphore Implementation</a></li>\n<li><a href=\"../../pages/c19/c19s2/c19s2v5/index.html\">19.2.5 Deadlock</a></li>\n<li><a href=\"../../pages/c19/c19s2/c19s2v6/index.html\">19.2.6 Worked Examples</a></li>\n</ul>\n<p><strong>19.3 Worksheet</strong></p>\n<ul>\n<li>\n<p><a href=\"../../pages/c19/c19s3/index.html\">19.3.1 Synchronization Worksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c18/c18s3/index.html\">BackWorksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c19/c19s1/index.html\">ContinueAnnotated Slides</a></p>\n</li>\n</ul>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "19 Concurrency and Synchronization",
+  "uid": "8d47f5e6-fb0b-d9f2-9387-9c21cfb1c9aa"
+}
+

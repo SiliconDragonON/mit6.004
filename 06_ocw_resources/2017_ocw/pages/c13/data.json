@@ -1,0 +1,14 @@
+
+{
+  "content": "<ul>\n<li><a href=\"../../pages/c12/c12s3/index.html\">BackWorksheet</a></li>\n<li><a href=\"../../pages/c13/c13s1/index.html\">ContinueAnnotated Slides</a></li>\n</ul>\n<p><strong>13.1 Annotated Slides</strong></p>\n<ul>\n<li><a href=\"../../pages/c13/c13s1/index.html\">13.1.1 Annotated slides</a></li>\n</ul>\n<p><strong>13.2 Topic Videos</strong></p>\n<ul>\n<li><a href=\"../../pages/c13/c13s2/index.html\">13.2.1 Building Blocks</a></li>\n<li><a href=\"../../pages/c13/c13s2/c13s2v2/index.html\">13.2.2 ALU Instructions</a></li>\n<li><a href=\"../../pages/c13/c13s2/c13s2v3/index.html\">13.2.3 Load and Store</a></li>\n<li><a href=\"../../pages/c13/c13s2/c13s2v4/index.html\">13.2.4 Jumps and Branches</a></li>\n<li><a href=\"../../pages/c13/c13s2/c13s2v5/index.html\">13.2.5 Exceptions</a></li>\n<li><a href=\"../../pages/c13/c13s2/c13s2v6/index.html\">13.2.6 Summary</a></li>\n<li><a href=\"../../pages/c13/c13s2/c13s2v7/index.html\">13.2.7 Worked Examples</a></li>\n</ul>\n<p><strong>13.3 Worksheet</strong></p>\n<ul>\n<li>\n<p><a href=\"../../pages/c13/c13s3/index.html\">13.3.1 Beta Implementation Worksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c12/c12s3/index.html\">BackWorksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c13/c13s1/index.html\">ContinueAnnotated Slides</a></p>\n</li>\n</ul>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "13 Building the Beta",
+  "uid": "4ce90d60-68fa-22b6-ad31-616717ca515c"
+}
+

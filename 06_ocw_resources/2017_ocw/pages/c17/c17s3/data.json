@@ -1,0 +1,17 @@
+
+{
+  "content": "<ul>\n<li><a href=\"../../../pages/c17/c17s2/c17s2v6/index.html\">« Worked Examples</a></li>\n<li><a href=\"../../../pages/c17/c17s3/index.html\">17.3.1Virtualizing the Processor Worksheet</a></li>\n<li><a href=\"../../../pages/c18/index.html\">» Devices and Interrupts</a></li>\n</ul>\n<p>This worksheet contains exercises for the lecture, selected from old quiz problems. If you can successfully answer the questions on the worksheet, you’ve mastered the material for the lecture! We’ve also included a link to the answers, but you’ll get the most out of the worksheet if you work on the exercises before reading the answers.</p>\n<p><a href=\"../../../resources/os_worksheet/index.html\">Click here to open worksheet PDF (file size: 1.1MB) in a new window.</a></p>\n<p><a href=\"../../../resources/os_answers/index.html\">Click here to open answer PDF (file size: 1.2MB) in a new window.</a></p>\n<ul>\n<li><a href=\"../../../pages/c17/c17s2/c17s2v6/index.html\">BackWorked Examples</a></li>\n<li><a href=\"../../../pages/c18/index.html\">ContinueDevices and Interrupts</a></li>\n</ul>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "parent_title": "17 Virtualizing the Processor",
+  "parent_type": "CourseSection",
+  "parent_uid": "3d85b3c6-cc8e-d9e8-27ba-a39e0c5064f9",
+  "title": "17.3 Worksheet",
+  "uid": "57fba60a-b40f-4cd5-e783-0c5f98b68af5"
+}
+

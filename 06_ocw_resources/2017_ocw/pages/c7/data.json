@@ -1,0 +1,14 @@
+
+{
+  "content": "<ul>\n<li><a href=\"../../pages/c6/c6s3/index.html\">BackWorksheet</a></li>\n<li><a href=\"../../pages/c7/c7s1/index.html\">ContinueAnnotated Slides</a></li>\n</ul>\n<p><strong>7.1 Annotated Slides</strong></p>\n<ul>\n<li><a href=\"../../pages/c7/c7s1/index.html\">7.1.1 Annotated slides</a></li>\n</ul>\n<p><strong>7.2 Topic Videos</strong></p>\n<ul>\n<li><a href=\"../../pages/c7/c7s2/index.html\">7.2.1 Latency and Throughput</a></li>\n<li><a href=\"../../pages/c7/c7s2/c7s2v2/index.html\">7.2.2 Pipelined Circuits</a></li>\n<li><a href=\"../../pages/c7/c7s2/c7s2v3/index.html\">7.2.3 Pipelining Methodology</a></li>\n<li><a href=\"../../pages/c7/c7s2/c7s2v4/index.html\">7.2.4 Circuit Interleaving</a></li>\n<li><a href=\"../../pages/c7/c7s2/c7s2v5/index.html\">7.2.5 Self-timed Circuits</a></li>\n<li><a href=\"../../pages/c7/c7s2/c7s2v6/index.html\">7.2.6 Control Structures</a></li>\n<li><a href=\"../../pages/c7/c7s2/c7s2v7/index.html\">7.2.7 Worked Examples</a></li>\n</ul>\n<p><strong>7.3 Worksheet</strong></p>\n<ul>\n<li>\n<p><a href=\"../../pages/c7/c7s3/index.html\">7.3.1 Pipelined Circuits Worksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c6/c6s3/index.html\">BackWorksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c7/c7s1/index.html\">ContinueAnnotated Slides</a></p>\n</li>\n</ul>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "7 Performance Measures",
+  "uid": "ff062356-dd4d-b849-14e8-05d7d47e5b64"
+}
+

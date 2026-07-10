@@ -1,0 +1,81 @@
+{
+  "course_description": "This course introduces architecture of digital systems, emphasizing structural principles common to a wide range of technologies. It covers the topics including multilevel implementation strategies, definition of new primitives (e.g., gates, instructions, procedures, processes) and their mechanization using lower-level elements. It also includes analysis of potential concurrency, precedence constraints and performance measures, pipelined and multidimensional systems, instruction set design issues and architectural support for contemporary software structures.\n",
+  "course_description_html": "This course introduces architecture of digital systems, emphasizing structural principles common to a wide range of technologies. It covers the topics including multilevel implementation strategies, definition of new primitives (e.g., gates, instructions, procedures, processes) and their mechanization using lower-level elements. It also includes analysis of potential concurrency, precedence constraints and performance measures, pipelined and multidimensional systems, instruction set design issues and architectural support for contemporary software structures.",
+  "course_image": {
+    "content": "3a6d35b0-390f-fb51-80ed-20f5fadd63db",
+    "website": "6-004-computation-structures-spring-2017"
+  },
+  "course_image_metadata": {
+    "content_type": "resource",
+    "description": "",
+    "draft": false,
+    "file": "/courses/6-004-computation-structures-spring-2017/3a6d35b0390ffb5180ed20f5fadd63db_6-004S17.jpg",
+    "file_size": 50099,
+    "file_type": "image/jpeg",
+    "image_metadata": {
+      "caption": "Artwork featuring microprocessor chips. (Courtesy of {{% resource_link \"e8abdd65-66de-4d2f-8261-45eccdc682c9\" \"buglogic\" %}}. License CC BY-NC-SA.)",
+      "credit": "",
+      "image-alt": "A photo featuring many computer processors in black and white"
+    },
+    "iscjklanguage": false,
+    "learning_resource_types": [],
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "ocw_type": "OCWImage",
+    "resourcetype": "Image",
+    "title": "6-004S17",
+    "uid": "3a6d35b0-390f-fb51-80ed-20f5fadd63db"
+  },
+  "course_image_thumbnail": {
+    "content": "4d1b350c-3ef4-fdca-cfc7-8d7ae1d1661f",
+    "website": "6-004-computation-structures-spring-2017"
+  },
+  "course_title": "Computation Structures",
+  "department_numbers": [
+    "6"
+  ],
+  "extra_course_numbers": "",
+  "hide_download": false,
+  "image_src": "./static_resources/3a6d35b0390ffb5180ed20f5fadd63db_6-004S17.jpg",
+  "instructors": [
+    {
+      "first_name": "Chris",
+      "last_name": "Terman",
+      "middle_initial": "",
+      "salutation": "",
+      "title": "Chris Terman",
+      "uid": "774c953c-46c6-973c-227a-48f2c339217b",
+      "url": "https://ocw.mit.edu/search/?q=Chris+Terman"
+    }
+  ],
+  "learning_resource_types": [
+    "Lecture Videos",
+    "Programming Assignments with Examples",
+    "Lecture Notes",
+    "Instructor Insights",
+    "Podcasts"
+  ],
+  "legacy_uid": "b1aab6f0-15a5-46a9-fa77-690ffcccb3e6",
+  "level": [
+    "Undergraduate"
+  ],
+  "mit_learn_topics": [],
+  "primary_course_number": "6.004",
+  "site_short_id": "6.004-spring-2017",
+  "site_uid": "fae12d92-23dd-4a92-95af-88689fc9a06b",
+  "site_url_path": "courses/6-004-computation-structures-spring-2017",
+  "term": "Spring",
+  "title": "Course Metadata",
+  "topics": [
+    [
+      "Engineering",
+      "Computer Science",
+      "Computer Design and Engineering"
+    ],
+    [
+      "Engineering",
+      "Electrical Engineering",
+      "Digital Systems"
+    ]
+  ],
+  "year": "2017"
+}

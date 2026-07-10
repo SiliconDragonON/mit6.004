@@ -1,0 +1,14 @@
+
+{
+  "content": "<ul>\n<li><a href=\"../../pages/c16/c16s3/index.html\">BackWorksheet</a></li>\n<li><a href=\"../../pages/c17/c17s1/index.html\">ContinueAnnotated Slides</a></li>\n</ul>\n<p><strong>17.1 Annotated Slides</strong></p>\n<ul>\n<li><a href=\"../../pages/c17/c17s1/index.html\">17.1.1 Annotated slides</a></li>\n</ul>\n<p><strong>17.2 Topic Videos</strong></p>\n<ul>\n<li><a href=\"../../pages/c17/c17s2/index.html\">17.2.1 Recap: Virtual Memory (4:57)</a></li>\n<li><a href=\"../../pages/c17/c17s2/c17s2v2/index.html\">17.2.2 Processes (8:36)</a></li>\n<li><a href=\"../../pages/c17/c17s2/c17s2v3/index.html\">17.2.3 Timesharing (10:25)</a></li>\n<li><a href=\"../../pages/c17/c17s2/c17s2v4/index.html\">17.2.4 Handling Illegal Instructions (7:29)</a></li>\n<li><a href=\"../../pages/c17/c17s2/c17s2v5/index.html\">17.2.5 Supevisor Calls (6:52)</a></li>\n<li><a href=\"../../pages/c17/c17s2/c17s2v6/index.html\">17.2.6 Worked Examples</a></li>\n</ul>\n<p><strong>17.3 Worksheet</strong></p>\n<ul>\n<li>\n<p><a href=\"../../pages/c17/c17s3/index.html\">17.3.1 Virtualizing the Processor Worksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c16/c16s3/index.html\">BackWorksheet</a></p>\n</li>\n<li>\n<p><a href=\"../../pages/c17/c17s1/index.html\">ContinueAnnotated Slides</a></p>\n</li>\n</ul>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "17 Virtualizing the Processor",
+  "uid": "3d85b3c6-cc8e-d9e8-27ba-a39e0c5064f9"
+}
+

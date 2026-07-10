@@ -1,0 +1,17 @@
+
+{
+  "content": "<ul>\n<li><a href=\"../../../pages/c7/c7s2/c7s2v7/index.html\">« Worked Examples</a></li>\n<li><a href=\"../../../pages/c7/c7s3/index.html\">7.3.1Pipelined Circuits Worksheet</a></li>\n<li><a href=\"../../../pages/c8/index.html\">» Design Tradeoffs</a></li>\n</ul>\n<p>This worksheet contains exercises for the lecture, selected from old quiz problems. If you can successfully answer the questions on the worksheet, you’ve mastered the material for the lecture! We’ve also included a link to the answers, but you’ll get the most out of the worksheet if you work on the exercises before reading the answers.</p>\n<p><a href=\"../../../resources/pipelined_worksheet/index.html\">Click here to open worksheet PDF in a new window.</a></p>\n<p><a href=\"../../../resources/pipelined_answers/index.html\">Click here to open answer PDF in a new window.</a></p>\n<ul>\n<li><a href=\"../../../pages/c7/c7s2/c7s2v7/index.html\">BackWorked Examples</a></li>\n<li><a href=\"../../../pages/c8/index.html\">ContinueDesign Tradeoffs</a></li>\n</ul>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "parent_title": "7 Performance Measures",
+  "parent_type": "CourseSection",
+  "parent_uid": "ff062356-dd4d-b849-14e8-05d7d47e5b64",
+  "title": "7.3 Worksheet",
+  "uid": "5a1d9c82-ae55-5d9b-4ce5-afd224c16043"
+}
+
